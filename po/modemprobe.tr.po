@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:30
+msgid "PORT: /dev/modem is currently linked to port"
+msgstr "PORT: /dev/modem şu anda şu bağlantı noktasına bağlı"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:52
+msgid "Well, Puppy did not detect anything at bootup, so if the modem was turned-on then it probably is not supported by any of the drivers in Puppy. Tough, you need to get another modem -- an old serial modem is best. There are some USB modems that work well."
+msgstr "Puppy açılışta hiçbir şey algılamadı; modem açıksa muhtemelen Puppy'deki sürücülerin hiçbiri tarafından desteklenmiyor. Maalesef başka bir modem edinmeniz gerekiyor; eski bir seri modem en iyisidir. İyi çalışan bazı USB modemler de vardır."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:55
+msgid "Puppy did detect a modem at bootup, and loaded this driver:"
+msgstr "Puppy açılışta bir modem algıladı ve şu sürücüyü yükledi:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:59
+msgid "Puppy detected more than one modem at bootup and and loaded these drivers:"
+msgstr "Puppy açılışta birden fazla modem algıladı ve şu sürücüleri yükledi:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:67
+msgid "PupDial modem selection"
+msgstr "PupDial modem seçimi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:69
+msgid "Most modems are autodetected by Puppy at bootup, but it has to be turned on! (or plugged in)."
+msgstr "Çoğu modem Puppy tarafından açılışta otomatik algılanır, ancak açık olması (ya da takılı olması) gerekir!"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:70
+msgid "Automatic probing"
+msgstr "Otomatik yoklama"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:70
+msgid "Detection control"
+msgstr "Algılama denetimi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:70
+msgid "Manual probing"
+msgstr "El ile yoklama"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:75
+msgid "This will use the 'wvdialconf' program to <b>automatically probe and setup a modem</b> for use by PupDial. If successful will create or update /etc/wvdial.conf and will set /dev/modem as a link to the correct modem port."
+msgstr "Bu, PupDial'in kullanacağı bir modemi <b>otomatik olarak yoklamak ve ayarlamak</b> için 'wvdialconf' programını kullanır. Başarılı olursa /etc/wvdial.conf dosyasını oluşturur veya günceller ve /dev/modem'i doğru modem bağlantı noktasına bir bağlantı olarak ayarlar."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:79
+msgid "Probe"
+msgstr "Yokla"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:95
+msgid "<b>Blacklist</b> a modem module. Note that you will then have to click the ERASE button, then reboot Puppy so that autodetection can re-occur."
+msgstr "Bir modem modülünü <b>kara listeye al</b>. Bundan sonra SİL düğmesine tıklamanız, ardından otomatik algılamanın yeniden yapılabilmesi için Puppy'yi yeniden başlatmanız gerekir."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:104
+msgid "<b>Erase</b> current modem settings. This will delete /dev/modem thus allowing a fresh auto-probe and will cancel the 'Modem' entry in /etc/wvdial.conf. CLICKING THIS BUTTON WILL CAUSE EXIT FROM PupDial. A REBOOT WILL THEN BE REQUIRED TO PROPERLY RE-DETECT INTERNAL MODEMS (for external modem not essential to reboot)"
+msgstr "Geçerli modem ayarlarını <b>sil</b>. Bu, /dev/modem'i silerek yeni bir otomatik yoklamaya izin verir ve /etc/wvdial.conf içindeki 'Modem' girdisini iptal eder. BU DÜĞMEYE TIKLAMAK PupDial'DEN ÇIKILMASINA NEDEN OLUR. İÇ MODEMLERİN DOĞRU ŞEKİLDE YENİDEN ALGILANMASI İÇİN ARDINDAN YENİDEN BAŞLATMAK GEREKİR (dış modemlerde yeniden başlatmak şart değildir)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:120
+msgid "If the 'Automatic probe' for some reason didn't satisfy you, consider some manual probing..."
+msgstr "'Otomatik yoklama' sizi herhangi bir nedenle tatmin etmediyse, el ile yoklamayı deneyin..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:122
+msgid "Serial hardware modem"
+msgstr "Seri donanım modem"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:125
+msgid "If you have a true-hardware external serial or internal ISA card (or in some rare cases an internal PCI card), or think you might, click a button to probe. Note that 'ttyS0' is the same as 'com1' in DOS/Windows. Note also, 'ttyS0' is the most likely port, unless you have some other serial device such as a mouse. If the test is succesful then you will be offered to set /dev/modem and basic setup of /etc/wvdial.conf. (Note that these modems are not autodetected at bootup by Puppy, but are probed by the automatic probing.)"
+msgstr "Gerçek donanımlı bir harici seri modeminiz veya dahili bir ISA kartınız varsa (ya da nadir durumlarda dahili bir PCI kart) ya da olabileceğini düşünüyorsanız, yoklamak için bir düğmeye tıklayın. 'ttyS0' ifadesinin DOS/Windows'taki 'com1' ile aynı olduğunu unutmayın. Ayrıca fare gibi başka bir seri aygıtınız yoksa en olası bağlantı noktası 'ttyS0'dır. Test başarılı olursa, /dev/modem'i ayarlama ve /etc/wvdial.conf için temel ayarı yapma seçeneği size sunulur. (Bu modemler Puppy tarafından açılışta otomatik algılanmaz, ancak otomatik yoklama ile yoklanır.)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:165
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:171
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:193
+msgid "PupDial modem Internet dialer"
+msgstr "PupDial modem İnternet çeviricisi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:195
+msgid "Before probing, a basic question: do you want to connect to the Internet using an internal fixed modem, or a removable (USB, serial, PCMCIA) modem?"
+msgstr "Yoklamadan önce temel bir soru: İnternet'e dahili sabit bir modemle mi, yoksa çıkarılabilir bir (USB, seri, PCMCIA) modemle mi bağlanmak istiyorsunuz?"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:196
+msgid "The reason for asking this, is an internal modem will have been detected at bootup, but a 'hotpluggable' external modem may not have have been detected if plugged in after bootup. Also, if you have both, say an internal analog dialup modem, plus a USB modem, PupDial may choose the wrong one -- ticking or unticking the checkbox here will avoid that confusion..."
+msgstr "Bunu sormamızın nedeni şudur: dahili modem açılışta algılanmış olur, ancak 'takılır-çıkarılır' bir harici modem, açılıştan sonra takıldıysa algılanmamış olabilir. Ayrıca, örneğin hem dahili bir analog çevirmeli modeminiz hem de bir USB modeminiz varsa PupDial yanlış olanı seçebilir. Buradaki onay kutusunu işaretlemek veya işaretini kaldırmak bu karışıklığı önler..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:197
+msgid "Tick checkbox if external modem"
+msgstr "Harici modem ise onay kutusunu işaretleyin"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe:239
+msgid "Please wait, probing for modems..."
+msgstr "Lütfen bekleyin, modemler yoklanıyor..."
+

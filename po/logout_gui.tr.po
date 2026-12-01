@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:8
+msgid "Active graphical server"
+msgstr "Etkin grafik sunucu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:10
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:14
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:21
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:25
+msgid "Active window manager"
+msgstr "Etkin pencere yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:15
+msgid "Restart window manager"
+msgstr "Pencere yöneticisini yeniden başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:18
+msgid "Restart LXPanel"
+msgstr "LXPanel'i yeniden başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:22
+msgid "Restart LXPanel+Openbox"
+msgstr "LXPanel+Openbox'ı yeniden başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:26
+msgid "Restart Openbox"
+msgstr "Openbox'ı yeniden başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:32
+msgid "Puppy Log Out"
+msgstr "Puppy Oturumu Kapat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:39
+msgid "Reboot"
+msgstr "Yeniden Başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:44
+msgid "Shut Down"
+msgstr "Kapat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:52
+msgid "Restart graphical server"
+msgstr "Grafik sunucuyu yeniden başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:57
+msgid "Exit to Prompt"
+msgstr "Komut İstemine Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:72
+msgid "Rebuild Menu"
+msgstr "Menüyü Yeniden Oluştur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/logout_gui:81
+msgid "Lock screen"
+msgstr "Ekranı kilitle"
+

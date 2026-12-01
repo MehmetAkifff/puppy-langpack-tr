@@ -1,0 +1,647 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:34
+msgid "No extra SFS files are selected to load at boot time !"
+msgstr "Açılışta yüklenmek üzere ek SFS dosyası seçilmedi!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:35
+msgid "Extra SFS Files"
+msgstr "Ek SFS Dosyaları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:159
+msgid "Do you want to <b>load</b>"
+msgstr "Şu SFS dosyasını <b>yüklemek</b> istiyor musunuz:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:184
+msgid "Loading"
+msgstr "Yükleniyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:210
+msgid "Do you want to <b>unload</b>"
+msgstr "Şu SFS dosyasının <b>yüklemesini kaldırmak</b> istiyor musunuz:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:214
+msgid "Unloading"
+msgstr "Yükleme kaldırılıyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:261
+msgid "Do you want to <b>queue</b>"
+msgstr "Şu SFS dosyasını <b>kuyruğa eklemek</b> istiyor musunuz:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:271
+msgid "Do you want to <b>unqueue</b>"
+msgstr "Şu SFS dosyasını <b>kuyruktan çıkarmak</b> istiyor musunuz:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:306
+msgid "Could not find any SFS to queue."
+msgstr "Kuyruğa eklenecek SFS bulunamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:308
+msgid "PUPMODE = 5"
+msgstr "PUPMODE = 5"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:309
+msgid "(First Boot)"
+msgstr "(İlk Açılış)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:311
+msgid "PUPMODE 5 does not support queueing an SFS"
+msgstr "PUPMODE 5, bir SFS dosyasının sistem açılışında"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:312
+msgid "file for automatic loading at system boot time."
+msgstr "otomatik yüklenmek üzere kuyruğa eklenmesini desteklemez."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:314
+msgid "PUPMODE 5 does support clicking the SFS file in"
+msgstr "PUPMODE 5, Dosya Yöneticisi'nde SFS dosyasına tıklayıp"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:315
+msgid "Filemanager and choosing to load or unload now."
+msgstr "şimdi yüklemeyi veya yüklemesini kaldırmayı seçmeyi destekler."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:320
+msgid "Please select the extra SFS to load at boot time !"
+msgstr "Lütfen açılışta yüklenecek ek SFS dosyasını seçin!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:325
+msgid "View extra SFS files selected to load at boot time"
+msgstr "Açılışta yüklenmek üzere seçilen ek SFS dosyalarını görüntüle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:326
+msgid "Extra SFS"
+msgstr "Ek SFS"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:330
+msgid "Command Line"
+msgstr "Komut Satırı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:331
+msgid "CLI"
+msgstr "CLI"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:333
+msgid "SFS-Load - Command Line"
+msgstr "SFS-Load - Komut Satırı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:333
+msgid "\\nSFS-Load also supports a command-line quiet mode for convenient loading of extra SFS files, in which case the SFS-Load GUI is not required. For example, to automate loading of extra SFS files at boot time, add a command line to a Puppy startup script (such as /etc/rc.d/rc.local) in the following format:\\n\\nCommon Usage\\n•    sfs_load  [-q|--quiet]   [-c|--cli]   [+sfs|-sfs|sfs]...\\n\\nParameters\\n•    -q   (assume yes to all questions)\\n•    -c   (hide the Loading splash-dialog)\\n\\nLoad/Unload by PATH\\n•    +/path/to/sfs   (load SFS if not loaded already)\\n•    -/path/to/sfs   (unload SFS if loaded)\\n•    /path/to/sfs   (toggle load or unload SFS, depending on current state)\\n\\nLoad/Unload by NAME\\n•    +name.sfs   (load SFS in PSUBDIR or root if not loaded already)\\n•    -name.sfs   (unload SFS in PSUBDIR or root if loaded)\\n•    name.sfs   (toggle load or unload SFS, depending on current state)\\n\\nExamples\\n•    load by PATH:   sfs_load -qc +/path/to/sfs-1  /path/to/sfs-2  /path/to/sfs-3...\\n•    load by NAME:   sfs_load -qc +name-1.sfs  name-2.sfs  name-3.sfs...\\n\\n"
+msgstr "\\nSFS-Load, ek SFS dosyalarını kolayca yüklemek için komut satırı sessiz kipini de destekler. Bu durumda SFS-Load arayüzü gerekmez. Örneğin ek SFS dosyalarının açılışta otomatik yüklenmesini sağlamak için Puppy başlangıç betiğine (örneğin /etc/rc.d/rc.local) aşağıdaki biçimde bir komut satırı ekleyin:\\n\\nGenel Kullanım\\n•    sfs_load  [-q|--quiet]   [-c|--cli]   [+sfs|-sfs|sfs]...\\n\\nParametreler\\n•    -q   (tüm sorulara evet kabul edilir)\\n•    -c   (Yükleniyor açılır penceresini gizle)\\n\\nYOL ile Yükleme/Yüklemeyi Kaldırma\\n•    +/path/to/sfs   (SFS yüklü değilse yükle)\\n•    -/path/to/sfs   (SFS yüklüyse yüklemesini kaldır)\\n•    /path/to/sfs   (mevcut duruma göre SFS'yi yükle veya yüklemesini kaldır)\\n\\nAD ile Yükleme/Yüklemeyi Kaldırma\\n•    +name.sfs   (PSUBDIR içindeki veya kök dizindeki SFS yüklü değilse yükle)\\n•    -name.sfs   (PSUBDIR içindeki veya kök dizindeki SFS yüklüyse yüklemesini kaldır)\\n•    name.sfs   (mevcut duruma göre SFS'yi yükle veya yüklemesini kaldır)\\n\\nÖrnekler\\n•    YOL ile yükleme:   sfs_load -qc +/path/to/sfs-1  /path/to/sfs-2  /path/to/sfs-3...\\n•    AD ile yükleme:   sfs_load -qc +name-1.sfs  name-2.sfs  name-3.sfs...\\n\\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:336
+msgid "Info"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:338
+msgid "SFS-Load - INFO"
+msgstr "SFS-Load - BİLGİ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:338
+msgid "\\nThis release of Puppy Linux utilizes an overlay file system with limited support for extra (optional) SFS files that add one or more applications to the underlying file system. With the exception of PUPMODE 5 (first boot), you can use this GUI to queue SFS files for loading at boot time. Specifically, the SFS queue requires a save file/folder for persistence of settings.\\n\\nThe SFS-Load GUI provides a clickable list of available extra SFS files stored with the Puppy SFS boot files. This location would be /mnt/home if you have already created a save file/folder. Select (click) an SFS file to add it to the queue for automatic loading at boot time. Click the SFS file again to remove it from the queue. Loading or unloading an SFS file by this method is not dynamic, so please reboot to activate your selection.\\n\\nAlternatively, you can use Filemanager to load or unload an SFS file. In this scenario, simply click the SFS file of interest and you will have the option to load/unload the SFS immediately (dynamically). Additionally, with the exception of PUPMODE 5 (first boot), you will have the option to queue/unqueue the selected file for loading at boot time. If the SFS file is loaded dynamically, you can later unload without rebooting.\\n\\nIn Puppy Linux with the overlay file system, dynamic loading of SFS files is implemented with multiple symlinks and this process may be associated with increased RAM consumption and prolonged load time if the SFS file is large. Although a dynamically-loaded SFS will add files to the system, any existing files with the same name are not replaced. Such limitations are not present when loading a queued SFS at boot time. Consequently, the preferred method for loading an SFS file is to create a save file/folder, then queue the SFS for loading at boot time.\\n\\n"
+msgstr "\\nPuppy Linux'un bu sürümü, temel dosya sistemine bir veya daha fazla uygulama ekleyen ek (isteğe bağlı) SFS dosyaları için sınırlı destek sunan bir bindirme (overlay) dosya sistemi kullanır. PUPMODE 5 (ilk açılış) dışında, SFS dosyalarını açılışta yüklenmek üzere kuyruğa eklemek için bu arayüzü kullanabilirsiniz. SFS kuyruğunun ayarların kalıcı olması için bir kayıt dosyası/klasörü gerektirdiğini belirtmek gerekir.\\n\\nSFS-Load arayüzü, Puppy SFS açılış dosyalarıyla birlikte saklanan ek SFS dosyalarının tıklanabilir bir listesini sunar. Bir kayıt dosyası/klasörü oluşturduysanız bu konum /mnt/home olur. Açılışta otomatik yüklenmesi için kuyruğa eklemek üzere bir SFS dosyasını seçin (tıklayın). Kuyruktan çıkarmak için SFS dosyasına yeniden tıklayın. Bu yöntemle bir SFS dosyasını yüklemek veya yüklemesini kaldırmak dinamik değildir, bu yüzden seçiminizin etkinleşmesi için lütfen yeniden başlatın.\\n\\nİsterseniz bir SFS dosyasını yüklemek veya yüklemesini kaldırmak için Dosya Yöneticisi'ni de kullanabilirsiniz. Bu durumda ilgili SFS dosyasına tıklamanız yeterlidir. SFS dosyasını hemen (dinamik olarak) yükleme veya yüklemesini kaldırma seçeneğiniz olur. Ayrıca PUPMODE 5 (ilk açılış) dışında, seçilen dosyayı açılışta yüklenmek üzere kuyruğa ekleme veya kuyruktan çıkarma seçeneğiniz de olur. SFS dosyası dinamik olarak yüklendiyse daha sonra yeniden başlatmadan yüklemesini kaldırabilirsiniz.\\n\\nBindirme dosya sistemli Puppy Linux'ta SFS dosyalarının dinamik yüklenmesi birden çok sembolik bağla gerçekleştirilir. Bu işlem, SFS dosyası büyükse artan RAM tüketimi ve uzayan yükleme süresiyle ilişkili olabilir. Dinamik yüklenen bir SFS sisteme dosya ekler, ancak aynı ada sahip mevcut dosyaların yerini almaz. Açılışta kuyruktan yüklenen bir SFS için bu sınırlamalar geçerli değildir. Bu nedenle bir SFS dosyasını yüklemenin tercih edilen yolu, bir kayıt dosyası/klasörü oluşturup SFS'yi açılışta yüklenmek üzere kuyruğa eklemektir.\\n\\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:341
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load.overlay:346
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1620
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:52
+msgid "WARNING!"
+msgstr "UYARI!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:52
+msgid "Cannot INSTALL (Load) or QUEUE (to load next boot)"
+msgstr "SİSTEM dosyalarını veya DOSYA ADINDA BOŞLUK bulunan dosyaları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:52
+msgid "either SYSTEM Files or Files with SPACES in the FILENAME"
+msgstr "KURAMAZ (Yükleyemez) ya da KUYRUĞA (sonraki açılışta yüklenmek üzere) EKLEYEMEZSİNİZ,"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:52
+msgid "as YOU WILL LIKELY TRASH YOUR SYSTEM!"
+msgstr "çünkü SİSTEMİNİZİ BÜYÜK OLASILIKLA BOZARSINIZ!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:52
+msgid "You can safely VIEW (mount) or unmount them"
+msgstr "Bunları güvenle GÖRÜNTÜLEYEBİLİR (bağlayabilir) veya bağlantısını kesebilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:90
+msgid "directory in this sfs will overwrite the system symlink. This will cause problems. Unable to continue with load."
+msgstr "Bu sfs içindeki dizin, sistem sembolik bağının üzerine yazacaktır. Bu sorunlara yol açar. Yüklemeye devam edilemiyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:157
+msgid "on-the-fly"
+msgstr "anında"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:166
+msgid "Load or unload extra sfs files on-the-fly."
+msgstr "Ek sfs dosyalarını anında yükleyin veya yüklemesini kaldırın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:262
+msgid "Wait a moment ..."
+msgstr "Lütfen bekleyin ..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:267
+msgid "Processing..."
+msgstr "İşleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:316
+msgid "An error occured"
+msgstr "Bir hata oluştu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:514
+msgid "Depmod..."
+msgstr "Depmod..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:518
+msgid "Updating font cache..."
+msgstr "Yazı tipi önbelleği güncelleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:623
+msgid "Updating menu..."
+msgstr "Menü güncelleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:652
+msgid "Running script background..."
+msgstr "Betik arka planda çalıştırılıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:799
+msgid "Probing..."
+msgstr "Algılanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:814
+msgid "Choose from the pulldown or drag a sfs file here. Or, you can copy and paste a weblink here."
+msgstr "Açılır listeden seçin veya bir sfs dosyasını buraya sürükleyin. Ya da bir web bağlantısını buraya kopyalayıp yapıştırabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:817
+msgid "Type the path or drag a sfs file here. Or, you can copy and paste a weblink here."
+msgstr "Yolu yazın veya bir sfs dosyasını buraya sürükleyin. Ya da bir web bağlantısını buraya kopyalayıp yapıştırabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:819
+msgid "Browse and select a sfs file."
+msgstr "Göz atıp bir sfs dosyası seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:830
+msgid "Select the sfs file you want to unload."
+msgstr "Yüklemesini kaldırmak istediğiniz sfs dosyasını seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:831
+msgid "Total of mounted SFS ="
+msgstr "Bağlı SFS toplamı ="
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:834
+msgid "Some are not loaded but in the queue."
+msgstr "Bazıları yüklü değil ama kuyrukta."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:837
+msgid "Nothing loaded."
+msgstr "Hiçbir şey yüklü değil."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:842
+msgid "You can load or unload extra SFS files on-the-fly."
+msgstr "Ek SFS dosyalarını anında yükleyebilir veya yüklemesini kaldırabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:844
+msgid "Load SFS"
+msgstr "SFS Yükle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:848
+msgid "Which SFS do you want to load?"
+msgstr "Hangi SFS yüklensin?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:848
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:856
+msgid "Click here after you choose the extra sfs file."
+msgstr "Ek sfs dosyasını seçtikten sonra buraya tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:849
+msgid "Load"
+msgstr "Yükle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:852
+msgid "Unload SFS"
+msgstr "SFS Yüklemesini Kaldır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:856
+msgid "Which SFS do you want to unload?"
+msgstr "Hangi SFS'nin yüklemesi kaldırılsın?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:857
+msgid "Unload"
+msgstr "Yüklemeyi Kaldır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:862
+msgid "Refresh list of loaded sfs."
+msgstr "Yüklü sfs listesini yenile."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:889
+msgid "CD"
+msgstr "CD"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:890
+msgid "internet"
+msgstr "internet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:891
+msgid "network"
+msgstr "ağ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:892
+msgid "RAM"
+msgstr "RAM"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:893
+msgid "Puppy space(RAM but need to copy)"
+msgstr "Puppy alanı (RAM, ancak kopyalanması gerekir)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:894
+msgid "loop device"
+msgstr "döngü aygıtı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:899
+msgid "external storage"
+msgstr "harici depolama"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:900
+msgid "Select the partition to save the SFS file, preferably to be the same place you will save your session as a 'pupsave'."
+msgstr "SFS dosyasının kaydedileceği bölümü seçin. Oturumunuzu 'pupsave' olarak kaydedeceğiniz yerle aynı olması tercih edilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:901
+#, sh-printf-format
+msgid "The SFS file is now at %s."
+msgstr "SFS dosyası artık %s konumunda."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:902
+msgid "You can select 'RAM' if you don't like to touch your Hard Disk, only if you have enough RAM(+swap)."
+msgstr "Sabit diskinize dokunmak istemiyorsanız, yeterli RAM'iniz (+takas) varsa 'RAM' seçebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:903
+msgid "Or, select 'NOCOPY' if you do not like to make a copy of the SFS file."
+msgstr "Ya da SFS dosyasının kopyasını oluşturmak istemiyorsanız 'NOCOPY' seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:904
+msgid "Select 'CD' if you are going to save the session back to the live CD."
+msgstr "Oturumu canlı CD'ye geri kaydedecekseniz 'CD' seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:910
+msgid "Available"
+msgstr "Kullanılabilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:925
+msgid "multisession"
+msgstr "çoklu oturum"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:941
+msgid "Recommended"
+msgstr "Önerilen"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:947
+msgid "Where to save?"
+msgstr "Nereye kaydedilsin?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:984
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1000
+msgid "Downloading..."
+msgstr "İndiriliyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:997
+msgid "There is not enough space to download."
+msgstr "İndirmek için yeterli alan yok."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:997
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2318
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2388
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2457
+msgid "Source"
+msgstr "Kaynak"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:997
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2457
+msgid "Free"
+msgstr "Boş"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1010
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1619
+msgid "Back to SFS_Load"
+msgstr "SFS_Load'a Dön"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1010
+msgid "Skip"
+msgstr "Atla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1085
+msgid "Do you want to run the application right now?"
+msgstr "Uygulamayı şimdi çalıştırmak istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1093
+msgid "Run"
+msgstr "Çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1234
+msgid "Failed to unmount '/mnt/tmp'."
+msgstr "'/mnt/tmp' bağlantısı kesilemedi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1240
+msgid "Failed to create tmpfs '/mnt/tmp'."
+msgstr "'/mnt/tmp' tmpfs'i oluşturulamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1358
+#, sh-format
+msgid "Failed to mount '$EXTRASFS' on '$MNTPNT'."
+msgstr "'$EXTRASFS', '$MNTPNT' konumuna bağlanamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1371
+#, sh-printf-format
+msgid "Failed to append '%s' to unionfs."
+msgstr "'%s', unionfs'e eklenemedi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1533
+msgid "Could not find the loaded point."
+msgstr "Yükleme noktası bulunamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1533
+msgid "Maybe already unloaded."
+msgstr "Belki yüklemesi zaten kaldırılmıştır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1570
+#, sh-printf-format
+msgid "Failed to unload '%s'."
+msgstr "'%s' yüklemesi kaldırılamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1571
+msgid "Some files may be in use. You can try this again after you restart X (From the main menu> Shutdown> Restart X). Click 'No' here."
+msgstr "Bazı dosyalar kullanımda olabilir. X'i yeniden başlattıktan sonra (Ana menü > Kapat > X'i Yeniden Başlat) bunu yeniden deneyebilirsiniz. Burada 'Hayır'a tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1572
+msgid "Or, do you want to remove it from the queue list right now?"
+msgstr "Ya da şimdi kuyruk listesinden kaldırmak istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1573
+msgid "Then it will be unloaded at next boot."
+msgstr "O zaman sonraki açılışta yüklemesi kaldırılacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1597
+#, sh-printf-format
+msgid "The temporary file '%s' is deleted."
+msgstr "'%s' geçici dosyası silindi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1603
+#, sh-printf-format
+msgid "You can also delete '%s' if you want to."
+msgstr "İsterseniz '%s' dosyasını da silebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1619
+msgid "Continue"
+msgstr "Devam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1629
+msgid "queue"
+msgstr "kuyruk"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1656
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:1657
+msgid "You can not install an SFS saved in the /tmp directory \\nwhen running in PUPMODE=5"
+msgstr "PUPMODE=5 ile çalışırken /tmp dizinine kaydedilmiş bir SFS kuramazsınız. \\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2025
+#, sh-printf-format
+msgid "WARNING: Using this under 'PUPMODE=%s' is EXPERIMENTAL."
+msgstr "UYARI: Bunu 'PUPMODE=%s' altında kullanmak DENEYSELDİR."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2028
+msgid "Your Puppy is running under the mode without extra SFS support. But this program can install them using pseudo-PET. It is not exactly the same as loading SFS but may work well in most of case."
+msgstr "Puppy'niz ek SFS desteği olmayan kipte çalışıyor. Ancak bu program, sahte PET kullanarak bunları kurabilir. Bu, SFS yüklemeyle tam olarak aynı değildir ama çoğu durumda iyi çalışabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2031
+msgid "You seem running Puppy without 'pupsave'. Recommended to click 'Cancel' here and reboot PC after making 'pupsave'."
+msgstr "Puppy'yi 'pupsave' olmadan çalıştırıyor gibisiniz. Burada 'İptal'e tıklamanız ve 'pupsave' oluşturduktan sonra bilgisayarı yeniden başlatmanız önerilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2033
+msgid "Or, you need not reboot PC if you use this program after setting it up using the 'pupsaveconfig'. Follow MENU >> Utility >> PupSaveConfig"
+msgstr "Ya da bu programı 'pupsaveconfig' ile ayarladıktan sonra kullanırsanız bilgisayarı yeniden başlatmanız gerekmez. MENÜ >> Yardımcı Programlar >> PupSaveConfig yolunu izleyin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2034
+msgid "But you can load extra SFS files for temporary use(may disappear at the next boot). Click 'OK' if you want to continue."
+msgstr "Ancak geçici kullanım için ek SFS dosyaları yükleyebilirsiniz (sonraki açılışta kaybolabilir). Devam etmek istiyorsanız 'Tamam'a tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2035
+msgid "You can load extra SFS files for temporary use."
+msgstr "Geçici kullanım için ek SFS dosyaları yükleyebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2038
+#, sh-printf-format
+msgid "You seem going to save the session back to the live CD. You can place the extra SFS at '%s' if you want the SFS to persist even after the next boot. Note that the RAM should be large enough."
+msgstr "Oturumu canlı CD'ye geri kaydetmek üzere gibisiniz. SFS'nin sonraki açılıştan sonra da kalıcı olmasını istiyorsanız ek SFS'yi '%s' konumuna yerleştirebilirsiniz. RAM'in yeterince büyük olması gerektiğini unutmayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2043
+msgid "You may need to restart X to reflect changes."
+msgstr "Değişikliklerin yansıması için X'i yeniden başlatmanız gerekebilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2068
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2081
+#, sh-printf-format
+msgid "'%s' is the system file and cannot be removed."
+msgstr "'%s' bir sistem dosyasıdır ve kaldırılamaz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2087
+#, sh-printf-format
+msgid "'%s' seems not currently loaded but in the queue."
+msgstr "'%s' şu anda yüklü değil ama kuyrukta görünüyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2088
+msgid "Do you want to remove it from the queue list?"
+msgstr "Kuyruk listesinden kaldırmak istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2090
+#, sh-printf-format
+msgid "'%s' seems already loaded."
+msgstr "'%s' zaten yüklü görünüyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2091
+msgid "Do you want to unload?"
+msgstr "Yüklemesini kaldırmak istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2103
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2196
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2275
+#, sh-printf-format
+msgid "'%s' not found."
+msgstr "'%s' bulunamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2118
+#, sh-printf-format
+msgid "'%s' does not seem loaded or installed."
+msgstr "'%s' yüklü veya kurulu görünmüyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2131
+#, sh-printf-format
+msgid "'%s' is unloaded."
+msgstr "'%s' yüklemesi kaldırıldı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2144
+#, sh-printf-format
+msgid "'%s' does not seem sfs files."
+msgstr "'%s' bir sfs dosyası gibi görünmüyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2211
+msgid "filesize"
+msgstr "dosya boyutu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2213
+msgid "needs download"
+msgstr "indirme gerekiyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2216
+#, sh-printf-format
+msgid "Do you want to load '%s'?"
+msgstr "'%s' dosyasını yüklemek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2242
+#, sh-printf-format
+msgid "Failed to mount '/dev/%s'."
+msgstr "'/dev/%s' bağlanamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2264
+#, sh-format
+msgid "Failed to download '$EXTRASFS' to '$DESTDIR'."
+msgstr "'$EXTRASFS', '$DESTDIR' konumuna indirilemedi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2305
+#, sh-printf-format
+msgid "%s is found. Do you use it?"
+msgstr "%s bulundu. Bunu kullanıyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2318
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2388
+#, sh-printf-format
+msgid "Could not copy or move. Maybe there is not enough space at '%s'."
+msgstr "Kopyalanamadı veya taşınamadı. Belki '%s' konumunda yeterli alan yoktur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2318
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2388
+msgid "Availble"
+msgstr "Kullanılabilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2322
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2372
+#, sh-format
+msgid "Failed to copy '$EXTRASFS' to '$DESTDIR'."
+msgstr "'$EXTRASFS', '$DESTDIR' konumuna kopyalanamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2324
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2374
+#, sh-format
+msgid "'$EXTRASFS' is copied to '$DESTDIR'."
+msgstr "'$EXTRASFS', '$DESTDIR' konumuna kopyalandı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2330
+msgid "The SFS file is preferably to be at the same place you will save your session as a 'pupsave'."
+msgstr "SFS dosyasının, oturumunuzu 'pupsave' olarak kaydedeceğiniz yerle aynı yerde olması tercih edilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2334
+#, sh-format
+msgid "Do you want to move '$EXTRASFS' to '$DESTDIR'(recommended)?"
+msgstr "'$EXTRASFS' dosyasını '$DESTDIR' konumuna taşımak istiyor musunuz (önerilir)?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2335
+msgid "Move"
+msgstr "Taşı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2336
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2345
+msgid "Copy"
+msgstr "Kopyala"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2337
+msgid "No Copy"
+msgstr "Kopyalama"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2341
+#, sh-format
+msgid "Do you want to copy '$EXTRASFS' to '$DESTDIR'?"
+msgstr "'$EXTRASFS' dosyasını '$DESTDIR' konumuna kopyalamak istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2341
+msgid "You need not copy if the SFS file is on the live CD(from which you booted off your Puppy)"
+msgstr "SFS dosyası canlı CD'deyse (Puppy'yi açtığınız CD) kopyalamanız gerekmez"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2343
+#, sh-format
+msgid "Do you want to copy '$EXTRASFS' to '$DESTDIR'(recommended)?"
+msgstr "'$EXTRASFS' dosyasını '$DESTDIR' konumuna kopyalamak istiyor musunuz (önerilir)?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2346
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2361
+#, sh-format
+msgid "Failed to move '$EXTRASFS' to '$DESTDIR'."
+msgstr "'$EXTRASFS', '$DESTDIR' konumuna taşınamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2362
+#, sh-format
+msgid "'$EXTRASFS' is moved to '$DESTDIR'."
+msgstr "'$EXTRASFS', '$DESTDIR' konumuna taşındı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2382
+#, sh-printf-format
+msgid "Failed to load '%s'."
+msgstr "'%s' yüklenemedi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2405
+msgid "NOTE: Loading the SFS is temporary. It may be unloaded at the next boot."
+msgstr "NOT: SFS'nin yüklenmesi geçicidir. Sonraki açılışta yüklemesi kaldırılabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2407
+msgid "Do not remove or move the file unless you unload it."
+msgstr "Yüklemesini kaldırmadıkça dosyayı kaldırmayın veya taşımayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2408
+msgid "But you can remove or move the original if you want to."
+msgstr "Ancak isterseniz özgün dosyayı kaldırabilir veya taşıyabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2410
+#, sh-printf-format
+msgid "'%s' is successfully loaded."
+msgstr "'%s' başarıyla yüklendi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2457
+msgid "There is not enough space to install."
+msgstr "Kurmak için yeterli alan yok."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2487
+msgid "Failed to copy some files to root file system."
+msgstr "Bazı dosyalar kök dosya sistemine kopyalanamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2510
+#, sh-printf-format
+msgid "'%s' is deleted."
+msgstr "'%s' silindi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/sfs_load:2516
+#, sh-printf-format
+msgid "'%s' is installed."
+msgstr "'%s' kuruldu."
+
+#: woof-code/rootfs-skeleton/usr/sbin/extrasfsfind:133
+msgid "Do you want to load/install these packages?"
+msgstr "Bu paketleri yüklemek/kurmak istiyor musunuz?"
+

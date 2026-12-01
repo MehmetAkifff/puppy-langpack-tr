@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:34
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:130
+msgid "Startup Apps"
+msgstr "Başlangıç Uygulamaları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:34
+msgid "Are you sure you want to delete"
+msgstr "Şunu silmek istediğinizden emin misiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:48
+msgid "Disabling"
+msgstr "Devre dışı bırakılıyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:48
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:90
+msgid "from startup."
+msgstr "(başlangıçtan)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:65
+msgid "Enabling"
+msgstr "Etkinleştiriliyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:65
+msgid "at startup."
+msgstr "(başlangıçta)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:90
+msgid "Deleting"
+msgstr "Siliniyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:95
+msgid "Aborting deletion of"
+msgstr "Silme iptal ediliyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:98
+msgid "Error in"
+msgstr "Hata:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:102
+msgid "Successfully deleted"
+msgstr "Başarıyla silindi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:103
+msgid "Error reading startup list."
+msgstr "Başlangıç listesi okunurken hata oluştu."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:113
+msgid "is invalid."
+msgstr "geçersiz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:115
+msgid "adding"
+msgstr "Ekleniyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:115
+msgid "to startup"
+msgstr "(başlangıca)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:132
+msgid "This applications controls what apps are set to start when X windows starts on your system. These apps include the notification icons in the system tray and some other hidden services that need the graphical server to be running."
+msgstr "Bu uygulama, X pencere sisteminiz başlarken hangi uygulamaların başlatılacağını denetler. Bu uygulamalar arasında sistem tepsisindeki bildirim simgeleri ve grafik sunucusunun çalışıyor olmasını gerektiren bazı gizli hizmetler bulunur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:133
+msgid "Enable, Disable or Delete"
+msgstr "Etkinleştir, Devre Dışı Bırak veya Sil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:133
+msgid "Add to Startup"
+msgstr "Başlangıca Ekle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:135
+msgid "Current Startup Apps"
+msgstr "Geçerli Başlangıç Uygulamaları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:137
+msgid "<b>Remove</b> an app from startup by highlighting in the left pane and pressing <b>FORWARD BUTTON</b>."
+msgstr "Bir uygulamayı başlangıçtan <b>kaldırmak</b> için sol bölmede vurgulayın ve <b>İLERİ DÜĞMESİNE</b> basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:138
+msgid "<b>Add</b> an app to startup by highlighting in the right pane and pressing <b>BACKWARD BUTTON</b>."
+msgstr "Bir uygulamayı başlangıca <b>eklemek</b> için sağ bölmede vurgulayın ve <b>GERİ DÜĞMESİNE</b> basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:139
+msgid "To <b>delete</b> an app, highlight it in the left pane and press the trash icon."
+msgstr "Bir uygulamayı <b>silmek</b> için sol bölmede vurgulayın ve çöp kutusu simgesine basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:139
+msgid "Use with caution."
+msgstr "Dikkatli kullanın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:145
+msgid "Enabled apps"
+msgstr "Etkin uygulamalar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:176
+msgid "Disabled apps"
+msgstr "Devre dışı uygulamalar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:183
+msgid "Add Startup Apps"
+msgstr "Başlangıç Uygulamaları Ekle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:185
+msgid "To add an app to startup type its executable name and press "
+msgstr "Bir uygulamayı başlangıca eklemek için çalıştırılabilir adını yazın ve şuna basın: "
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:186
+msgid "Add an optional argument in the second field."
+msgstr "İsteğe bağlı bir argümanı ikinci alana ekleyin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:187
+msgid "Special Characters need to be escaped with a backslash."
+msgstr "Özel karakterlerin başına ters eğik çizgi konmalıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:214
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wmstartups:219
+msgid "Ok"
+msgstr "Tamam"
+

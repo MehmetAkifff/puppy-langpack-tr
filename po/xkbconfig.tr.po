@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:40
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:168
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:220
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:280
+msgid "ERROR"
+msgstr "HATA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:41
+msgid "An Error has occured! Try again."
+msgstr "Bir hata oluştu! Yeniden deneyin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:42
+msgid "XkbConfigmanager!"
+msgstr "XkbConfigmanager!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:43
+msgid "Changes applied successfuly!"
+msgstr "Değişiklikler başarıyla uygulandı!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:155
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:637
+msgid "XKB Configuration Manager"
+msgstr "XKB Yapılandırma Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:155
+msgid "For the changes to effect you must restart X... Would you like to restart X now?"
+msgstr "Değişikliklerin etkili olması için X'i yeniden başlatmalısınız... X'i şimdi yeniden başlatmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:168
+msgid "Your xorg.conf file does not contain any XkbLayout options!"
+msgstr "xorg.conf dosyanız hiçbir XkbLayout seçeneği içermiyor!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:184
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:204
+msgid "Configure Xkb Layout"
+msgstr "Xkb Düzenini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:184
+msgid "Change"
+msgstr "Değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:184
+msgid "Add"
+msgstr "Ekle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:184
+msgid "What would you like to do:\nadd another layout or change the current one"
+msgstr "Ne yapmak istersiniz:\nbaşka bir düzen ekleyin ya da mevcut olanı değiştirin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:187
+msgid "Aborted"
+msgstr "İptal edildi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:189
+msgid "Please select the layout you would like to\nreplace it with, then press OK"
+msgstr "Lütfen onun yerine geçecek düzeni seçin,\nardından Tamam'a basın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:192
+msgid "Please select the layout you would like to\nadd, then press OK"
+msgstr "Lütfen eklemek istediğiniz düzeni seçin,\nardından Tamam'a basın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:196
+msgid "If you wish to remove one of the above, select\nit in the list below, then press OK.\nTo add an additional layout, select it and press OK."
+msgstr "Yukarıdakilerden birini kaldırmak istiyorsanız, aşağıdaki\nlistede seçin ve Tamam'a basın.\nBir düzen daha eklemek için onu seçin ve Tamam'a basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:204
+msgid "You are currently using the following layout(s)"
+msgstr "Şu anda şu düzenleri kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:220
+msgid "Sorry! No more than 4 layouts are allowed..."
+msgstr "Maalesef! 4'ten fazla düzene izin verilmiyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:280
+msgid "Your xorg.conf file does not contain any XkbModel options!"
+msgstr "xorg.conf dosyanız hiçbir XkbModel seçeneği içermiyor!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:289
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:510
+msgid "Select XkbModel"
+msgstr "XkbModel Seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:289
+msgid "Here is a list of all the keyboard models available.\nThe model you are currently using is:"
+msgstr "Kullanılabilir tüm klavye modellerinin listesi aşağıdadır.\nŞu anda kullandığınız model:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:294
+msgid "To replace it, please select one and press OK\nTo keep the current model, press cancel..."
+msgstr "Değiştirmek için lütfen birini seçin ve Tamam'a basın\nMevcut modeli korumak için İptal'e basın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:340
+msgid "To change it, select a new one below, then press OK.\nTo remove it, select it below and press OK.\nTo abort press cancel."
+msgstr "Değiştirmek için aşağıdan yeni birini seçin, ardından Tamam'a basın.\nKaldırmak için aşağıdan seçin ve Tamam'a basın.\nİptal etmek için İptal'e basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:344
+msgid "Please select the setting you would like to use, then press OK.\nTo abort, press cancel."
+msgstr "Lütfen kullanmak istediğiniz ayarı seçin, ardından Tamam'a basın.\nİptal etmek için İptal'e basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:401
+msgid "Configure ALT/WIN Xkb Option"
+msgstr "ALT/WIN Xkb Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:402
+msgid "You are currently using the following altwin setting"
+msgstr "Şu anda şu altwin ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:409
+msgid "Configure CapsLock Xkb Option"
+msgstr "CapsLock Xkb Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:410
+msgid "You are currently using the following CapsLock setting"
+msgstr "Şu anda şu CapsLock ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:417
+msgid "Configure COMPOSE Xkb Option"
+msgstr "COMPOSE Xkb Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:418
+msgid "You are currently using the following COMPOSE setting"
+msgstr "Şu anda şu COMPOSE ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:425
+msgid "Configure CONTROL KEY Option"
+msgstr "CONTROL TUŞU Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:426
+msgid "You are currently using the following Control Key setting"
+msgstr "Şu anda şu Control Tuşu ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:433
+msgid "Configure Eurosign Option"
+msgstr "Euro İşareti Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:434
+msgid "You are currently using the following Eurosign setting"
+msgstr "Şu anda şu Euro işareti ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:441
+msgid "Configure Group Xkb Option"
+msgstr "Grup Xkb Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:442
+msgid "You are currently using the following Group setting"
+msgstr "Şu anda şu Grup ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:449
+msgid "Configure LED Xkb Option"
+msgstr "LED Xkb Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:450
+msgid "You are currently using the following LED setting"
+msgstr "Şu anda şu LED ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:457
+msgid "Configure Third level Xkb Option"
+msgstr "Üçüncü Düzey Xkb Seçeneğini Yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:458
+msgid "You are currently using the following Third level setting"
+msgstr "Şu anda şu Üçüncü düzey ayarını kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:488
+msgid "You are currently using the following variants"
+msgstr "Şu anda şu varyantları kullanıyorsunuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:491
+msgid "To remove a variant, select it in the list below and press OK.\nTo add a new one, select it and press OK.\n\nNOTE: if you select a variant for a layout that already has one,\n the new one will replace the old."
+msgstr "Bir varyantı kaldırmak için aşağıdaki listeden seçin ve Tamam'a basın.\nYenisini eklemek için onu seçin ve Tamam'a basın.\n\nNOT: zaten varyantı olan bir düzen için varyant seçerseniz,\n yenisi eskisinin yerini alır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:498
+msgid "Please select the variant you would like to add, then press OK."
+msgstr "Lütfen eklemek istediğiniz varyantı seçin, ardından Tamam'a basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:553
+msgid "layout"
+msgstr "düzen"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:553
+msgid "No variants available for"
+msgstr "Şunun için kullanılabilir varyant yok:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:639
+msgid "This tool lets you modify the keyboard settings"
+msgstr "Bu araç klavye ayarlarını değiştirmenizi sağlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:646
+msgid "Layouts"
+msgstr "Düzenler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:653
+msgid "L. Variants"
+msgstr "Düzen Varyantları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:660
+msgid "Keyboard Model"
+msgstr "Klavye Modeli"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:665
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:667
+msgid "Group Shift/Lock behavior"
+msgstr "Grup Shift/Lock davranışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:674
+msgid "Third level choosers"
+msgstr "Üçüncü düzey seçiciler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:681
+msgid "Control key position"
+msgstr "Control tuşu konumu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:688
+msgid "Keyboard LED to show alternative group"
+msgstr "Alternatif grubu gösteren klavye LED'i"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:695
+msgid "CapsLock key behavior"
+msgstr "CapsLock tuşu davranışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:702
+msgid "Alt/Win key behavior"
+msgstr "Alt/Win tuşu davranışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:709
+msgid "Compose key position"
+msgstr "Compose tuşu konumu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:716
+msgid "Adding the EuroSign to certain keys"
+msgstr "Bazı tuşlara Euro işareti ekleme"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:727
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xkbconfigmanager:732
+msgid "Exit"
+msgstr "Çıkış"
+

@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:54
+msgid "<b><span color='blue'>Simple Network Setup</span></b>.\nThis is a simple network setup tool. Not as many features as the Network Wizard, for example requires the network to have a DHCP server (the vast majority of cases). <b>Recommended for most people.</b>"
+msgstr "<b><span color='blue'>Basit Ağ Kurulumu</span></b>.\nBu, basit bir ağ kurulum aracıdır. Ağ Sihirbazı kadar çok özelliği yoktur, örneğin ağın bir DHCP sunucusuna sahip olmasını gerektirir (vakaların büyük çoğunluğunda öyledir). <b>Çoğu kişi için önerilir.</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:57
+msgid "<b><span color='blue'>Simple Network Setup</span></b>.\nThis is a simple network setup tool. Not as many features as the Network Wizard, for example requires the network to have a DHCP server (the vast majority of cases). <b>User-friendly legacy network tool.</b>"
+msgstr "<b><span color='blue'>Basit Ağ Kurulumu</span></b>.\nBu, basit bir ağ kurulum aracıdır. Ağ Sihirbazı kadar çok özelliği yoktur, örneğin ağın bir DHCP sunucusuna sahip olmasını gerektirir (vakaların büyük çoğunluğunda öyledir). <b>Kullanıcı dostu eski bir ağ aracıdır.</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:62
+msgid "<b><span color='blue'>Frisbee</span></b>.\nThis is a tool developed by Jemimah. Mostly for wireless connectivity for laptops, but also can handle ethernet connection. <b>Good for wireless roaming.</b>"
+msgstr "<b><span color='blue'>Frisbee</span></b>.\nBu, Jemimah tarafından geliştirilen bir araçtır. Çoğunlukla dizüstü bilgisayarların kablosuz bağlantısı içindir, ancak ethernet bağlantısını da yönetebilir. <b>Kablosuz dolaşım için iyidir.</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:67
+msgid "<b><span color='blue'>Network Wizard</span></b>.\nThis is a sophisticated tool for network setup. It is for both wired (ethernet) and wireless connectivity, <b>with more configuration features</b> than SNS."
+msgstr "<b><span color='blue'>Ağ Sihirbazı</span></b>.\nBu, ağ kurulumu için gelişmiş bir araçtır. Hem kablolu (ethernet) hem de kablosuz bağlantı içindir ve SNS'ye göre <b>daha fazla yapılandırma özelliği</b> sunar."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:72
+msgid "<b><span color='blue'>PeasyWiFi</span></b>.\nThis is a tool developed by rcrsn51. Mostly for wireless connectivity, but also can handle ethernet connections. <b>Good for precise control and multiple networks.</b>"
+msgstr "<b><span color='blue'>PeasyWiFi</span></b>.\nBu, rcrsn51 tarafından geliştirilen bir araçtır. Çoğunlukla kablosuz bağlantı içindir, ancak ethernet bağlantılarını da yönetebilir. <b>Hassas denetim ve birden çok ağ için iyidir.</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:77
+msgid "<b><span color='blue'>BBWireless</span></b>.\nThis is a tool developed for the command line interface for wireless connectivity. A virtual terminal will open when you click the button and run <b>bbwireless.sh</b> in that window. NOTE: experimental"
+msgstr "<b><span color='blue'>BBWireless</span></b>.\nBu, kablosuz bağlantı için komut satırı arayüzüne yönelik geliştirilmiş bir araçtır. Düğmeye tıkladığınızda bir sanal uçbirim açılır ve o pencerede <b>bbwireless.sh</b> çalıştırılır. NOT: deneysel"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:82
+msgid "<b><span color='blue'>ConnMan</span></b>.\nThis is a simple and fast tool that provides IPv4 and IPv6 connectvity via Ethernet, WiFi, WiFi Direct, Bluetooth, mobile/cellular (needs ofono), VPN (needs openvpn) and USB. <b>Recommended.</b>"
+msgstr "<b><span color='blue'>ConnMan</span></b>.\nBu, Ethernet, WiFi, WiFi Direct, Bluetooth, mobil/hücresel (ofono gerekir), VPN (openvpn gerekir) ve USB üzerinden IPv4 ve IPv6 bağlantısı sağlayan basit ve hızlı bir araçtır. <b>Önerilir.</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:88
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:203
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:249
+msgid "Network Connection Wizard"
+msgstr "Ağ Bağlantı Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:90
+msgid "These are the choices of GUI tool that you can use to connect to a network (and Internet)..."
+msgstr "Bir ağa (ve internete) bağlanmak için kullanabileceğiniz grafik arayüzlü araç seçenekleri şunlardır..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:101
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:155
+msgid "Connection Manager"
+msgstr "Bağlantı Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:156
+msgid "Simple Network Setup"
+msgstr "Basit Ağ Kurulumu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:157
+msgid "Network Wizard"
+msgstr "Ağ Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:158
+msgid "Frisbee"
+msgstr "Frisbee"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:159
+msgid "PeasyWiFi"
+msgstr "PeasyWiFi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:160
+msgid "(unknown)"
+msgstr "(bilinmiyor)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:165
+msgid "These interfaces are active:"
+msgstr "Şu arayüzler etkin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:168
+msgid "No interfaces are active."
+msgstr "Etkin arayüz yok."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:171
+msgid "This network tool will be used for future boots:"
+msgstr "Sonraki açılışlarda bu ağ aracı kullanılacak:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:188
+msgid "To start this tool from the connect desktop icon, click the <u>Set as default</u> button."
+msgstr "Bu aracı bağlan masaüstü simgesinden başlatmak için <u>Varsayılan yap</u> düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:192
+msgid "To start this tool from the 'Setup networking' option of the tray network monitor icon, click the <u>Set as default</u> button."
+msgstr "Bu aracı sistem tepsisindeki ağ izleyici simgesinin 'Ağı kur' seçeneğinden başlatmak için <u>Varsayılan yap</u> düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:196
+msgid "To start this tool from the connect desktop icon or the 'Setup networking' option of the tray network monitor icon, click the <u>Set as default</u> button."
+msgstr "Bu aracı bağlan masaüstü simgesinden ya da sistem tepsisindeki ağ izleyici simgesinin 'Ağı kur' seçeneğinden başlatmak için <u>Varsayılan yap</u> düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:205
+msgid "You have finished running"
+msgstr "Çalıştırmayı bitirdiğiniz araç:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:211
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:216
+msgid "Try a different tool"
+msgstr "Başka Araç Dene"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:211
+msgid "if you would like to try one of the other network setup tools."
+msgstr "düğmesine tıklayarak diğer ağ kurulum araçlarından birini deneyebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:222
+msgid "Set as default"
+msgstr "Varsayılan yap"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_2nd:226
+msgid "Ok"
+msgstr "Tamam"
+

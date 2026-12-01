@@ -1,0 +1,1154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:17
+#, sh-format
+msgid "Attempting connection through $GPRSDEV to APN $GPRSAPN..."
+msgstr "$GPRSDEV üzerinden $GPRSAPN APN'sine bağlanılmaya çalışılıyor..."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:31
+#, sh-format
+msgid "Starting PPP daemon for $GPRSDEV"
+msgstr "$GPRSDEV için PPP arka plan programı başlatılıyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:42
+#, sh-format
+msgid "Exit status is $STATUS"
+msgstr "Çıkış durumu: $STATUS"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:43
+#, sh-format
+msgid "pppd exit status for $GPRSDEV is $STATUS"
+msgstr "$GPRSDEV için pppd çıkış durumu: $STATUS"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:46
+msgid "CONNECTED"
+msgstr "BAĞLANDI"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:49
+msgid "NOT CONNECTED"
+msgstr "BAĞLI DEĞİL"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:64
+#, sh-format
+msgid "Attempting connection to APN $GPRSAPN."
+msgstr "$GPRSAPN APN'sine bağlanılmaya çalışılıyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:64
+msgid "Please wait."
+msgstr "Lütfen bekleyin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:71
+#, sh-format
+msgid "Frisbee $VERSION - GPRS Connection Log"
+msgstr "Frisbee $VERSION - GPRS Bağlantı Günlüğü"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:71
+msgid "NOTICE: If log shows a failure to connect, click DISCONNECT to exit."
+msgstr "BİLDİRİM: Günlük bağlantı hatası gösteriyorsa, çıkmak için BAĞLANTIYI KES düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:71
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1529
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1622
+msgid "DISCONNECT or stop trying"
+msgstr "BAĞLANTIYI KES veya denemeyi bırak"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:71
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1529
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1622
+msgid "CLOSE window but stay online"
+msgstr "Pencereyi KAPAT ama çevrimiçi kal"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:121
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1529
+msgid "Frisbee GPRS Connection Log"
+msgstr "Frisbee GPRS Bağlantı Günlüğü"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:121
+msgid "The attempt to connect was unsuccessful:"
+msgstr "Bağlantı denemesi başarısız oldu:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:121
+msgid "Close"
+msgstr "Kapat"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:124
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:119
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:121
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:123
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:125
+msgid "Frisbee GPRS Connect"
+msgstr "Frisbee GPRS Bağlantısı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:124
+msgid "Cannot connect."
+msgstr "Bağlanılamıyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:124
+#, sh-format
+msgid "Modem device '$GPRSDEV' is not accessable."
+msgstr "'$GPRSDEV' modem aygıtına erişilemiyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-connect:124
+msgid "It might not be plugged in."
+msgstr "Takılı olmayabilir."
+
+#: woof-code/rootfs-packages/frisbee/pinstall.sh:83
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:70
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:73
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:71
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:78
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:92
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:97
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:133
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:139
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:148
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:159
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:169
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:178
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:188
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:196
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:210
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:225
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:237
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:255
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:263
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:272
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:281
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:287
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:294
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:300
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:311
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:327
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:335
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:348
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:358
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:363
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:373
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:408
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:416
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:423
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:442
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:526
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:534
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:540
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:552
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1056
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1103
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1107
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1111
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1116
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1133
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1178
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1182
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1186
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1191
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1208
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1245
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1252
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1260
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1267
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1276
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1284
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1295
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1307
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1316
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1325
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1339
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1343
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1512
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1515
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1639
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1642
+msgid "Frisbee"
+msgstr "Frisbee"
+
+#: woof-code/rootfs-packages/frisbee/pinstall.sh:83
+msgid "Yes, set as default"
+msgstr "Evet, varsayılan yap"
+
+#: woof-code/rootfs-packages/frisbee/pinstall.sh:83
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-packages/frisbee/pinstall.sh:83
+msgid "Frisbee is installed as one of the Connect Wizard network manager options."
+msgstr "Frisbee, Bağlantı Sihirbazı ağ yöneticisi seçeneklerinden biri olarak kuruldu."
+
+#: woof-code/rootfs-packages/frisbee/pinstall.sh:83
+msgid "Do you want frisbee to be the default network manager?"
+msgstr "Frisbee'nin varsayılan ağ yöneticisi olmasını istiyor musunuz?"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:41
+msgid "Checking network devices"
+msgstr "Ağ aygıtları denetleniyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:51
+msgid "If internet service provider requires PPPoE, click this button and enter the specifics below."
+msgstr "İnternet servis sağlayıcınız PPPoE gerektiriyorsa bu düğmeye tıklayın ve ayrıntıları aşağıya girin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:54
+msgid "Disabled due to absence of Roaring Penguin PPPoE package."
+msgstr "Roaring Penguin PPPoE paketi bulunmadığından devre dışı."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:70
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1486
+msgid "None detected"
+msgstr "Hiçbiri algılanmadı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:195
+#, sh-format
+msgid "Frisbee $VERSION - Manage Saved Network Profiles"
+msgstr "Frisbee $VERSION - Kayıtlı Ağ Profillerini Yönet"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:197
+msgid "Select a Profile to Edit or Delete"
+msgstr "Düzenlemek veya Silmek İçin Bir Profil Seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:201
+msgid "ID   | SSID                               |BSSID                 |Flags"
+msgstr "ID   | SSID                               |BSSID                 |Bayraklar"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:266
+msgid "To change the SSID, you must delete the profile and add it again"
+msgstr "SSID'yi değiştirmek için profili silip yeniden eklemeniz gerekir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:271
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:276
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:281
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:286
+msgid "If you need to change this, delete the profile and add the network again; encryption settings are automatically detected"
+msgstr "Bunu değiştirmeniz gerekiyorsa profili silip ağı yeniden ekleyin; şifreleme ayarları otomatik olarak algılanır"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:293
+msgid "Wpa_supplicant will not try to connect to a network that is disabled"
+msgstr "Wpa_supplicant, devre dışı bir ağa bağlanmayı denemez"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:294
+msgid "Network Enabled"
+msgstr "Ağ Etkin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:303
+msgid "Priority"
+msgstr "Öncelik"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:305
+msgid "Wpa_supplicant will prefer to connect to the network with the largest number in the Priority field"
+msgstr "Wpa_supplicant, Öncelik alanındaki sayısı en büyük olan ağa bağlanmayı tercih eder"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:316
+msgid "Identity"
+msgstr "Kimlik"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:318
+msgid "Enter your EAP authorisation identifier, if required."
+msgstr "Gerekiyorsa EAP yetkilendirme kimliğinizi girin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:327
+msgid "Key or Password"
+msgstr "Anahtar veya Parola"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:329
+msgid "Enter your ASCII or HEX key or password here; for best results with WEP, use the HEX key"
+msgstr "ASCII veya HEX anahtarınızı ya da parolanızı buraya girin; WEP için en iyi sonucu HEX anahtarı verir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:340
+msgid "DHCP Settings"
+msgstr "DHCP Ayarları"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:343
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:791
+msgid "Request IP address and routing information from a DHCP server"
+msgstr "IP adresini ve yönlendirme bilgilerini bir DHCP sunucusundan iste"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:344
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:792
+msgid "Auto DHCP"
+msgstr "Otomatik DHCP"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:354
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:760
+msgid "Static IP Address"
+msgstr "Statik IP Adresi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:356
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:761
+msgid "Enter static IP address"
+msgstr "Statik IP adresini girin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:366
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:771
+msgid "Subnet Mask"
+msgstr "Alt Ağ Maskesi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:368
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:773
+msgid "Enter subnet mask"
+msgstr "Alt ağ maskesini girin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:379
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:782
+msgid "Gateway"
+msgstr "Ağ Geçidi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:381
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:783
+msgid "Enter gateway IP address"
+msgstr "Ağ geçidinin IP adresini girin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:390
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:802
+msgid "DNS Server 1"
+msgstr "DNS Sunucusu 1"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:392
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:804
+msgid "Enter the IP address for the DNS server"
+msgstr "DNS sunucusunun IP adresini girin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:401
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:813
+msgid "DNS Server 2"
+msgstr "DNS Sunucusu 2"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:403
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:815
+msgid "Enter IP address for backup DNS server; this field is optional"
+msgstr "Yedek DNS sunucusunun IP adresini girin; bu alan isteğe bağlıdır"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:415
+msgid "Select a profile, make changes, then click this button to save the changes"
+msgstr "Bir profil seçin, değişiklikleri yapın, ardından değişiklikleri kaydetmek için bu düğmeye tıklayın"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:417
+msgid "Save Profile"
+msgstr "Profili Kaydet"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:431
+msgid "Delete the selected profile"
+msgstr "Seçili profili sil"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:433
+msgid "Delete Profile"
+msgstr "Profili Sil"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:465
+msgid "Generate an archive file containing diagnostic logs and data."
+msgstr "Tanılama günlüklerini ve verilerini içeren bir arşiv dosyası oluştur."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:468
+msgid "Disabled due to absence of 'pdiag' package that creates diagnostic archive file."
+msgstr "Tanılama arşiv dosyasını oluşturan 'pdiag' paketi bulunmadığından devre dışı."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:475
+#, sh-format
+msgid "Frisbee $VERSION - Wireless Diagnostic Tools"
+msgstr "Frisbee $VERSION - Kablosuz Tanılama Araçları"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:478
+#, sh-format
+msgid "Status of $INTERFACE"
+msgstr "$INTERFACE durumu"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:486
+msgid "Log wpa_supplicant activities; restart networks to activate - creates large /tmp/wpa_supplicant.log file"
+msgstr "wpa_supplicant etkinliklerini günlüğe kaydet; etkinleştirmek için ağları yeniden başlatın, büyük bir /tmp/wpa_supplicant.log dosyası oluşturur"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:489
+msgid "Enable Debug Logging"
+msgstr "Hata Ayıklama Günlüğünü Etkinleştir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:494
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:667
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:839
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1132
+msgid "Refresh"
+msgstr "Yenile"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:502
+msgid "WPA_Supplicant Tools"
+msgstr "WPA_Supplicant Araçları"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:505
+msgid "View the wpa_supplicant log file"
+msgstr "wpa_supplicant günlük dosyasını görüntüle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:507
+msgid "View Log"
+msgstr "Günlüğü Görüntüle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:508
+msgid "Frisbee - Wpa_Supplicant Log"
+msgstr "Frisbee - Wpa_Supplicant Günlüğü"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:512
+msgid "Edit the wpa_supplicant configuration file"
+msgstr "wpa_supplicant yapılandırma dosyasını düzenle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:514
+msgid "Edit Configuration"
+msgstr "Yapılandırmayı Düzenle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:519
+msgid "Control Wi-Fi Protected Access by command line interface commands to wpa_supplicant"
+msgstr "Wi-Fi Korumalı Erişimi, wpa_supplicant'a komut satırı arayüzü komutları vererek denetle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:521
+msgid "Control WPA Functions"
+msgstr "WPA İşlevlerini Denetle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:527
+msgid "Other Actions"
+msgstr "Diğer Eylemler"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:530
+msgid "Set ap_scan parameter"
+msgstr "ap_scan parametresini ayarla"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:532
+msgid "Set AP scan mode"
+msgstr "AP tarama kipini ayarla"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:539
+msgid "Generate Diagnostic Data"
+msgstr "Tanılama Verisi Oluştur"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:590
+msgid "Enable wireless networking"
+msgstr "Kablosuz ağı etkinleştir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:593
+msgid "Enable Wireless"
+msgstr "Kablosuzu Etkinleştir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:614
+msgid "Connect last-used, available wireless network automatically when Puppy starts; must be checked to retain any saved network profiles (because the configuration file is only temporary, for current session)"
+msgstr "Son kullanılan, erişilebilir kablosuz ağa Puppy başlarken otomatik bağlan; kayıtlı ağ profillerinin korunması için işaretli olmalıdır (çünkü yapılandırma dosyası yalnızca geçerli oturum için geçicidir)"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:617
+msgid "Connect WiFi Automatically"
+msgstr "Wi-Fi'ye Otomatik Bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:624
+msgid "Select an interface, if you have multiple wireless cards"
+msgstr "Birden fazla kablosuz kartınız varsa bir arayüz seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:625
+msgid "Change Interface"
+msgstr "Arayüzü Değiştir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:629
+msgid "Diagnose wireless problems"
+msgstr "Kablosuz sorunlarını tanıla"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:630
+msgid "Diagnostics"
+msgstr "Tanılama"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:636
+#, sh-format
+msgid "Scan results for $INTERFACE"
+msgstr "$INTERFACE için tarama sonuçları"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:641
+msgid "BSSID                  |Freq  |Strength|SSID              |Encryption"
+msgstr "BSSID                  |Frek. |Güç     |SSID              |Şifreleme"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:647
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:651
+msgid "Connection status"
+msgstr "Bağlantı durumu"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:655
+msgid "Connect to selected network"
+msgstr "Seçili ağa bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:657
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1160
+msgid "Connect"
+msgstr "Bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:666
+msgid "Update the network list and resume periodic scanning for networks"
+msgstr "Ağ listesini güncelle ve ağların düzenli taranmasına devam et"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:679
+msgid "Edit or delete saved network profiles"
+msgstr "Kayıtlı ağ profillerini düzenle veya sil"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:680
+msgid "Manage Saved Networks"
+msgstr "Kayıtlı Ağları Yönet"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:683
+msgid "Restart the wpa_supplicant daemon"
+msgstr "wpa_supplicant arka plan programını yeniden başlat"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:685
+msgid "Restart Networks"
+msgstr "Ağları Yeniden Başlat"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:686
+msgid "Resetting network processes"
+msgstr "Ağ işlemleri sıfırlanıyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:712
+msgid "Interface   | Type                                        |Action"
+msgstr "Arayüz      | Tür                                         |Eylem"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:745
+msgid "Tell dhcpcd to ignore this interface"
+msgstr "dhcpcd'ye bu arayüzü yok saymasını söyle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:746
+msgid "Ignore"
+msgstr "Yok Say"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:822
+msgid "Save interface settings; dhcpcd will restart"
+msgstr "Arayüz ayarlarını kaydet; dhcpcd yeniden başlatılacak"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:824
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1141
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:837
+msgid "Update the network interface list, usually after inserting or removing a USB wireless or ethernet device. "
+msgstr "Ağ arayüzü listesini güncelle; genellikle bir USB kablosuz veya ethernet aygıtı takıldıktan ya da çıkarıldıktan sonra kullanılır. "
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:854
+msgid "View network information"
+msgstr "Ağ bilgilerini görüntüle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:855
+msgid "Network Status"
+msgstr "Ağ Durumu"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:858
+msgid "View the dhcpcd log file"
+msgstr "dhcpcd günlük dosyasını görüntüle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:860
+msgid "View DHCP Log"
+msgstr "DHCP Günlüğünü Görüntüle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:863
+msgid "Frisbee - DHCP Log"
+msgstr "Frisbee - DHCP Günlüğü"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:867
+msgid "Edit the dhcpcd configuration file"
+msgstr "dhcpcd yapılandırma dosyasını düzenle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:869
+msgid "Edit dhcpcd.conf"
+msgstr "dhcpcd.conf Dosyasını Düzenle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:872
+msgid "Restart the dhcpcd daemon"
+msgstr "dhcpcd arka plan programını yeniden başlat"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:874
+msgid "Restart DHCP"
+msgstr "DHCP'yi Yeniden Başlat"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:875
+msgid "Resetting DHCP processes"
+msgstr "DHCP işlemleri sıfırlanıyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:886
+msgid "Configure PPPoE for DSL"
+msgstr "DSL için PPPoE Yapılandır"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:898
+msgid "Click this button to set up a mobile wireless connection and enter the specifics below."
+msgstr "Mobil kablosuz bağlantı kurmak için bu düğmeye tıklayın ve ayrıntıları aşağıya girin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:899
+msgid "Configure mobile wireless"
+msgstr "Mobil kablosuzu yapılandır"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:914
+msgid "PPPoE for Digital Subscriber Line (DSL)"
+msgstr "Sayısal Abone Hattı (DSL) için PPPoE"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:917
+msgid "Select ethernet interface for PPPoE"
+msgstr "PPPoE için ethernet arayüzünü seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:918
+msgid "Ethernet Interface:"
+msgstr "Ethernet Arayüzü:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:927
+msgid "If you want the link to come up on demand (instead of being up continuously), check this box.  The link is brought down after 5 minutes idle."
+msgstr "Bağlantının sürekli açık kalmak yerine istek üzerine açılmasını istiyorsanız bu kutuyu işaretleyin.  Bağlantı 5 dakika boşta kalınca kapatılır."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:930
+msgid "Connect on demand"
+msgstr "İstek üzerine bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:935
+msgid "To specify Domain Name Server IP addresses or to prevent obtaining the DNS IP address, check this box and enter 1 or 2 IP addresses or leave blank to make no change to current setting."
+msgstr "Etki alanı adı sunucusu (DNS) IP adreslerini belirtmek ya da DNS IP adresinin alınmasını engellemek için bu kutuyu işaretleyin ve 1 veya 2 IP adresi girin; geçerli ayarı değiştirmemek için boş bırakın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:938
+msgid "Set/keep DNS1[ 2]:"
+msgstr "DNS1[ 2] ayarla/koru:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:951
+msgid "Select firewall configuration for PPPoE.  Choose Standalone for a basic stand-alone web-surfing workstation, Masquerade for a machine acting as an Internet gateway or None"
+msgstr "PPPoE için güvenlik duvarı yapılandırmasını seçin.  Temel, tek başına web gezintisi yapılan bir iş istasyonu için Standalone, İnternet ağ geçidi olarak çalışan bir makine için Masquerade ya da None seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:952
+msgid "Firewall Configuration:"
+msgstr "Güvenlik Duvarı Yapılandırması:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:961
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1069
+msgid "If internet service provider requires a user name and password, check this box and enter them below.  Unchecking the box will clear them without changing the saved copies."
+msgstr "İnternet servis sağlayıcınız kullanıcı adı ve parola gerektiriyorsa bu kutuyu işaretleyin ve aşağıya girin.  Kutunun işaretini kaldırmak, kayıtlı kopyaları değiştirmeden bunları temizler."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:964
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1072
+msgid "Authenticate"
+msgstr "Kimlik doğrula"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:982
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1090
+msgid "If internet service provider requires PAP authenticatiion, check this box."
+msgstr "İnternet servis sağlayıcınız PAP kimlik doğrulaması gerektiriyorsa bu kutuyu işaretleyin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:985
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1093
+msgid "PAP auth only"
+msgstr "Yalnızca PAP doğrulaması"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:991
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1099
+msgid "Username:"
+msgstr "Kullanıcı adı:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1003
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1111
+msgid "If you change this password, be aware that it will be saved by only the 'Save' and 'Connect' buttons and will be ignored if you change the 'Configure...' button."
+msgstr "Bu parolayı değiştirirseniz, yalnızca 'Kaydet' ve 'Bağlan' düğmeleriyle kaydedileceğini ve 'Yapılandır...' düğmesini değiştirirseniz yok sayılacağını unutmayın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1004
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1112
+msgid "Password:"
+msgstr "Parola:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1022
+msgid "Mobile Wireless (GPRS/3G/GSM)"
+msgstr "Mobil Kablosuz (GPRS/3G/GSM)"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1025
+msgid "If no device detected, plug in a USB device and click the 'Refresh' button"
+msgstr "Hiçbir aygıt algılanmadıysa bir USB aygıtı takın ve 'Yenile' düğmesine tıklayın"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1026
+msgid "Modem Interface:"
+msgstr "Modem Arayüzü:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1037
+msgid "Access Point Name for Internet Service Provider's data service"
+msgstr "İnternet Servis Sağlayıcısının veri hizmeti için Erişim Noktası Adı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1038
+msgid "APN:"
+msgstr "APN:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1047
+msgid "Dialup access number for Internet Service Provider's data service, such as *99#, *99***1#, #777"
+msgstr "İnternet Servis Sağlayıcısının veri hizmeti için çevirmeli erişim numarası, örneğin *99#, *99***1#, #777"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1048
+msgid "Access Number:"
+msgstr "Erişim Numarası:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1059
+msgid "A four-digit Personal Identification Number (PIN) associated with the phone/modem's SIM card"
+msgstr "Telefonun/modemin SIM kartıyla ilişkili dört haneli Kişisel Kimlik Numarası (PIN)"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1060
+msgid "SIM PIN:"
+msgstr "SIM PIN:"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1130
+msgid "Update the interface device selection list, usually after inserting or removing a USB wireless modem or ethernet device. "
+msgstr "Arayüz aygıtı seçim listesini güncelle; genellikle bir USB kablosuz modem veya ethernet aygıtı takıldıktan ya da çıkarıldıktan sonra kullanılır. "
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1139
+msgid "Save the configuration values. "
+msgstr "Yapılandırma değerlerini kaydet. "
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1151
+msgid "View status"
+msgstr "Durumu görüntüle"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1153
+msgid "Status"
+msgstr "Durum"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1154
+msgid "Frisbee PPPoE"
+msgstr "Frisbee PPPoE"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1158
+msgid "Connect now"
+msgstr "Şimdi bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1170
+msgid "Disconnect now"
+msgstr "Bağlantıyı şimdi kes"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1172
+msgid "Disconnect"
+msgstr "Bağlantıyı Kes"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1182
+#, sh-format
+msgid "Frisbee $VERSION - Configure Networks"
+msgstr "Frisbee $VERSION - Ağları Yapılandır"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1184
+msgid "Wireless Networks"
+msgstr "Kablosuz Ağlar"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1184
+msgid "Network Interfaces"
+msgstr "Ağ Arayüzleri"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1184
+msgid "Telephone Networks"
+msgstr "Telefon Ağları"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1193
+msgid "Show notices of changes to network interface states"
+msgstr "Ağ arayüzü durumlarındaki değişikliklerin bildirimlerini göster"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1196
+msgid "Announce State Changes"
+msgstr "Durum Değişikliklerini Duyur"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1203
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1205
+msgid "Exit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1212
+msgid "Scanning for available networks. Please wait awhile for them to display."
+msgstr "Kullanılabilir ağlar taranıyor. Görüntülenmeleri için lütfen biraz bekleyin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1224
+msgid "Stopping network devices"
+msgstr "Ağ aygıtları durduruluyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-main:1229
+msgid "Restarting network devices"
+msgstr "Ağ aygıtları yeniden başlatılıyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee-gprs-disconnect:16
+#, sh-format
+msgid "Mobile device $CONNECTED_DEVICE disconnected"
+msgstr "$CONNECTED_DEVICE mobil aygıtının bağlantısı kesildi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:70
+msgid "Frisbee cannot start now because it is already active."
+msgstr "Frisbee şu anda başlatılamıyor çünkü zaten etkin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:70
+msgid "Please use the active Frisbee session."
+msgstr "Lütfen etkin Frisbee oturumunu kullanın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:73
+msgid "Frisbee cannot start now because its connection window is active."
+msgstr "Frisbee şu anda başlatılamıyor çünkü bağlantı penceresi etkin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:73
+msgid "Please use the active Frisbee connection window."
+msgstr "Lütfen etkin Frisbee bağlantı penceresini kullanın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:119
+msgid "Cannot connect - No modem interface (/dev/...) specified."
+msgstr "Bağlanılamıyor: Modem arayüzü (/dev/...) belirtilmedi."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:121
+msgid "Cannot connect - No Access Point Name (APN) specified."
+msgstr "Bağlanılamıyor: Erişim Noktası Adı (APN) belirtilmedi."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:123
+msgid "Cannot connect - No Access Number specified."
+msgstr "Bağlanılamıyor: Erişim Numarası belirtilmedi."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:125
+#, sh-format
+msgid "Modem device '$GPRSDEV' connection window is active."
+msgstr "'$GPRSDEV' modem aygıtının bağlantı penceresi etkin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:125
+msgid "Please go to the active GPRS Connection Log window."
+msgstr "Lütfen etkin GPRS Bağlantı Günlüğü penceresine gidin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:134
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1531
+msgid "Frisbee GPRS"
+msgstr "Frisbee GPRS"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:145
+msgid "Usage: frisbee [option]"
+msgstr "Kullanım: frisbee [seçenek]"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:147
+msgid "Manage ethernet and wireless (wifi, GPRS/3G) network connections"
+msgstr "Ethernet ve kablosuz (Wi-Fi, GPRS/3G) ağ bağlantılarını yönet"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:149
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:150
+msgid "Show control panel (default)"
+msgstr "Denetim masasını göster (varsayılan)"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:151
+msgid "Indicate active network manager is not frisbee"
+msgstr "Etkin ağ yöneticisinin frisbee olmadığını belirt"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:152
+msgid "Connect to wifi"
+msgstr "Wi-Fi'ye bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:153
+msgid "Disconnect from wifi"
+msgstr "Wi-Fi bağlantısını kes"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:154
+msgid "Connect to mobile wireless"
+msgstr "Mobil kablosuza bağlan"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:155
+msgid "Disconnect from mobile wireless"
+msgstr "Mobil kablosuz bağlantıyı kes"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:156
+msgid "True if frisbee is last-used network manager"
+msgstr "Frisbee son kullanılan ağ yöneticisiyse doğru"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:157
+msgid "Display frisbee version"
+msgstr "Frisbee sürümünü göster"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/frisbee:158
+msgid "Display this text"
+msgstr "Bu metni göster"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:71
+msgid "Please select a network"
+msgstr "Lütfen bir ağ seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:78
+#, sh-format
+msgid "Network information for $INTERFACE not available.  Please try again to connect."
+msgstr "$INTERFACE için ağ bilgisi bulunamıyor.  Lütfen yeniden bağlanmayı deneyin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:92
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:159
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:169
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:188
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:196
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:225
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:237
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:300
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:335
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:348
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:358
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:408
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:416
+#, sh-format
+msgid "Failed to set network configuration parameter: $PARAMETER"
+msgstr "Ağ yapılandırma parametresi ayarlanamadı: $PARAMETER"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:97
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:373
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:423
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:442
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:540
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1316
+msgid "Failed to save configuration"
+msgstr "Yapılandırma kaydedilemedi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:133
+msgid "Failed to add network"
+msgstr "Ağ eklenemedi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:139
+msgid "The SSID is hidden -- please enter the SSID"
+msgstr "SSID gizli, lütfen SSID'yi girin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:148
+msgid "No SSID provided -- cannot connect"
+msgstr "SSID verilmedi, bağlanılamıyor"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:178
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:363
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1260
+msgid "Failed to enable network"
+msgstr "Ağ etkinleştirilemedi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:209
+msgid "Please enter your authorisation identity, only if required."
+msgstr "Lütfen yetkilendirme kimliğinizi yalnızca gerekiyorsa girin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:247
+msgid "Please enter the ASCII or HEX WEP key with no colons or dashes.\\nThe HEX key works most reliably."
+msgstr "Lütfen ASCII veya HEX WEP anahtarını iki nokta ya da tire olmadan girin.\\nEn güvenilir sonucu HEX anahtarı verir."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:250
+msgid "Please enter the authentication Password."
+msgstr "Lütfen kimlik doğrulama Parolasını girin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:252
+msgid "Please enter the public (pre-shared) Key."
+msgstr "Lütfen genel (önceden paylaşılan) Anahtarı girin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:263
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:327
+msgid "Invalid Key or Password"
+msgstr "Geçersiz Anahtar veya Parola"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:272
+msgid "Set HEX Key Failed"
+msgstr "HEX Anahtarı Ayarlanamadı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:281
+msgid "Set ASCII Key Failed"
+msgstr "ASCII Anahtarı Ayarlanamadı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:287
+msgid "Invalid Key\\n\\nAscii keys must be 5, 13 or 16 characters.\\nHex keys must be 10, 26, or 32 characters."
+msgstr "Geçersiz Anahtar\\n\\nAscii anahtarları 5, 13 veya 16 karakter olmalıdır.\\nHex anahtarları 10, 26 veya 32 karakter olmalıdır."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:294
+msgid "Key Type?\\n\\nIf in doubt, try Open first"
+msgstr "Anahtar Türü?\\n\\nEmin değilseniz önce Open deneyin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:311
+msgid "Invalid authentication Identifier"
+msgstr "Geçersiz kimlik doğrulama Kimliği"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:377
+#, sh-format
+msgid "Profile for $SSID added."
+msgstr "$SSID için profil eklendi."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:378
+msgid "Network can take a minute or so to reconfigure itself."
+msgstr "Ağın kendini yeniden yapılandırması bir dakika kadar sürebilir."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:379
+msgid "To configure a static IP address, press the Manage Saved Networks button."
+msgstr "Statik IP adresi yapılandırmak için Kayıtlı Ağları Yönet düğmesine basın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:399
+#, sh-format
+msgid "Currently $VAL."
+msgstr "Şu anda $VAL."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:401
+msgid "Frisbee AP Scan Mode"
+msgstr "Frisbee AP Tarama Kipi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:401
+msgid "Set the AP Scan Mode (ap_scan WPA parameter).\\n\\nIt should be set to 1 unless you have an adhoc network, or\\nare using ndiswrapper, or some other 3rd party driver.\\n\\nIt may also be necessary to set it to 2 to connect to a\\nhidden SSID with some hardware."
+msgstr "AP Tarama Kipini (ap_scan WPA parametresi) ayarlayın.\\n\\nAdhoc ağınız yoksa, ndiswrapper ya da başka bir üçüncü taraf\\nsürücü kullanmıyorsanız 1 olarak ayarlanmalıdır.\\n\\nBazı donanımlarda gizli bir SSID'ye bağlanmak için\\n2 olarak ayarlamak da gerekebilir."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:463
+#, sh-format
+msgid "Waiting for connection to $SSID."
+msgstr "$SSID ağına bağlantı bekleniyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:473
+msgid "Frisbee Connect"
+msgstr "Frisbee Bağlantısı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:473
+msgid "Wpa_supplicant failed to connect.\\n\\nVerify that the key or password you entered is correct\\nand that your network card supports wpa_supplicant."
+msgstr "Wpa_supplicant bağlanamadı.\\n\\nGirdiğiniz anahtarın veya parolanın doğru olduğunu\\nve ağ kartınızın wpa_supplicant'ı desteklediğini doğrulayın."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:487
+#, sh-format
+msgid "IP Address: $IP"
+msgstr "IP Adresi: $IP"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:500
+msgid "Not Connected"
+msgstr "Bağlı Değil"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:503
+#, sh-format
+msgid "Connected to $SSID"
+msgstr "$SSID ağına bağlı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:526
+msgid "Please select a network profile"
+msgstr "Lütfen bir ağ profili seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:534
+msgid "Failed to delete network profile"
+msgstr "Ağ profili silinemedi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:552
+msgid "Profile deleted"
+msgstr "Profil silindi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:736
+msgid "wired"
+msgstr "kablolu"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:738
+msgid "wireless"
+msgstr "kablosuz"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:741
+msgid "loopback"
+msgstr "geri döngü"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:743
+msgid "ppp"
+msgstr "ppp"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:746
+msgid "ignored"
+msgstr "yok sayıldı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:749
+msgid "static"
+msgstr "statik"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:751
+msgid "auto"
+msgstr "otomatik"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1056
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1339
+msgid "Please select an interface"
+msgstr "Lütfen bir arayüz seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1103
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1178
+msgid "Invalid IP address"
+msgstr "Geçersiz IP adresi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1107
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1182
+msgid "Invalid gateway"
+msgstr "Geçersiz ağ geçidi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1111
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1133
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1186
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1208
+msgid "Invalid subnet mask"
+msgstr "Geçersiz alt ağ maskesi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1116
+msgid "Invalid IP Address for DNS Server 1"
+msgstr "DNS Sunucusu 1 için geçersiz IP Adresi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1191
+msgid "Invalid IP address for DNS Server 1"
+msgstr "DNS Sunucusu 1 için geçersiz IP adresi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1245
+msgid "Please select a profile to update"
+msgstr "Lütfen güncellenecek bir profil seçin"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1252
+msgid "Invalid priority"
+msgstr "Geçersiz öncelik"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1267
+msgid "Failed to disable network"
+msgstr "Ağ devre dışı bırakılamadı"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1276
+msgid "Invalid BSSID"
+msgstr "Geçersiz BSSID"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1284
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1295
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1307
+msgid "Invalid Password"
+msgstr "Geçersiz Parola"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1325
+#, sh-format
+msgid "Profile for $SSID updated"
+msgstr "$SSID için profil güncellendi"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1339
+msgid "Change"
+msgstr "Değiştir"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1343
+msgid "No wireless interfaces found."
+msgstr "Kablosuz arayüz bulunamadı."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1512
+msgid "Changes cannot be saved now because the Frisbee connection window is already active."
+msgstr "Frisbee bağlantı penceresi zaten etkin olduğundan değişiklikler şu anda kaydedilemiyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1512
+msgid "If you terminate the connection, you can then save the changes."
+msgstr "Bağlantıyı sonlandırırsanız değişiklikleri kaydedebilirsiniz."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1512
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1639
+msgid "Otherwise, please go to the active GPRS Connection Log window."
+msgstr "Aksi halde lütfen etkin GPRS Bağlantı Günlüğü penceresine gidin."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1515
+msgid "Changes cannot be saved now because the Pgprs GPRS Modem Utility is active."
+msgstr "Pgprs GPRS Modem Yardımcı Programı etkin olduğundan değişiklikler şu anda kaydedilemiyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1515
+msgid "If you terminate the Pgprs connection, you can then save the changes."
+msgstr "Pgprs bağlantısını sonlandırırsanız değişiklikleri kaydedebilirsiniz."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1529
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1622
+msgid "NOTICE: If the log shows a failure to connect, please click left button"
+msgstr "BİLDİRİM: Günlük bağlantı hatası gösteriyorsa, lütfen soldaki düğmeye tıklayın"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1622
+msgid "Frisbee PPPoE Connection Log"
+msgstr "Frisbee PPPoE Bağlantı Günlüğü"
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1639
+msgid "Cannot connect now because the Frisbee connection window is already active."
+msgstr "Frisbee bağlantı penceresi zaten etkin olduğundan şu anda bağlanılamıyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1639
+msgid "If you terminate the connection, you can then connect."
+msgstr "Bağlantıyı sonlandırırsanız bağlanabilirsiniz."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1642
+msgid "Cannot connect now because the Pgprs GPRS Modem Utility is active."
+msgstr "Pgprs GPRS Modem Yardımcı Programı etkin olduğundan şu anda bağlanılamıyor."
+
+#: woof-code/rootfs-packages/frisbee/usr/local/frisbee/func:1642
+msgid "If you terminate the Pgprs connection, you can then connect."
+msgstr "Pgprs bağlantısını sonlandırırsanız bağlanabilirsiniz."
+

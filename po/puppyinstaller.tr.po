@@ -1,0 +1,417 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:28
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:380
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1111
+msgid "Puppy Installer"
+msgstr "Puppy Kurucusu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:170
+msgid "GParted is a partition manager, a tool for deleting,\n creating and resizing partitions."
+msgstr "GParted, bölümleri silmek, oluşturmak ve \nyeniden boyutlandırmak için bir bölüm yöneticisidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:173
+msgid "Regarding 'ntfs' or 'vfat', of course do not change these to ext3\nif the partition has Windows installed on it! However,\na Flash drive can be changed to ext3 and still boots fine."
+msgstr "'ntfs' veya 'vfat' için, bölümde Windows kuruluysa bunları elbette ext3 olarak değiştirmeyin! \nAncak \nbir flash bellek ext3 olarak değiştirilebilir ve yine de sorunsuz açılır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:177
+msgid "WARNING: changing the filesystem will wipe everything in the partition!"
+msgstr "UYARI: dosya sistemini değiştirmek bölümdeki her şeyi silecektir!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:179
+msgid "Right-click on the partition and you will see a menu\noption to 'Manage flags'. Make sure the 'boot' flag is set."
+msgstr "Bölüme sağ tıklayın; 'Bayrakları yönet' menü \nseçeneğini göreceksiniz. 'boot' bayrağının ayarlı olduğundan emin olun."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:182
+msgid "If you have a USB Flash drive that you have installed Puppy to but it will\nnot boot... this may fix it:\n 1. delete all partitions on the USB device. \n 2. Create a new primary ext3 partition\n 3. Click the 'Apply' button to write changes\n 4. Set the 'boot' configuration flag (right-click on partition, \n    choose 'manage flags')."
+msgstr "Puppy'yi kurduğunuz bir USB flash belleğiniz varsa ama \naçılmıyorsa... bu sorunu çözebilir: \n 1. USB aygıtındaki tüm bölümleri silin. \n 2. Yeni bir birincil ext3 bölümü oluşturun \n 3. Değişiklikleri yazmak için 'Uygula' düğmesine tıklayın \n 4. 'boot' yapılandırma bayrağını ayarlayın (bölüme sağ tıklayıp \n    'bayrakları yönet' seçeneğini seçin)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:190
+msgid "after exiting GParted, do a mouse-over the desktop drive\nicon(s) -- if it(they) has not updated, unplug then replug the USB drive."
+msgstr "GParted'dan çıktıktan sonra masaüstündeki sürücü \nsimgelerinin üzerine fareyi getirin. Güncellenmediyse USB belleği çıkarıp yeniden takın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:297
+msgid "ERROR"
+msgstr "HATA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:297
+#, sh-format
+msgid "Oh dear, a 'sanity check' has failed. \\nThis file: $SRCPATH/${DISTRO_PUPPYSFS}\\ndoes not exist.\\nThe above  is supposed to be path-to-where-puppy-files-are/${DISTRO_PUPPYSFS} \\nClick OK button to quit..."
+msgstr "Eyvah, bir 'sağlamlık denetimi' başarısız oldu. \\nŞu dosya: $SRCPATH/${DISTRO_PUPPYSFS}\\nmevcut değil.\\nYukarıdakinin, Puppy dosyalarının bulunduğu yolun/${DISTRO_PUPPYSFS} olması gerekir. \\nÇıkmak için Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:364
+msgid "You now have the option to install a bootloader named 'grub4dos'. \\nIt is a very simple exercise and will find all of your previous \\nWindows and Linux installations and create a simple boot menu so \\nyou can choose which Operating System to boot at power on. \\n\\nWould you like to install Grub4dos?"
+msgstr "Artık 'grub4dos' adlı bir önyükleyici kurma seçeneğiniz var. \\nBu çok basit bir işlemdir ve önceki tüm Windows ve Linux kurulumlarınızı \\nbulup basit bir önyükleme menüsü oluşturur; böylece bilgisayarı açtığınızda \\nhangi İşletim Sistemini başlatacağınızı seçebilirsiniz. \\n\\nGrub4dos kurmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:380
+msgid "ERROR: Failed to copy files."
+msgstr "HATA: Dosyalar kopyalanamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:399
+msgid "If you wish to install Puppy to a removable media, such as a USB Flash or hard drive, <b>please insert it right now</b>, before proceeding. Then, choose the media that you want to install Puppy to."
+msgstr "Puppy'yi bir USB flash bellek veya sabit disk gibi çıkarılabilir bir ortama kurmak istiyorsanız, devam etmeden önce <b>lütfen şimdi takın</b>. Ardından Puppy'yi kurmak istediğiniz ortamı seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:411
+msgid "Flash drive / SD card"
+msgstr "Flash bellek / SD kart"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:420
+msgid "hard drive / SSD"
+msgstr "sabit disk / SSD"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:434
+msgid "<b>Internal</b> hard drive / SSD"
+msgstr "<b>Dahili</b> sabit disk / SSD"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:451
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:533
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:475
+msgid "Choose which drive to install to:"
+msgstr "Hangi sürücüye kurulacağını seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:567
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:877
+msgid "Puppy installer"
+msgstr "Puppy kurucusu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:567
+msgid "Not yet implemented"
+msgstr "Henüz uygulanmadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:581
+msgid "Nothing to choose. If a plugin device, did you plug it in?"
+msgstr "Seçilecek bir şey yok. Takılabilir bir aygıtsa taktınız mı?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:582
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:777
+msgid "QUIT"
+msgstr "ÇIK"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:587
+msgid "Please Wait..."
+msgstr "Lütfen Bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:645
+#, sh-format
+msgid "We recommend that you use the <b>GParted</b> partition manager program in the next window to reclaim this space by making a new partition or click the <b>Web</b> button to learn about Gparted and run this program later."
+msgstr "Bir sonraki pencerede <b>GParted</b> bölüm yöneticisi programını kullanarak yeni bir bölüm oluşturup bu alanı kazanmanızı veya Gparted hakkında bilgi edinip bu programı daha sonra çalıştırmak için <b>Web</b> düğmesine tıklamanızı öneririz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:662
+msgid "Install Puppy to"
+msgstr "Puppy'yi şuraya kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:683
+msgid "<span fgcolor='darkred'><b>ERROR: 'Superfloppies' are not supported.\n* Please run GParted and 'Create a Partition Table' of type: msdos, and then a ext3 partition....</b></span>"
+msgstr "<span fgcolor='darkred'><b>HATA: 'Superfloppy' aygıtlar desteklenmez.\n* Lütfen GParted'ı çalıştırın ve msdos türünde bir 'Bölüm Tablosu Oluşturun', ardından bir ext3 bölümü oluşturun....</b></span>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:689
+msgid "<span fgcolor='darkred'><b>DANGER: MS Windows has been detected. It's not advised to install in the same partition or even the same drive.\n\nBut if you know what you're doing, be sure your Windows partition is defragmented and <u>not hibernated</u>!</b></span>"
+msgstr "<span fgcolor='darkred'><b>TEHLİKE: MS Windows algılandı. Aynı bölüme, hatta aynı sürücüye kurmanız önerilmez.\n\nAma ne yaptığınızı biliyorsanız, Windows bölümünüzün birleştirilmiş (defrag) olduğundan ve <u>hazırda bekletilmemiş</u> olduğundan emin olun!</b></span>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:695
+#, sh-format
+msgid "No partitions on drive ${DRVSEL}! It is recommended that you run GParted now to create a partition"
+msgstr "${DRVSEL} sürücüsünde hiç bölüm yok! Bir bölüm oluşturmak için şimdi GParted'ı çalıştırmanız önerilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:697
+msgid "IMPORTANT: after creating the partition be sure to set the 'boot' flag (right-click: Manage flags). Also, for a USB Flash drive choose fat32 or ext4 filesystem.\nExtra note: Gparted may show invalid partitions on the drive, marked with a '!' icon -- delete it/them and recreate a partition (and make it bootable)"
+msgstr "ÖNEMLİ: bölümü oluşturduktan sonra 'boot' bayrağını ayarladığınızdan emin olun (sağ tıklayın: Bayrakları yönet). Ayrıca bir USB flash bellek için fat32 veya ext4 dosya sistemini seçin.\nEk not: Gparted sürücüde '!' simgesiyle işaretli geçersiz bölümler gösterebilir. Bunları silin ve yeniden bir bölüm oluşturun (ve önyüklenebilir yapın)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:703
+msgid "Filesystem in partition"
+msgstr "Bölümdeki dosya sistemi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:727
+msgid "Info about the chosen drive:"
+msgstr "Seçilen sürücü hakkında bilgi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:745
+msgid "Go back and choose a different drive"
+msgstr "Geri dönüp farklı bir sürücü seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:768
+msgid "currently mounted, need to unmount it!!!"
+msgstr "şu anda bağlı, bağlantısı kesilmeli!!!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:769
+msgid "currently mounted read-write."
+msgstr "şu anda okuma-yazma olarak bağlı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:770
+#, sh-format
+msgid "$SANITYPART does not have ${DISTRO_FILE_PREFIX}save in it."
+msgstr "$SANITYPART bölümünde ${DISTRO_FILE_PREFIX}save yok."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:772
+msgid "cannot be unmounted!"
+msgstr "bağlantısı kesilemiyor!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:773
+msgid "is mounted read-only!"
+msgstr "salt okunur olarak bağlı!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:774
+#, sh-format
+msgid "$SANITYPART has personal storage ${DISTRO_FILE_PREFIX}save in it!"
+msgstr "$SANITYPART bölümünde kişisel depolama ${DISTRO_FILE_PREFIX}save var!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:776
+msgid "Puppy installer: SANITY CHECK"
+msgstr "Puppy kurucusu: SAĞLAMLIK DENETİMİ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:777
+msgid "CONTINUE"
+msgstr "DEVAM ET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:778
+#, sh-format
+msgid "A partition sanity check before continuing:\\n$SANITYMSG1 \\n$SANITYMSG2 \\n$SANITYMSG3 \\n\\nIf the above report is that the partition is mounted, you need to unmount it\\nright now, but if report is it cannot be unmounted, then there may be install\\ndifficulties -- certainly, in the case of install to hard drive you will only\\nbe able to do an 'option1' install (explained further on).\\nIf the partition has ${DISTRO_FILE_PREFIX}save in it, that is the reason it cannot be\\nunmounted -- it is currently in use by Puppy. If booting Puppy from live-CD,\\nif ${DISTRO_FILE_PREFIX}save does not exist then Puppy will run totally in RAM, which will\\nsolve the problem -- but you should not delete or rename ${DISTRO_FILE_PREFIX}save right\\nnow as it is in use. Instead, boot some other OS then rename the file, then\\nboot Puppy live-CD.\\n\\nBottom-line, unmount the partition now, if you can, otherwise CONTINUE script\\nwith the restricted install choice, or QUIT script now and try to fix the\\nproblem of the partition getting mounted..."
+msgstr "Devam etmeden önce bir bölüm sağlamlık denetimi:\\n$SANITYMSG1 \\n$SANITYMSG2 \\n$SANITYMSG3 \\n\\nYukarıdaki rapor bölümün bağlı olduğunu söylüyorsa, bağlantıyı\\nşimdi kesmeniz gerekir; ancak bağlantısının kesilemediği bildiriliyorsa kurulumda\\nsorunlar yaşanabilir. Sabit diske kurulumda kesinlikle yalnızca 'seçenek1'\\nkurulumunu yapabilirsiniz (ileride açıklanacaktır).\\nBölümde ${DISTRO_FILE_PREFIX}save varsa, bağlantısının kesilememesinin nedeni budur;\\nPuppy tarafından şu anda kullanılıyordur. Puppy canlı CD'den açılıyorsa ve\\n${DISTRO_FILE_PREFIX}save yoksa Puppy tamamen RAM'de çalışır, bu da sorunu\\nçözer; ancak ${DISTRO_FILE_PREFIX}save dosyasını şimdi silmemeli veya adını değiştirmemelisiniz,\\nçünkü kullanımdadır. Bunun yerine başka bir işletim sistemi açıp dosyanın adını değiştirin, sonra\\nPuppy canlı CD'yi açın.\\n\\nÖzetle, mümkünse bölümün bağlantısını şimdi kesin; aksi hâlde betiğe kısıtlı kurulum\\nseçeneğiyle DEVAM EDİN ya da betikten şimdi ÇIKIP bölümün bağlanması sorununu\\ngidermeyi deneyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:810
+#, sh-format
+msgid "You have chosen to install Puppy to partition /dev/${DESTPART}, which has a ${DESTFS} filesystem and the size is ${DESTSIZM}M."
+msgstr "Puppy'yi, ${DESTFS} dosya sistemine sahip ve boyutu ${DESTSIZM}M olan /dev/${DESTPART} bölümüne kurmayı seçtiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:811
+msgid "Press OK button to install Puppy (note, there will be one or two more dialog windows before you have to commit to the actual install)..."
+msgstr "Puppy'yi kurmak için Tamam düğmesine basın (gerçekten kuruluma başlamadan önce bir veya iki iletişim penceresi daha göreceksiniz)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:841
+msgid "Installer"
+msgstr "Kurucu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:841
+#, sh-format
+msgid "$DESTDRV does not have a supported partition table (msdos). This installer expects a msdos and is meant to work with grub4dos. I do not know much about the outcome, but if you know you are doing you may continue."
+msgstr "$DESTDRV sürücüsünde desteklenen bir bölüm tablosu (msdos) yok. Bu kurucu msdos bekler ve grub4dos ile çalışmak üzere tasarlanmıştır. Sonucun ne olacağını pek bilmiyorum, ama ne yaptığınızı biliyorsanız devam edebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:854
+msgid "Deleting everything in /mnt/data..."
+msgstr "/mnt/data içindeki her şey siliniyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:865
+#, sh-format
+msgid "Please wait, copying files to $DESTPART ..."
+msgstr "Lütfen bekleyin, dosyalar $DESTPART bölümüne kopyalanıyor ..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:877
+#, sh-format
+msgid "Your $DESTPART has a $DESTFS filesystem. Currently only install to external vfat/ntfs/ext3/ext4 filesystems are supported."
+msgstr "$DESTPART bölümünüzde $DESTFS dosya sistemi var. Şu anda yalnızca harici vfat/ntfs/ext3/ext4 dosya sistemlerine kurulum desteklenmektedir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:877
+msgid "Click OK to quit..."
+msgstr "Çıkmak için Tamam'a tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:903
+msgid "FRUGAL"
+msgstr "FRUGAL"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:903
+msgid "FULL"
+msgstr "TAM"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:903
+#, sh-format
+msgid "You have chosen to install to /dev/$DESTPART, which appears to be an internal\nhard drive"
+msgstr "/dev/$DESTPART bölümüne kurmayı seçtiniz; bu bölüm dahili\nbir sabit disk gibi görünüyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:906
+msgid "There are two ways to install Puppy to the partition:"
+msgstr "Puppy'yi bölüme kurmanın iki yolu vardır:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:908
+msgid "1. FRUGAL (standard install)"
+msgstr "1. FRUGAL (standart kurulum)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:910
+msgid "2. FULL"
+msgstr "2. TAM"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:911
+msgid "A \"regular\" linux install. It is not properly supported and not recommended,\nyou lose all the interesting features."
+msgstr "\"Normal\" bir Linux kurulumu. Düzgün desteklenmez ve önerilmez,\ntüm ilginç özellikleri kaybedersiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:914
+msgid "Click window close box to quit..."
+msgstr "Çıkmak için pencere kapatma kutusuna tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:930
+#, sh-format
+msgid "Puppy is going to be installed to partition ${DESTPART}, which is currently"
+msgstr "Puppy, ${DESTPART} bölümüne kurulacak ve bu bölüm şu anda"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:931
+#, sh-format
+msgid "mounted on path ${DESTMNTPT}. As this will be a frugal install, you can"
+msgstr "${DESTMNTPT} yoluna bağlı. Bu bir frugal kurulum olacağından, Puppy dosyalarını"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:932
+msgid "choose to place the Puppy files in a folder. This is very convenient if you"
+msgstr "bir klasöre koymayı seçebilirsiniz. Birden fazla Puppy kurulumu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:933
+msgid "want to have more than one installation of Puppy. Even if you only have one"
+msgstr "yapmak istiyorsanız bu çok kullanışlıdır. Yalnızca bir kurulumunuz olsa bile,"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:934
+msgid "installation, it may be good to have all the Puppy files in their own folder"
+msgstr "tüm Puppy dosyalarının kendi klasöründe olması iyi olabilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:935
+msgid "and so not causing any potential conflicts with other files at the top"
+msgstr "ve böylece en üst düzeydeki diğer dosyalarla olası çakışmalara"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:936
+msgid "level (ex: a pre-existing full Linux install may have 'initrd.gz' at '/')"
+msgstr "yol açmaz (örn. önceden kurulmuş tam bir Linux kurulumunda '/' içinde 'initrd.gz' bulunabilir)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:938
+msgid "Enter a unique name for the folder. No spaces."
+msgstr "Klasör için benzersiz bir ad girin. Boşluk olmasın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:944
+#, sh-format
+msgid "Please wait, copying files to $DESTPART, in folder $NEWPSUBDIR..."
+msgstr "Lütfen bekleyin, dosyalar $DESTPART bölümüne, $NEWPSUBDIR klasörüne kopyalanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:964
+msgid "If you have GRUB/GRUB4DOS installed, find the 'menu.lst' file (usually in /boot\nin the partition in which GRUB is installed) and insert this:"
+msgstr "GRUB/GRUB4DOS kuruluysa, 'menu.lst' dosyasını bulun (genellikle GRUB'ın kurulu olduğu\nbölümde /boot içindedir) ve şunu ekleyin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:980
+msgid "Now you can manually setup your GRUB, GRUB4DOS, LILO or other boot system."
+msgstr "Artık GRUB, GRUB4DOS, LILO veya başka bir önyükleme sistemini elle kurabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:982
+#, sh-format
+msgid "Partition $DESTPART has the files vmlinuz, initrd.gz and ${DISTRO_PUPPYSFS}"
+msgstr "$DESTPART bölümünde vmlinuz, initrd.gz ve ${DISTRO_PUPPYSFS}"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:983
+msgid "on it, where vmlinuz is the kernel, initrd.gz is the initial ramdisk and"
+msgstr "dosyaları bulunuyor; vmlinuz çekirdek, initrd.gz ilk ramdisk ve"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:984
+msgid "is all the Puppy-files."
+msgstr "ise tüm Puppy dosyalarıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:986
+msgid "If you already have GRUB or GRUB4DOS installed, see the text editor"
+msgstr "GRUB veya GRUB4DOS zaten kuruluysa, metin düzenleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:987
+msgid "window for text that can be inserted into"
+msgstr "penceresinde şuraya eklenebilecek metne bakın:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:989
+msgid "If you do NOT have GRUB or GRUB4DOS (or any other boot manager) installed,"
+msgstr "GRUB veya GRUB4DOS (ya da başka bir önyükleme yöneticisi) kurulu DEĞİLSE,"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:990
+msgid "just click the 'OK' button to finish the installation, then go to the"
+msgstr "kurulumu bitirmek için 'Tamam' düğmesine tıklayın, ardından"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:991
+msgid "'System' menu and run the GRUB or GRUB4DOS installer (you probably will"
+msgstr "'Sistem' menüsüne gidip GRUB veya GRUB4DOS kurucusunu çalıştırın (büyük olasılıkla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:992
+msgid "not need the text in the text editor window, as the installers will probe"
+msgstr "metin düzenleyici penceresindeki metne gerek duymayacaksınız, çünkü kurucular"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:993
+msgid "your PC for all installations of Puppy and other operating systems)"
+msgstr "bilgisayarınızdaki tüm Puppy kurulumlarını ve diğer işletim sistemlerini tarayacaktır)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:996
+msgid "Okay, all done"
+msgstr "Tamam, hepsi bitti"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1005
+msgid "UPGRADE"
+msgstr "YÜKSELT"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1010
+msgid " WIPE "
+msgstr " TEMİZLE "
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1019
+msgid "Do you want to upgrade, or totally wipe the partition?"
+msgstr "Bölümü yükseltmek mi istiyorsunuz, yoksa tamamen temizlemek mi?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1020
+msgid "Select UPGRADE button to upgrade... "
+msgstr "Yükseltmek için YÜKSELT düğmesini seçin... "
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1021
+msgid "Select WIPE button to wipe partition (recommended)..."
+msgstr "Bölümü temizlemek için TEMİZLE düğmesini seçin (önerilir)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1028
+msgid "Click \"OK\" to install."
+msgstr "Kurmak için \"Tamam\" düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1057
+msgid "Please wait, wiping all files in"
+msgstr "Lütfen bekleyin, şuradaki tüm dosyalar siliniyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1079
+#, sh-printf-format
+msgid "Copying files from %s to %s..."
+msgstr "Dosyalar %s konumundan %s konumuna kopyalanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1111
+msgid "Finished upgrading."
+msgstr "Yükseltme bitti."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1111
+msgid "Hopefully everything went ok..."
+msgstr "Umarız her şey yolunda gitmiştir..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1125
+msgid "If you have grub4dos installed, find the 'menu.lst' file (usually in /)\nin the partition in which grub4dos is installed) and insert this:"
+msgstr "grub4dos kuruluysa, 'menu.lst' dosyasını bulun (genellikle /\niçinde, grub4dos'un kurulu olduğu bölümde) ve şunu ekleyin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1141
+msgid "If all went well, Puppy has been installed to"
+msgstr "Her şey yolunda gittiyse Puppy şuraya kuruldu:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1142
+msgid "The text-editor window shows text that you can insert into the menu.lst"
+msgstr "Metin düzenleyici penceresi, GRUB4DOS kuruluysa menu.lst"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1143
+msgid "file if you have or GRUB4DOS installed."
+msgstr "dosyasına ekleyebileceğiniz metni gösterir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1145
+msgid "If your PC does not have GRUB4DOS"
+msgstr "Bilgisayarınızda GRUB4DOS"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1146
+msgid "installed, or you want to do a reinstallation, just click the "
+msgstr "kurulu değilse veya yeniden kurulum yapmak istiyorsanız, "
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1147
+msgid "button to finish the Installer, then go to the \"System\" menu"
+msgstr "düğmesine tıklayarak Kurucu'yu bitirin, ardından \"Sistem\" menüsüne gidip"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyinstaller:1148
+msgid "and run the GRUB4DOS installer."
+msgstr "GRUB4DOS kurucusunu çalıştırın."
+

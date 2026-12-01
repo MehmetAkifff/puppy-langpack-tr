@@ -1,0 +1,377 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:68
+msgid "was previously downloaded"
+msgstr "daha önce indirilmişti"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:74
+msgid "was already installed"
+msgstr "zaten kuruluydu"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:107
+msgid "These libraries are missing:"
+msgstr "Şu kitaplıklar eksik:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:115
+msgid "Libs"
+msgstr "Kitaplıklar"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:128
+msgid "These needed libraries exist but are not in the library search path (it is assumed that a startup script in the package makes these libraries loadable by the application):"
+msgstr "Gereken bu kitaplıklar mevcut ancak kitaplık arama yolunda değil (paketteki bir başlangıç betiğinin bu kitaplıkları uygulama tarafından yüklenebilir yaptığı varsayılır):"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:133
+msgid "Trim the fat"
+msgstr "Gereksizleri temizle"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:137
+msgid "Package Manager"
+msgstr "Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:139
+msgid "Package install/download report"
+msgstr "Paket kurulum/indirme raporu"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:146
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:70
+msgid "Success"
+msgstr "Başarılı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:162
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:86
+msgid "Failed"
+msgstr "Başarısız"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:177
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:114
+msgid "View details"
+msgstr "Ayrıntıları göster"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:196
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:61
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:199
+msgid "You have chosen to 'trim the fat' of these installed packages:"
+msgstr "Kurulu şu paketlerde 'gereksizleri temizlemeyi' seçtiniz:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:202
+msgid "Type the 2-letter country designations for the locales that you want to retain, separated by commas. Leave blank to retain all locale files (see /usr/share/locale for examples):"
+msgstr "Tutmak istediğiniz yereller için 2 harfli ülke kodlarını virgülle ayırarak yazın. Tüm yerel dosyalarını tutmak için boş bırakın (örnekler için /usr/share/locale bölümüne bakın):"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:205
+msgid "Documentation"
+msgstr "Belgeler"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:206
+msgid "Tick this to delete documentation files"
+msgstr "Belge dosyalarını silmek için işaretleyin"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:208
+msgid "Development"
+msgstr "Geliştirme"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:209
+msgid "Tick this to delete development files"
+msgstr "Geliştirme dosyalarını silmek için işaretleyin"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:210
+msgid "(only needed if these packages are required as dependencies when compiling another package from source code)"
+msgstr "(yalnızca bu paketler, başka bir paketi kaynak koddan derlerken bağımlılık olarak gerekiyorsa gereklidir)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:212
+msgid "Click 'OK', or if you decide to chicken-out click 'Cancel':"
+msgstr "'Tamam'a tıklayın veya vazgeçerseniz 'İptal'e tıklayın:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:223
+msgid "Please wait, trimming fat from packages..."
+msgstr "Lütfen bekleyin, paketlerdeki gereksiz dosyalar temizleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:282
+msgid "This is not enough space to download and install the packages (including dependencies) you have selected."
+msgstr "Seçtiğiniz paketleri (bağımlılıklar dahil) indirip kurmak için yeterli alan yok."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:286
+msgid "This is not enough space to download the packages (including dependencies) you have selected in "
+msgstr "Seçtiğiniz paketleri (bağımlılıklar dahil) şuraya indirmek için yeterli alan yok: "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:298
+msgid "Free space error"
+msgstr "Boş alan hatası"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:298
+msgid "This is a rare error that fails to report the available free space. It should be OK after a restart"
+msgstr "Bu, kullanılabilir boş alanı bildiremeyen nadir bir hatadır. Yeniden başlattıktan sonra düzelmesi gerekir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:331
+msgid "to install"
+msgstr "kurulum için"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:334
+msgid "to install (and keep pkgs)"
+msgstr "kurulum için (ve paketleri sakla)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:338
+msgid "to download"
+msgstr "indirme için"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:340
+msgid "Packages (with deps)"
+msgstr "Paketler (bağımlılıklarıyla)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:340
+msgid "Required space"
+msgstr "Gereken alan"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:340
+msgid "Available"
+msgstr "Kullanılabilir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:344
+msgid "Although there is sufficient space to install the packages, there is no space in your download folder, "
+msgstr "Paketleri kurmak için yeterli alan olsa da, indirme klasörünüzde, "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:344
+msgid ", to save the packages (including dependencies). "
+msgstr ", paketleri (bağımlılıklar dahil) kaydedecek yer yok. "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:349
+msgid "Space needed"
+msgstr "Gereken alan"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:351
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:357
+msgid "Available space on your system is"
+msgstr "Sisteminizdeki kullanılabilir alan:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:357
+msgid "Please delete some files or resize your puppy save area or change package save location, as appropriate."
+msgstr "Lütfen bazı dosyaları silin, Puppy kayıt alanınızın boyutunu değiştirin veya duruma göre paket kayıt konumunu değiştirin."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:368
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:380
+msgid "Last warning"
+msgstr "Son uyarı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:380
+#, sh-format
+msgid "$NEEDEDK of the $AVAILABLE  available MB will be used to install the package\\(s\\) you selected."
+msgstr "Seçtiğiniz paket\\(ler\\)in kurulumu için kullanılabilir $AVAILABLE  MB alanın $NEEDEDK kadarı kullanılacak."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:380
+msgid "It is NOT sufficient. Please exit now."
+msgstr "Bu YETERLİ DEĞİL. Lütfen şimdi çıkın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:380
+msgid "However, if you are sure about the step-by-step process, take a risk."
+msgstr "Ancak adım adım işlemden eminseniz, riske girebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:380
+msgid "Do you want to cancel installation?"
+msgstr "Kurulumu iptal etmek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:412
+msgid "Calculating total required space..."
+msgstr "Gereken toplam alan hesaplanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:425
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:433
+msgid "Do NOT close"
+msgstr "KAPATMAYIN"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installmodes.sh:467
+msgid "Please wait, calculating total required space for the installation..."
+msgstr "Lütfen bekleyin, kurulum için gereken toplam alan hesaplanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:44
+msgid "The following package(s) are dependencies for the package(s) you just removed. You may want to remove them too or reinstall the package(s) you just removed"
+msgstr "Aşağıdaki paketler, az önce kaldırdığınız paketlerin bağımlılıklarıdır. Bunları da kaldırmak veya kaldırdığınız paketleri yeniden kurmak isteyebilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:63
+msgid "Remove packages report"
+msgstr "Paket kaldırma raporu"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:103
+msgid "Depends"
+msgstr "Bağımlılıklar"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:148
+msgid "Removing"
+msgstr "Kaldırılıyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:154
+msgid "Removing... Do NOT Close"
+msgstr "Kaldırılıyor... KAPATMAYIN"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:194
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:547
+msgid "Auto remove"
+msgstr "Otomatik kaldır"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removemodes.sh:195
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:548
+msgid "Step by step remove (classic mode)"
+msgstr "Adım adım kaldır (klasik mod)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:24
+msgid "PPM is already running. Exiting."
+msgstr "PPM zaten çalışıyor. Çıkılıyor."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:51
+msgid "Do NOT check available space."
+msgstr "Boş alanı DENETLEME."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:54
+msgid "Download packages in "
+msgstr "Paketleri şuraya indir: "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:57
+msgid "Save installed programs when we save to savefile."
+msgstr "Kayıt dosyasına kaydederken kurulu programları da kaydet."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:60
+msgid "Do NOT show terminal with PPM activity."
+msgstr "PPM etkinliğini gösteren terminali GÖSTERME."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:63
+msgid "No user input during database updating."
+msgstr "Veritabanı güncellenirken kullanıcıdan girdi isteme."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:66
+msgid "Redownload packages when already downloaded."
+msgstr "Zaten indirilmiş paketleri yeniden indir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:69
+msgid "Do NOT delete packages after installation."
+msgstr "Kurulumdan sonra paketleri SİLME."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:73
+msgid "PPM config options"
+msgstr "PPM yapılandırma seçenekleri"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:73
+msgid "PPM is currently running with these configuration options:"
+msgstr "PPM şu anda şu yapılandırma seçenekleriyle çalışıyor:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:80
+msgid "Loading Puppy Package Manager..."
+msgstr "Puppy Paket Yöneticisi yükleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:112
+msgid "Databases Update"
+msgstr "Veritabanı Güncellemesi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:154
+msgid "Package is already installed"
+msgstr "Paket zaten kurulu"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:154
+msgid "This package is already installed! "
+msgstr "Bu paket zaten kurulu! "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:154
+msgid "If you want to re-install it, first remove it and then install it again. To download only or use the step-by-step classic mode, select No and then change the Auto Install to another option."
+msgstr "Yeniden kurmak istiyorsanız, önce kaldırın, sonra yeniden kurun. Yalnızca indirmek veya adım adım klasik modu kullanmak için Hayır'ı seçin, ardından Otomatik Kurulum'u başka bir seçenekle değiştirin."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:154
+msgid "To Abort the process now select Yes."
+msgstr "İşlemi şimdi iptal etmek için Evet'i seçin."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:401
+msgid "GUI apps only"
+msgstr "Yalnızca GUI uygulamaları"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:402
+msgid "Any type"
+msgstr "Herhangi bir tür"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:403
+msgid "GUI, not"
+msgstr "GUI, şu hariç:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:404
+msgid "Any non-GUI type"
+msgstr "Herhangi bir GUI dışı tür"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:450
+msgid "Package Manager v"
+msgstr "Paket Yöneticisi v"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:455
+msgid "Quit package manager"
+msgstr "Paket yöneticisinden çık"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:459
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:464
+msgid "Update package database"
+msgstr "Paket veritabanını güncelle"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:471
+msgid "Configure package manager"
+msgstr "Paket yöneticisini yapılandır"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:477
+msgid "Open/Close the Uninstall packages window"
+msgstr "Paket kaldırma penceresini aç/kapat"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:478
+msgid "Uninstall"
+msgstr "Kaldır"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:494
+msgid "Search Package:"
+msgstr "Paket Ara:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:516
+msgid "Do it!"
+msgstr "Uygula!"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:539
+msgid "Installed Package"
+msgstr "Kurulu Paket"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:539
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:658
+msgid "Description"
+msgstr "Açıklama"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:553
+msgid "Remove package"
+msgstr "Paketi kaldır"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:572
+msgid "Category"
+msgstr "Kategori"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:583
+msgid "Repositories"
+msgstr "Depolar"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:595
+msgid "Package types"
+msgstr "Paket türleri"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/pkg_chooser.sh:658
+msgid "Package"
+msgstr "Paket"
+

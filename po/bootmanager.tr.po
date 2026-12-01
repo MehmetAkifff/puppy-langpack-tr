@@ -1,0 +1,272 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:48
+msgid "ALSA sound server, required to play audio"
+msgstr "ALSA ses sunucusu, ses çalmak için gereklidir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:49
+msgid "CUPS printing, required to print"
+msgstr "CUPS yazdırma, yazdırmak için gereklidir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:50
+msgid "DBUS interprocess messaging, required by some apps"
+msgstr "DBUS süreçler arası mesajlaşma, bazı uygulamalar için gereklidir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:51
+msgid "ACPI management, not essential"
+msgstr "ACPI yönetimi, zorunlu değildir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:52
+msgid "Only needed for certain Internet dialup modems"
+msgstr "Yalnızca bazı çevirmeli İnternet modemleri için gereklidir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:53
+msgid "Logs kernel & app. info. & error messages, not essential"
+msgstr "Çekirdek ve uygulama bilgilerini ve hata iletilerini günlüğe kaydeder, zorunlu değildir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:54
+msgid "only needed for quick mounting Samba shares in lameSMBxplorer"
+msgstr "yalnızca lameSMBxplorer içinde Samba paylaşımlarını hızlıca bağlamak için gereklidir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:63
+msgid "Firewall important security on Internet"
+msgstr "Güvenlik duvarı, İnternet'te önemli bir güvenlik sağlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:70
+msgid "Hardware hotplug detection -- see 'Help'"
+msgstr "Donanım takılır-çıkarılır algılama, bkz. 'Yardım'"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:74
+msgid "BootManager - System services"
+msgstr "BootManager - Sistem hizmetleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:76
+msgid "System services"
+msgstr "Sistem hizmetleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:77
+msgid "Untick a checkbox to prevent service from running at startup"
+msgstr "Bir hizmetin açılışta çalışmasını engellemek için onay kutusunun işaretini kaldırın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:87
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:88
+msgid "Startup services"
+msgstr "Başlangıç hizmetleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:92
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:97
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:114
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:119
+msgid "Boot manager"
+msgstr "Önyükleme yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:114
+msgid "The EventManager will now be run, so that you can enable 'udev'. You will need to tick the 'hotplug module/firmware loading' checkbox..."
+msgstr "EventManager şimdi çalıştırılacak, böylece 'udev' etkinleştirebilirsiniz. 'hotplug module/firmware loading' onay kutusunu işaretlemeniz gerekecek..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:119
+msgid "The EventManager will now be run, so that you can disable 'udev'. You will need to untick the 'hotplug module/firmware loading' checkbox..."
+msgstr "EventManager şimdi çalıştırılacak, böylece 'udev' devre dışı bırakabilirsiniz. 'hotplug module/firmware loading' onay kutusunun işaretini kaldırmanız gerekecek..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:152
+msgid "BootManager: Module blacklist manager"
+msgstr "BootManager: Modül kara liste yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:152
+msgid "On the left pane are modules that are currently loaded.\\n\nOn the right pane is the complete list of blacklisted modules.\\n\nIf you want to prevent a module from loading, move it to the right\\n\nside, click OK, then reboot.\\n\nNote, if you want to find out further information about any module,\\n\nrun PupScan (look in the System menu)\\n\nNote, you need to reboot for any change to take effect."
+msgstr "Sol bölmede şu anda yüklü olan modüller bulunur.\\n\nSağ bölmede kara listeye alınmış modüllerin tam listesi bulunur.\\n\nBir modülün yüklenmesini engellemek istiyorsanız, onu sağ tarafa\\n\ntaşıyın, Tamam'a tıklayın, ardından yeniden başlatın.\\n\nBir modül hakkında daha fazla bilgi almak isterseniz,\\n\nPupScan'i çalıştırın (Sistem menüsüne bakın)\\n\nNot: Değişikliğin etkili olması için yeniden başlatmanız gerekir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:174
+msgid "Please wait, processing..."
+msgstr "Lütfen bekleyin, işleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:204
+msgid "BootManager: Module add-list manager"
+msgstr "BootManager: Modül ekleme listesi yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:204
+msgid "On the left pane is the complete list of modules available to be\\nused by Puppy (and not currently loaded).\\nOn the right pane are modules that you have explicitly chosen to\\nbe loaded at bootup (not auto-loaded by default).\\nIf you want to force a module to load, move it to the right pane,\\nclick OK button, then reboot Puppy.\\nNote, if you want to find out further information about any module,\\nrun PupScan (look in the System menu)"
+msgstr "Sol bölmede Puppy tarafından kullanılabilecek (ve şu anda yüklü olmayan)\\nmodüllerin tam listesi bulunur.\\nSağ bölmede açılışta yüklenmesini özellikle seçtiğiniz\\n(varsayılan olarak otomatik yüklenmeyen) modüller bulunur.\\nBir modülün yüklenmesini zorlamak istiyorsanız, onu sağ bölmeye taşıyın,\\nTamam düğmesine tıklayın, ardından Puppy'yi yeniden başlatın.\\nNot: Bir modül hakkında daha fazla bilgi almak isterseniz,\\nPupScan'i çalıştırın (Sistem menüsüne bakın)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:209
+msgid "If you wish, add any required parameters to these modules\\nExample: mmc_block major=179\\nIf you don't know what this means, just click 'OK' button"
+msgstr "İsterseniz bu modüllere gerekli parametreleri ekleyin\\nÖrnek: mmc_block major=179\\nBunun ne anlama geldiğini bilmiyorsanız, yalnızca 'Tamam' düğmesine tıklayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:209
+msgid "BootManager: Edit module addlist"
+msgstr "BootManager: Modül ekleme listesini düzenle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:229
+msgid "Sometimes two modules are eligible for the same hardware,\\n\n\tand you need to choose one of them. Create a line here,\\nof format module1:module2, where you want module2 to\\nhave preference over module1."
+msgstr "Bazen aynı donanım için iki modül uygun olur\\n\n\tve birini seçmeniz gerekir. Buraya module1:module2\\nbiçiminde bir satır ekleyin; module2, module1'e göre\\nöncelikli olur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:230
+msgid "BootManager: Module preference-list manager"
+msgstr "BootManager: Modül tercih listesi yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:230
+msgid "Sometimes two modules are eligible for the same hardware, and you need to choose\\none of them. An example is the rt2500usb and rt73usb wireless networking modules\\n-- with some hardware these are both eligible however our experience has been that\\nthe rt73usb works better. For such a situation, create a line here, of format\\nmodule1:module2, where you want module2 to have preference over module1.\\nNote: an alternative approach is to blacklist the rt2500usb module (see main menu)\\nhowever that is gross as it always prevents rt2500usb from loading."
+msgstr "Bazen aynı donanım için iki modül uygun olur ve birini seçmeniz\\ngerekir. Örnek olarak rt2500usb ve rt73usb kablosuz ağ modülleri\\nverilebilir. Bazı donanımlarda ikisi de uygundur, ancak deneyimlerimize göre\\nrt73usb daha iyi çalışır. Böyle bir durumda buraya module1:module2 biçiminde\\nbir satır ekleyin; module2, module1'e göre öncelikli olur.\\nNot: Başka bir yol, rt2500usb modülünü kara listeye almaktır (ana menüye bakın),\\nancak bu kaba bir yöntemdir, çünkü rt2500usb'nin yüklenmesini her zaman engeller."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:246
+msgid "Initmodules: Modules to load in init script"
+msgstr "Initmodules: init betiğinde yüklenecek modüller"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:246
+msgid "Initmodules allows loading of specific modules early in the boot process, before the full OS is established. Is particularly useful if for example, you have a keyboard that does not work when you need to chose a save file during boot, but is fully functional latter when you get to the Desktop."
+msgstr "Initmodules, belirli modüllerin tam işletim sistemi kurulmadan önce, açılış sürecinin başında yüklenmesini sağlar. Örneğin açılış sırasında bir kayıt dosyası seçmeniz gerektiğinde klavyeniz çalışmıyor, ancak Masaüstü'ne ulaştığınızda tam olarak çalışıyorsa özellikle yararlıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:270
+msgid "Log X errors to /tmp/xerrs.log"
+msgstr "X hatalarını /tmp/xerrs.log dosyasına kaydet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:281
+msgid "Load  the specified module(s) early in the boot process"
+msgstr "Belirtilen modül(ler)i açılış sürecinin başında yükle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:292
+msgid "Give preference to one module over another"
+msgstr "Bir modüle diğerine göre öncelik ver"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:322
+msgid "As well as the swap partition, Linux also supports a swap file that you can create, prepare, and mount in a fashion similar to that of a swap partition. The advantage of swap files is that you don't need to find an empty partition or repartition a disk to add additional swap space."
+msgstr "Takas bölümünün yanı sıra Linux, takas bölümüne benzer şekilde oluşturup hazırlayıp bağlayabileceğiniz bir takas dosyasını da destekler. Takas dosyalarının avantajı, ek takas alanı eklemek için boş bir bölüm bulmanızın ya da diski yeniden bölümlendirmenizin gerekmemesidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:323
+msgid "It is possible to run a Linux system without a swap space, and the system will run well if you have a large amount of memory -- but if you run out of physical memory then the system will crash, as it has nothing else it can do, so it is advisable to have a swap space, especially since disk space is relatively cheap"
+msgstr "Takas alanı olmadan da bir Linux sistemi çalıştırmak mümkündür ve çok miktarda belleğiniz varsa sistem iyi çalışır. Ancak fiziksel bellek biterse sistem, yapabileceği başka bir şey kalmadığı için çöker. Bu nedenle, özellikle disk alanı görece ucuz olduğundan, bir takas alanı bulundurmanız önerilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:324
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:405
+msgid "Swapfile"
+msgstr "Takas dosyası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:327
+msgid "Run pupswap"
+msgstr "pupswap'ı çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:331
+msgid "Run Microcode Installer"
+msgstr "Mikrokod Yükleyicisi'ni çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:336
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:356
+msgid "Download microcode fixes"
+msgstr "Mikrokod düzeltmelerini indir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:338
+msgid "NOTICE: As this is a CD or DVD installation of Puppy with a read only initrd, the early loading of microcode is not supported. You may still be able to use the <b>Late Loading</b> of microcode feature."
+msgstr "BİLDİRİM: Bu Puppy kurulumu salt okunur bir initrd içeren CD veya DVD kurulumu olduğundan, mikrokodun erken yüklenmesi desteklenmez. Yine de mikrokodun <b>Geç Yükleme</b> özelliğini kullanabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:358
+msgid "Due to several CPU bugs across <b>AMD</b> and <b>Intel</b> processors it is possible to download and install to the initial ram filesysem special microcode that can mitigate these bugs. Special files are downloaded and processed then added to your boot sequence and will take effect on the next, and every subsequent reboot."
+msgstr "<b>AMD</b> ve <b>Intel</b> işlemcilerdeki çeşitli CPU hataları nedeniyle, bu hataları hafifletebilen özel mikrokodu indirip başlangıç RAM dosya sistemine kurmak mümkündür. Özel dosyalar indirilip işlenir, ardından açılış sıranıza eklenir ve bir sonraki yeniden başlatmadan itibaren, sonraki her yeniden başlatmada etkili olur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:376
+msgid "SFS_Load application will enable you to install SFS files -- see the 'Setup' menu."
+msgstr "SFS_Load uygulaması SFS dosyalarını kurmanızı sağlar, bkz. 'Ayar' menüsü."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:379
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:387
+msgid "Load SFS files"
+msgstr "SFS dosyalarını yükle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:381
+msgid "NOTICE: As this is a full installation of Puppy without an initrd, SFS files cannot be loaded/unloaded at bootup. However, they can be permanently installed."
+msgstr "BİLDİRİM: Bu Puppy kurulumu initrd içermeyen bir tam kurulum olduğundan, SFS dosyaları açılışta yüklenemez veya kaldırılamaz. Ancak kalıcı olarak kurulabilirler."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:386
+msgid "The SFS-Load application will load SFS files immediately. Loaded SFS files will continue to be loaded through subsequent reboots, until they are unloaded."
+msgstr "SFS-Load uygulaması SFS dosyalarını hemen yükler. Yüklenen SFS dosyaları, kaldırılana kadar sonraki yeniden başlatmalarda da yüklü kalır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:388
+msgid "Puppy has a file named"
+msgstr "Puppy'nin şu adlı bir dosyası var:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:388
+msgid "that is always loaded. However, extra SFS files can be loaded at bootup, for example 'devx.sfs' to provide everything for compiling C/C++ source. These can be thought of as 'combo packs' of many packages in one file."
+msgstr "Bu dosya her zaman yüklenir. Ancak açılışta, C/C++ kaynak kodunu derlemek için gereken her şeyi sağlayan 'devx.sfs' gibi ek SFS dosyaları da yüklenebilir. Bunlar, birçok paketin tek dosyada toplandığı 'kombine paketler' olarak düşünülebilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:390
+msgid "Choose which extra SFS files to load"
+msgstr "Yüklenecek ek SFS dosyalarını seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:395
+msgid "Microcode fixes"
+msgstr "Mikrokod düzeltmeleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:403
+msgid "Startup  Manager"
+msgstr "Başlangıç Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:405
+msgid "Startup"
+msgstr "Başlangıç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:405
+msgid "SFS-packages"
+msgstr "SFS paketleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:405
+msgid "Modules"
+msgstr "Modüller"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:407
+msgid "Manage services and startup apps"
+msgstr "Hizmetleri ve başlangıç uygulamalarını yönet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:409
+msgid "Manage what apps are set to start when the graphical server (X) starts on your system. These apps include the notification icons in the system tray and some other hidden services that need the graphical server to be running."
+msgstr "Sisteminizde grafik sunucusu (X) başladığında hangi uygulamaların başlatılacağını yönetin. Bu uygulamalar arasında sistem tepsisindeki bildirim simgeleri ve grafik sunucusunun çalışmasını gerektiren bazı diğer gizli hizmetler bulunur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:412
+msgid "Manage startup apps"
+msgstr "Başlangıç uygulamalarını yönet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:422
+msgid "These are processes (applications) that are started at bootup and run continuously in the background. On slow PCs it may help to not run some of these."
+msgstr "Bunlar açılışta başlatılan ve arka planda sürekli çalışan süreçlerdir (uygulamalardır). Yavaş bilgisayarlarda bunlardan bazılarını çalıştırmamak yararlı olabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:425
+msgid "Choose which system services to run at startup"
+msgstr "Açılışta çalışacak sistem hizmetlerini seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:438
+msgid "Load kernel modules"
+msgstr "Çekirdek modüllerini yükle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:440
+msgid "If a driver module did not get loaded, or the wrong one got loaded, or you want to 'blacklist' a module, this is the place. A common scenario is a driver got auto-loaded, for say your wireless network card, but you cannot or do not want to use it, and want some other module or want to use Ndiswrapper (to use the Windows driver)."
+msgstr "Bir sürücü modülü yüklenmediyse, yanlış bir modül yüklendiyse ya da bir modülü 'kara listeye' almak istiyorsanız, doğru yer burasıdır. Sık karşılaşılan bir durum, örneğin kablosuz ağ kartınız için bir sürücünün otomatik yüklenmesi, ancak onu kullanamamanız ya da kullanmak istememenizdir. Bu durumda başka bir modül ya da Ndiswrapper (Windows sürücüsünü kullanmak için) kullanmak isteyebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:444
+msgid "'Blacklist' module"
+msgstr "Modülü 'kara listeye' al"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:451
+msgid "Add new module"
+msgstr "Yeni modül ekle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootmanager:471
+msgid "Quit"
+msgstr "Çık"
+

@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:49
+msgid "Mounted Image Manager"
+msgstr "Bağlı İmaj Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:52
+msgid "You can unmount them here"
+msgstr "Bağlantılarını buradan kesebilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:125
+msgid "Install/Uninstall"
+msgstr "Kur/Kaldır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:126
+msgid "install/uninstall"
+msgstr "kur/kaldır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:128
+msgid "Regarding the latter, traditionally SFS files are selected by the <b>BootManager</b> for loading at bootup (see System menu), which you can do, or you can choose to install (load) it now (which will not require a reboot)."
+msgstr "İkincisine gelince, SFS dosyaları geleneksel olarak açılışta yüklenmek üzere <b>BootManager</b> ile seçilir (Sistem menüsüne bakın), bunu yapabilirsiniz ya da şimdi kurmayı (yüklemeyi) seçebilirsiniz (bu, yeniden başlatmayı gerektirmez)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:129
+msgid "Note1: If you want to edit the contents of an SFS file, you have to use the commandline utilities <b>unsquashfs</b> and <b>mksquashfs</b>."
+msgstr "Not1: Bir SFS dosyasının içeriğini düzenlemek istiyorsanız <b>unsquashfs</b> ve <b>mksquashfs</b> komut satırı araçlarını kullanmanız gerekir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:130
+msgid "Note2: In the case of a full HD installation, without a layered filesystem, installation is irreversible. For all other installation modes, the BootManager can be used to unload an installed (loaded) SFS file."
+msgstr "Not2: Katmanlı dosya sistemi olmayan tam sabit disk kurulumunda, kurulum geri alınamaz. Diğer tüm kurulum kiplerinde, kurulu (yüklü) bir SFS dosyasını kaldırmak için BootManager kullanılabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:131
+msgid "View contents"
+msgstr "İçeriği görüntüle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:131
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:168
+msgid "Password required"
+msgstr "Parola gerekli"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:168
+msgid "Password required to open"
+msgstr "Şunu açmak için parola gerekli:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/filemnt:258
+msgid "Failed mounting or unmounting"
+msgstr "Bağlama veya bağlantıyı kesme başarısız:"
+

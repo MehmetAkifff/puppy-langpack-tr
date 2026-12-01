@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:167
+msgid "All this is in the trash!"
+msgstr "Bunların hepsi çöp kutusunda!"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:170
+msgid "Item|Name|Path|Size|Deletion Date|Type|Extension|Had desktop shortcut?"
+msgstr "Öğe|Ad|Yol|Boyut|Silinme Tarihi|Tür|Uzantı|Masaüstü kısayolu vardı mı?"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:203
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:272
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:285
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:94
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:134
+msgid "Confirm Action"
+msgstr "İşlemi Onayla"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:204
+msgid "Delete file(s)"
+msgstr "Dosyaları sil"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:272
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:285
+msgid "Move to Trash"
+msgstr "Çöp Kutusuna Taşı"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:272
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:285
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:87
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:94
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:134
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:148
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:176
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:272
+msgid "is a Symbolic Link. This will move the Symbolic Link to the Trash and leave the original item  alone. Do you want to continue?"
+msgstr "bir Sembolik Bağlantıdır. Bu işlem Sembolik Bağlantıyı Çöp Kutusuna taşır ve asıl öğeye dokunmaz. Devam etmek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/AppRun:285
+msgid "There is one or more Desktop shortcuts pointing to this file. This will move the original item to the Trash and remove the shortcut(s) from the Desktop. Do you want to continue?"
+msgstr "Bu dosyayı işaret eden bir veya daha fazla Masaüstü kısayolu var. Bu işlem asıl öğeyi Çöp Kutusuna taşır ve kısayolları Masaüstünden kaldırır. Devam etmek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:87
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:148
+msgid "Caution"
+msgstr "Dikkat"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:87
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:176
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:183
+msgid "Restore"
+msgstr "Geri Yükle"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:87
+msgid "will be restored to: "
+msgstr "şuraya geri yüklenecek: "
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:88
+msgid "Make sure that the appropriate device is mounted!"
+msgstr "Uygun aygıtın bağlı olduğundan emin olun!"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:94
+msgid "Create"
+msgstr "Oluştur"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:94
+msgid "Destination directory: "
+msgstr "Hedef dizin: "
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:95
+msgid "does not exist! Create it?"
+msgstr "mevcut değil! Oluşturulsun mu?"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:134
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:176
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:185
+msgid "Delete"
+msgstr "Sil"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:134
+msgid "Are you sure you want to permanently delete this item?"
+msgstr "Bu öğeyi kalıcı olarak silmek istediğinizden emin misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:148
+msgid "Overwrite it"
+msgstr "Üzerine Yaz"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:148
+msgid "Trash it"
+msgstr "Çöpe At"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:148
+msgid "Already exists. What would you like to do?"
+msgstr "Zaten mevcut. Ne yapmak istersiniz?"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:176
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:178
+msgid "Show"
+msgstr "Göster"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:176
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:180
+msgid "Open"
+msgstr "Aç"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:176
+msgid "Trashed File Information"
+msgstr "Çöpe Atılan Dosya Bilgisi"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:213
+msgid "Trash Error"
+msgstr "Çöp Hatası"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Trash/template/temp-AppRun:213
+msgid "You cannot drop items onto things that are in Trash."
+msgstr "Çöp Kutusundaki öğelerin üzerine öğe bırakamazsınız."
+

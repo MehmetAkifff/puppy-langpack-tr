@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:9
+msgid "Wired or wireless LAN"
+msgstr "Kablolu ya da kablosuz LAN"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:10
+msgid "If you have broadband Internet connection and not sure what button to click, this is probably the right one. Either you have a network cable or wireless card from your computer, to 'something' (usually an ADSL modem or router) that then connects you via a telephone socket in the wall. Choose this also if you want to connect to an intranet and not necessarily have outside access."
+msgstr "Geniş bant internet bağlantınız varsa ve hangi düğmeye tıklayacağınızdan emin değilseniz, büyük olasılıkla doğrusu budur. Bilgisayarınızdan, sizi duvardaki telefon prizi üzerinden bağlayan 'bir şeye' (genellikle bir ADSL modem ya da yönlendirici) giden bir ağ kablonuz ya da kablosuz kartınız vardır. Yalnızca bir intranete bağlanmak istiyor ve dışarıya erişmeniz gerekmiyorsa da bunu seçin."
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:12
+msgid "Dialup analog or wireless modem"
+msgstr "Çevirmeli analog ya da kablosuz modem"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:13
+msgid "Analog dialup is the old slow system. You need a 56K modem and it dials your Internet Service Provider.\nWireless dialup is a digital system, typically via a 3G wireless network. If you have a 3G modem or want to connect to the Internet via your mobile phone, choose this."
+msgstr "Analog çevirmeli bağlantı eski ve yavaş bir sistemdir. 56K modem gerekir ve modem internet servis sağlayıcınızı arar.\nKablosuz çevirmeli bağlantı ise genellikle 3G kablosuz ağ üzerinden çalışan dijital bir sistemdir. 3G modeminiz varsa ya da cep telefonunuz üzerinden internete bağlanmak istiyorsanız bunu seçin."
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:16
+msgid "Wireless GPRS modem"
+msgstr "Kablosuz GPRS modem"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:17
+msgid "GPRS is a wireless Internet technology, running on top of a GSM cellular phone connection. It provides very cheap Internet access throughout Costa Rica, and is popular in several European countries."
+msgstr "GPRS, bir GSM cep telefonu bağlantısı üzerinde çalışan kablosuz bir internet teknolojisidir. Kosta Rika genelinde çok ucuz internet erişimi sağlar ve birçok Avrupa ülkesinde yaygındır."
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:19
+msgid "Cable/DSL/wireless PPPOE"
+msgstr "Kablo/DSL/kablosuz PPPOE"
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:20
+msgid "Many countries have this system (notably not the UK). Some builds of Puppy have two different applications, 'Pppoeconf' and 'Roaring Penguin' -- or one might be a PET package. Use what works for you, give feedback on the forum, as these, particularly Pppoeconf, are a work-in-progress."
+msgstr "Birçok ülkede bu sistem kullanılır (Birleşik Krallık hariç). Puppy'nin bazı sürümlerinde 'Pppoeconf' ve 'Roaring Penguin' adlı iki farklı uygulama bulunur, ya da biri PET paketi olabilir. Sizin için hangisi çalışıyorsa onu kullanın ve özellikle Pppoeconf geliştirilmeye devam ettiğinden, forumda geri bildirim verin."
+
+#: woof-code/rootfs-skeleton/usr/local/apps/Connect/connect_help:22
+msgid "Internet connection"
+msgstr "İnternet bağlantısı"
+

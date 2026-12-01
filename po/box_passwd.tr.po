@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:31
+msgid "Password"
+msgstr "Parola"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:32
+msgid "Enter password"
+msgstr "Parolayı girin"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:33
+msgid "Show password"
+msgstr "Parolayı göster"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:34
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:36
+msgid "Password cannot be empty"
+msgstr "Parola boş olamaz"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:37
+msgid "Password and confirm password don't match"
+msgstr "Parola ile parola onayı eşleşmiyor"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:38
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_passwd:123
+msgid "Cancel"
+msgstr "İptal"
+

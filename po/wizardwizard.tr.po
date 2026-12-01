@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:16
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:22
+msgid "Menu Manager"
+msgstr "Menü Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:29
+msgid "Puppy Setup"
+msgstr "Puppy Kurulumu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:31
+msgid "This is the basic setup guide for Puppy. More configuration is found in the <b>Desktop</b> and <b>Setup</b> menu."
+msgstr "Bu, Puppy için temel kurulum rehberidir. Daha fazla yapılandırma <b>Masaüstü</b> ve <b>Kurulum</b> menüsünde bulunur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:33
+msgid "Wizards"
+msgstr "Sihirbazlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:36
+msgid "Language / Country"
+msgstr "Dil / Ülke"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:41
+msgid "Startup"
+msgstr "Başlangıç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:46
+msgid "Mouse / Keyboard"
+msgstr "Fare / Klavye"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:54
+msgid "Sound"
+msgstr "Ses"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:60
+msgid "Graphics / Screen"
+msgstr "Grafik / Ekran"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:68
+msgid "Internet"
+msgstr "İnternet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:74
+msgid "Printer"
+msgstr "Yazıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:79
+msgid "Date / Time"
+msgstr "Tarih / Saat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/wizardwizard:88
+msgid "Quit"
+msgstr "Çık"
+

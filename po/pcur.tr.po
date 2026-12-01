@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:46
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:48
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:50
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:142
+msgid "Cursor theme setter"
+msgstr "İmleç teması ayarlayıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:46
+msgid "Failed to download package"
+msgstr "Paket indirilemedi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:48
+msgid "Failed to install package"
+msgstr "Paket kurulamadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:50
+msgid "New themes are installed. <b>Please restart pCur</b> - Cursor theme setter."
+msgstr "Yeni temalar kuruldu. <b>Lütfen pCur'u yeniden başlatın</b> - İmleç teması ayarlayıcı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:111
+msgid "Cursor theme"
+msgstr "İmleç teması"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:113
+msgid "ORIGINAL THEME"
+msgstr "ORİJİNAL TEMA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:121
+msgid "<b>No themes found.</b> Click the install button to get a nice collection of cursor themes."
+msgstr "<b>Tema bulunamadı.</b> Güzel bir imleç teması koleksiyonu edinmek için kur düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:128
+msgid "Download and Install"
+msgstr "İndir ve Kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:136
+msgid "You must restart X to use the new theme."
+msgstr "Yeni temayı kullanmak için X'i yeniden başlatmalısınız."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:138
+msgid "<b>Choose your prefered mousepointer theme.</b> Themes are installed to"
+msgstr "<b>Tercih ettiğiniz fare imleci temasını seçin.</b> Temalar şuraya kurulur:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:150
+msgid "More themes"
+msgstr "Daha Fazla Tema"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:155
+msgid "Global theming"
+msgstr "Genel Temalandırma"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:160
+msgid "Apply"
+msgstr "Uygula"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:165
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pcur:171
+msgid "Quit"
+msgstr "Çık"
+

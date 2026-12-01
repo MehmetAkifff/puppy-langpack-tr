@@ -1,0 +1,794 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:129
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:130
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/rc.wiznetwork:97
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:104
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:105
+msgid "Network Wizard"
+msgstr "Ağ Sihirbazı"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:133
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:108
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:134
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:109
+msgid "Load"
+msgstr "Yükle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:136
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:111
+msgid "Back"
+msgstr "Geri"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:138
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:113
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:139
+msgid "Progress"
+msgstr "İlerleme"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:140
+msgid "Abort"
+msgstr "İptal Et"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:141
+msgid "Retry"
+msgstr "Yeniden Dene"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:143
+msgid "Note: The interface you have selected uses the "
+msgstr "Not: Seçtiğiniz arayüz şu modülü kullanıyor: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:144
+msgid " module, which is not included in our list of modules supporting WPA encryption."
+msgstr " Bu modül, WPA şifrelemesini destekleyen modüller listemizde yer almıyor."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:145
+msgid "Add To List"
+msgstr "Listeye Ekle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:147
+msgid "The following details will be added to the configuration file, "
+msgstr "Aşağıdaki ayrıntılar yapılandırma dosyasına eklenecek: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:148
+msgid "."
+msgstr "."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:149
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:203
+msgid "Module:"
+msgstr "Modül:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:150
+msgid "wpa_supplicant driver:"
+msgstr "wpa_supplicant sürücüsü:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:151
+msgid "Please select a network profile to use.\nTo create a new profile, start by scanning for available \nnetworks and select the one you would like to configure. \nNewly created profiles should be <b>saved</b> in order to be used."
+msgstr "Lütfen kullanılacak bir ağ profili seçin.\nYeni bir profil oluşturmak için önce kullanılabilir ağları\ntarayın ve yapılandırmak istediğiniz ağı seçin.\nYeni oluşturulan profillerin kullanılabilmesi için <b>kaydedilmesi</b> gerekir."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:155
+msgid "Scan"
+msgstr "Tara"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:156
+msgid "Load an existing profile"
+msgstr "Var olan bir profili yükle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:157
+msgid "Select a profile to load:"
+msgstr "Yüklenecek profili seçin:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:158
+msgid "Edit profile"
+msgstr "Profili düzenle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:159
+msgid "Encryption:    "
+msgstr "Şifreleme:    "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:160
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:168
+msgid "Open"
+msgstr "Açık"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:161
+msgid "Profile\nName:   "
+msgstr "Profil\nAdı:   "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:163
+msgid "ESSID:    "
+msgstr "ESSID:    "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:164
+msgid "Mode:"
+msgstr "Mod:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:165
+msgid "Managed"
+msgstr "Yönetilen"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:166
+msgid "Ad-hoc "
+msgstr "Ad-hoc "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:167
+msgid "Security: "
+msgstr "Güvenlik: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:169
+msgid "Restricted"
+msgstr "Kısıtlı"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:170
+msgid "Delete"
+msgstr "Sil"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:171
+msgid "Use This Profile"
+msgstr "Bu Profili Kullan"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:172
+msgid "New Profile"
+msgstr "Yeni Profil"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:173
+msgid "Key:"
+msgstr "Anahtar:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:174
+msgid "AP Scan:"
+msgstr "AP Taraması:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:175
+msgid "Hidden SSID"
+msgstr "Gizli SSID"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:176
+msgid "Broadcast SSID"
+msgstr "SSID Yayını"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:177
+msgid "Driver"
+msgstr "Sürücü"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:178
+msgid "Shared Key:"
+msgstr "Paylaşılan Anahtar:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:179
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:180
+msgid "Basic"
+msgstr "Temel"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:181
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:224
+msgid "Frequency:"
+msgstr "Frekans:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:182
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:223
+msgid "Channel:"
+msgstr "Kanal:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:183
+msgid "Access Point\n     MAC:"
+msgstr "Erişim Noktası\n     MAC:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:185
+msgid "Error!\nThe profile had no network associated with it.\nYou must run a wireless scan and select a\nnetwork, then create a profile for it."
+msgstr "Hata!\nProfille ilişkilendirilmiş bir ağ yok.\nKablosuz tarama yapıp bir ağ seçmeli,\nsonra o ağ için bir profil oluşturmalısınız."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:189
+msgid "Error!\nwpa_passphrase failed to generate the psk\nfrom your key and SSID!\nPlease report this on the forum, so that\nwe can try and find the problem.\n"
+msgstr "Hata!\nwpa_passphrase, anahtarınızdan ve SSID'den\npsk üretemedi!\nSorunu bulmaya çalışabilmemiz için lütfen\nforumda bildirin.\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:195
+msgid "Error!\nFailed to raise interface "
+msgstr "Hata!\nArayüz etkinleştirilemedi: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:197
+msgid ".\nFailed command was:"
+msgstr ".\nBaşarısız olan komut:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:199
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:208
+msgid "Error returned was:"
+msgstr "Dönen hata:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:200
+msgid "Configuring interface "
+msgstr "Arayüz yapılandırılıyor: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:201
+msgid " \nto network "
+msgstr " \nağ: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:203
+msgid "Time: "
+msgstr "Süre: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:204
+msgid "\tStatus: "
+msgstr "\tDurum: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:205
+msgid "Error!\nCould not find the wpa_supplicant configuration file:"
+msgstr "Hata!\nwpa_supplicant yapılandırma dosyası bulunamadı:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:207
+msgid "\nNote that you must save the profile before you can use it!"
+msgstr "\nProfili kullanabilmeniz için önce kaydetmeniz gerektiğini unutmayın!"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:209
+msgid "Acquiring "
+msgstr "Alınıyor: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:210
+msgid " connection from "
+msgstr " bağlantısı, kaynak: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:211
+msgid "...(30 sec. timeout)"
+msgstr "...(30 sn. zaman aşımı)"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:212
+msgid "Starting"
+msgstr "Başlatılıyor"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:213
+msgid "Initializing wpa_supplicant"
+msgstr "wpa_supplicant başlatılıyor"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:214
+msgid "WPA/TKIP failed, but you can retry with AES."
+msgstr "WPA/TKIP başarısız oldu, ancak AES ile yeniden deneyebilirsiniz."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:215
+msgid "Unable to establish WPA connection"
+msgstr "WPA bağlantısı kurulamadı"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:216
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:217
+msgid "Connection info"
+msgstr "Bağlantı bilgisi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:218
+msgid "Output of "
+msgstr "Çıktısı: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:219
+msgid "Refresh"
+msgstr "Yenile"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:220
+msgid "Waiting for pcmcia device to settle"
+msgstr "pcmcia aygıtının hazır olması bekleniyor"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:221
+msgid "Scanning wireless networks"
+msgstr "Kablosuz ağlar taranıyor"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:222
+msgid "Encryption:"
+msgstr "Şifreleme:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:225
+msgid "AP MAC:"
+msgstr "AP MAC:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:226
+msgid "Strength:"
+msgstr "Sinyal Gücü:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:227
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:243
+msgid "Select one of the available networks\n\tMove the mouse over to see more details."
+msgstr "Kullanılabilir ağlardan birini seçin\n\tDaha fazla ayrıntı için fareyi üzerine getirin."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:229
+msgid "No networks were detected.\n\nMaybe your router is turned off?\nMaybe there is a Wireless switch on your laptop\nthat needs to be turned on?"
+msgstr "Hiç ağ algılanmadı.\n\nBelki yönlendiriciniz kapalıdır?\nBelki dizüstü bilgisayarınızda açılması gereken\nbir kablosuz anahtarı vardır?"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:234
+msgid " No networks were detected. \n Would you like to try and scan again?\n"
+msgstr " Hiç ağ algılanmadı. \n Yeniden taramayı denemek ister misiniz?\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:237
+msgid "No networks were detected.\nHowever, you seem to be using a PCMCIA device, \nwhich might require resetting in order for the scan to work.\nWould you like to reset the card and scan again?\n"
+msgstr "Hiç ağ algılanmadı.\nAncak bir PCMCIA aygıtı kullanıyor gibisiniz,\ntarama için bu aygıtın sıfırlanması gerekebilir.\nKartı sıfırlayıp yeniden taramak ister misiniz?\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:242
+msgid "(hidden SSID)"
+msgstr "(gizli SSID)"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/wag-profiles.sh:245
+msgid "Provide a key"
+msgstr "Bir anahtar girin"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/rc.wiznetwork:106
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/rc.wiznetwork:107
+msgid "Success"
+msgstr "Başarılı"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/rc.wiznetwork:108
+msgid "Failure"
+msgstr "Başarısız"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/rc.wiznetwork:109
+msgid "Failed"
+msgstr "Başarısız"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/rc.wiznetwork:110
+msgid "\n  Failed to connect to any networks.\n  If you have not yet configured any network interfaces,\n  you should do so with the Network Wizard.\n  (debug messages can be found in /tmp/network-wizard/network-connect.log)"
+msgstr "\n  Hiçbir ağa bağlanılamadı.\n  Henüz hiçbir ağ arayüzünü yapılandırmadıysanız,\n  bunu Ağ Sihirbazı ile yapmalısınız.\n  (hata ayıklama iletileri /tmp/network-wizard/network-connect.log dosyasında bulunabilir)"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:106
+msgid "Network Wizard: Static IP"
+msgstr "Ağ Sihirbazı: Sabit IP"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:107
+msgid "Exit"
+msgstr "Çıkış"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:110
+msgid "Unload"
+msgstr "Kaldır"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:112
+msgid "Blacklist"
+msgstr "Kara Listeye Al"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:115
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:144
+msgid "Interface|Type|Module|Device description"
+msgstr "Arayüz|Tür|Modül|Aygıt açıklaması"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:116
+msgid "Cannot see any active network interfaces.\n\nIf you have one or more network adaptors (interfaces) in the PC and you want to use them, then driver modules will have to be loaded. This is supposed to be autodetected and the correct driver loaded when Puppy boots up, but it hasn't happened in this case. Never mind, you can do it manually!"
+msgstr "Etkin bir ağ arayüzü görünmüyor.\n\nBilgisayarda bir ya da daha fazla ağ bağdaştırıcısı (arayüz) varsa ve bunları kullanmak istiyorsanız, sürücü modüllerinin yüklenmesi gerekir. Bu işlemin Puppy açılırken otomatik algılanıp doğru sürücünün yüklenmesi beklenir, ancak bu durumda gerçekleşmedi. Önemli değil, elle yapabilirsiniz!"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:119
+msgid "The following network interface has been identified on your computer, but it still needs to be configured.\nTo test or configure it, click on its button."
+msgstr "Aşağıdaki ağ arayüzü bilgisayarınızda tanındı, ancak henüz yapılandırılması gerekiyor.\nArayüzü sınamak veya yapılandırmak için düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:121
+msgid "The following network interfaces have been identified on your computer, but they still need to be configured.\nTo test or configure an interface, click on its button."
+msgstr "Aşağıdaki ağ arayüzleri bilgisayarınızda tanındı, ancak henüz yapılandırılmaları gerekiyor.\nBir arayüzü sınamak veya yapılandırmak için düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:123
+msgid "Interfaces"
+msgstr "Arayüzler"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:124
+msgid "Network modules"
+msgstr "Ağ modülleri"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:125
+msgid "Load a network module"
+msgstr "Bir ağ modülü yükle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:126
+msgid "Select module|More"
+msgstr "Modül seç|Daha Fazla"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:127
+msgid "If you see a module below that matches your hardware (and isn't loaded yet...), select it and press the 'Load' button.\nIf not (or you are unsure), go to the 'More' tab."
+msgstr "Aşağıda donanımınızla eşleşen (ve henüz yüklenmemiş...) bir modül görürseniz, onu seçip 'Yükle' düğmesine basın.\nGörmüyorsanız (veya emin değilseniz), 'Daha Fazla' sekmesine gidin."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:129
+msgid "Module|Type|Description"
+msgstr "Modül|Tür|Açıklama"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:130
+msgid "Click <b>Specify</b> to choose a module that's not listed, or specify a module followed by parameters (might be mandatory for ISA cards, see examples below).\nClick <b>Unload</b> to unload a currently loaded module (so that you can then load an alternative).\nClick <b>Auto-probe</b> to try loading ALL the modules in the list.\n\nExample1: ne io=0x000, \nExample2: arlan  io=0x300 irq=11\n(Example1 works for most ISA cards and does some autoprobing of io and irq)"
+msgstr "Listede olmayan bir modül seçmek veya bir modülü parametreleriyle birlikte belirtmek için <b>Belirt</b> düğmesine tıklayın (ISA kartlarda zorunlu olabilir, aşağıdaki örneklere bakın).\nŞu anda yüklü bir modülü kaldırmak için (böylece başka birini yükleyebilirsiniz) <b>Kaldır</b> düğmesine tıklayın.\nListedeki TÜM modülleri yüklemeyi denemek için <b>Otomatik Yokla</b> düğmesine tıklayın.\n\nÖrnek1: ne io=0x000, \nÖrnek2: arlan  io=0x300 irq=11\n(Örnek1 çoğu ISA kart için çalışır ve io ile irq için bir miktar otomatik yoklama yapar)"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:137
+msgid "Specify"
+msgstr "Belirt"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:138
+msgid "Auto-probe"
+msgstr "Otomatik Yokla"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:139
+msgid "REPORT ON LOADING OF MODULE: No module was selected"
+msgstr "MODÜL YÜKLEME RAPORU: Hiçbir modül seçilmedi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:140
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:155
+msgid "REPORT ON LOADING OF MODULE: No module was loaded"
+msgstr "MODÜL YÜKLEME RAPORU: Hiçbir modül yüklenmedi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:141
+msgid "The following new interface has been found"
+msgstr "Aşağıdaki yeni arayüz bulundu"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:142
+msgid "The following new interfaces have been found"
+msgstr "Aşağıdaki yeni arayüzler bulundu"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:143
+msgid "New interfaces"
+msgstr "Yeni arayüzler"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:145
+msgid "Click the 'Save' button to save the selection, so that the OS will automatically load"
+msgstr "Seçimi kaydetmek için 'Kaydet' düğmesine tıklayın, böylece işletim sistemi açılışta otomatik olarak şunu yükler:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:146
+msgid "at bootup.\n\\Click Cancel to just go back and configure the new interface."
+msgstr "(açılışta).\n\\Geri dönüp yeni arayüzü yapılandırmak için İptal'e tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:148
+msgid "No new interfaces were detected."
+msgstr "Yeni arayüz algılanmadı."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:149
+msgid "Click the 'Unload' button to unload the new module and try to load another one."
+msgstr "Yeni modülü kaldırıp başka birini yüklemeyi denemek için 'Kaldır' düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:150
+msgid "New module loaded"
+msgstr "Yeni modül yüklendi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:151
+msgid "The following new module has been loaded:"
+msgstr "Aşağıdaki yeni modül yüklendi:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:152
+msgid "New module information saved"
+msgstr "Yeni modül bilgisi kaydedildi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:153
+msgid "New module unloaded"
+msgstr "Yeni modül kaldırıldı"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:154
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:156
+msgid "Network Wizard: hardware"
+msgstr "Ağ Sihirbazı: donanım"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:157
+msgid "The driver is already loaded.\\nThat does not mean it will actually work though!\\nAfter clicking OK, see if a new interface\\nhas been detected."
+msgstr "Sürücü zaten yüklü.\\nBu, gerçekten çalışacağı anlamına gelmez!\\nTamam'a tıkladıktan sonra yeni bir arayüz\\nalgılanıp algılanmadığına bakın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:158
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:191
+msgid "Module"
+msgstr "Modül"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:159
+msgid "has loaded successfully.\nThat does not mean it will actually work though!\nAfter clicking OK, see if a new interface\nhas been detected."
+msgstr "başarıyla yüklendi.\nBu, gerçekten çalışacağı anlamına gelmez!\nTamam'a tıkladıktan sonra yeni bir arayüz\nalgılanıp algılanmadığına bakın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:163
+msgid "Loading "
+msgstr "Yükleniyor: "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:164
+msgid "failed with the following message:\n"
+msgstr "şu iletiyle başarısız oldu:\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:166
+msgid "Maybe try a different driver.\n"
+msgstr "Belki farklı bir sürücü deneyebilirsiniz.\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:168
+msgid "The interface you selected uses the module"
+msgstr "Seçtiğiniz arayüz şu modülü kullanıyor:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:170
+msgid "Error!\nFailed to unload module"
+msgstr "Hata!\nModül kaldırılamadı:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:172
+msgid "\nThe following error was returned:"
+msgstr "\nŞu hata döndü:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:175
+msgid "Load A Module"
+msgstr "Modül Yükle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:176
+msgid "Please type the name of a specific module to load\n(extra parameters allowed, but don't type tab chars)."
+msgstr "Lütfen yüklenecek belirli bir modülün adını yazın\n(ek parametrelere izin verilir, ancak sekme karakteri yazmayın)."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:178
+msgid "Success loading the"
+msgstr "Yükleme başarılı:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:179
+msgid "module. That does not mean it will actually work though!\nAfter clicking OK, back on the main window if you see a new active interface\nproceed to configure it.\n\nNOTE: it is possible that a module loads ok, but it is a false hit, that is, does\nnot actually work with your network adaptor. In that case, try autoprobing again. \nThis script will remember the previous attempts (until you exit this script) and will\njump over them.\nIf you do get false hits, let us know about it on the Puppy Discussion Forum!"
+msgstr "modül. Bu, gerçekten çalışacağı anlamına gelmez!\nTamam'a tıkladıktan sonra ana pencerede yeni bir etkin arayüz görürseniz\nonu yapılandırmaya geçin.\n\nNOT: Bir modül sorunsuz yüklenebilir, ancak yanlış eşleşme olabilir, yani\nağ bağdaştırıcınızla gerçekten çalışmayabilir. Bu durumda otomatik yoklamayı yeniden deneyin.\nBu betik önceki denemeleri (siz betikten çıkana kadar) hatırlar ve\nonları atlar.\nYanlış eşleşmeyle karşılaşırsanız, Puppy Tartışma Forumu'nda bize bildirin!"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:188
+msgid "No module loaded successfully.\n\nNote however that these modules are already loaded:"
+msgstr "Hiçbir modül başarıyla yüklenemedi.\n\nAncak şu modüller zaten yüklü:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:192
+msgid "removed successfully.\n\nWould you like to blacklist it, so that in the\nfuture it will not get loaded while booting?\n"
+msgstr "başarıyla kaldırıldı.\n\nBunu kara listeye almak ister misiniz? Böylece\ngelecekte açılış sırasında yüklenmez.\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:197
+msgid "Error!\nIt seems like no network modules are currently loaded...\n"
+msgstr "Hata!\nŞu anda hiçbir ağ modülü yüklü değil gibi görünüyor...\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:200
+msgid "Unload A Module"
+msgstr "Modül Kaldır"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:201
+msgid "Please select the module you\nwish to unload, then press 'Unload'..."
+msgstr "Lütfen kaldırmak istediğiniz modülü\nseçin, ardından 'Kaldır'a basın..."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:204
+msgid "Checking loaded modules"
+msgstr "Yüklü modüller denetleniyor"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:205
+msgid "Error!\nFailed to raise interface"
+msgstr "Hata!\nArayüz etkinleştirilemedi:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:207
+msgid "Failed command was:"
+msgstr "Başarısız olan komut:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:209
+msgid "Testing Interface"
+msgstr "Arayüz Sınanıyor"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:211
+msgid "'Unable to connect to a wireless network'\nVerify that the wireless network is available and\nthat you have provided the correct wireless parameters."
+msgstr "'Kablosuz ağa bağlanılamadı'\nKablosuz ağın kullanılabilir olduğunu ve\ndoğru kablosuz parametreleri girdiğinizi doğrulayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:214
+msgid "'Unable to connect to the network'\nVerify that the network is available and\nthat the ethernet cable is plugged in."
+msgstr "'Ağa bağlanılamadı'\nAğın kullanılabilir olduğunu ve\nethernet kablosunun takılı olduğunu doğrulayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:217
+msgid "'A live network was found'\nYou can proceed to acquire an IP address."
+msgstr "'Çalışan bir ağ bulundu'\nBir IP adresi almaya devam edebilirsiniz."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:220
+msgid "Done"
+msgstr "Bitti"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:222
+msgid "Try again, click 'Back' to try a different interface or click 'Done' to give up for now."
+msgstr "Yeniden deneyin, farklı bir arayüz denemek için 'Geri'ye tıklayın veya şimdilik vazgeçmek için 'Bitti'ye tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:224
+msgid "\nDo you want to save this configuration?\n\nIf you want to keep this configuration for next boot: click 'Yes'.\nIf you just want to use this configuration for this session: click 'No'."
+msgstr "\nBu yapılandırmayı kaydetmek istiyor musunuz?\n\nBu yapılandırmayı sonraki açılış için saklamak isterseniz: 'Evet'e tıklayın.\nYapılandırmayı yalnızca bu oturumda kullanmak isterseniz: 'Hayır'a tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:229
+msgid "\nIf there are no more interfaces to setup and configure, just click 'Done' to get out."
+msgstr "\nKurulacak ve yapılandırılacak başka arayüz yoksa, çıkmak için 'Bitti'ye tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:231
+msgid "The configuration was not saved for next boot.\n\nIf there are no more interfaces to setup and configure, just click 'Done' to get out."
+msgstr "Yapılandırma sonraki açılış için kaydedilmedi.\n\nKurulacak ve yapılandırılacak başka arayüz yoksa, çıkmak için 'Bitti'ye tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:235
+msgid "Test interface"
+msgstr "Arayüzü sına"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:237
+msgid "Configure interface"
+msgstr "Arayüzü yapılandır"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:238
+msgid "Auto DHCP"
+msgstr "Otomatik DHCP"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:239
+msgid "Static IP"
+msgstr "Sabit IP"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:240
+msgid "OK, let's try to configure"
+msgstr "Tamam, şunu yapılandırmayı deneyelim:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:241
+msgid "You can test if"
+msgstr "Şunu sınayabilirsiniz:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:242
+msgid "is connected to a 'live' network.\nAfter you confirm that, you can configure the interface."
+msgstr "arayüzü 'çalışan' bir ağa bağlı mı.\nBunu doğruladıktan sonra arayüzü yapılandırabilirsiniz."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:244
+msgid "The easiest way to configure the network is by using a DHCP server (usually provided by your network). This will enable the Operating System to query the server at bootup and automatically be assigned an IP address. The 'dhcpcd' client daemon program is launched and network access happens automatically."
+msgstr "Ağı yapılandırmanın en kolay yolu bir DHCP sunucusu kullanmaktır (genellikle ağınız tarafından sağlanır). Bu sayede işletim sistemi açılışta sunucuyu sorgular ve otomatik olarak bir IP adresi atanır. 'dhcpcd' istemci arka plan programı başlatılır ve ağ erişimi otomatik olarak sağlanır."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:245
+msgid "If a DHCP server is not available, you will have to do everything manually by setting a static IP, but this script will make it easy."
+msgstr "DHCP sunucusu yoksa her şeyi sabit bir IP ayarlayarak elle yapmanız gerekir, ancak bu betik bunu kolaylaştırır."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:246
+msgid "Configure wireless network"
+msgstr "Kablosuz ağı yapılandır"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:247
+msgid "Interface"
+msgstr "Arayüz"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:248
+msgid "is a wireless interface.\nTo connect to a wireless network, you must first set the wireless network parameters by clicking on the 'Wireless' button, then assign an IP address to it, either with DHCP or Static IP (see below)."
+msgstr "bir kablosuz arayüzdür.\nKablosuz ağa bağlanmak için önce 'Kablosuz' düğmesine tıklayarak kablosuz ağ parametrelerini ayarlamalı, ardından DHCP veya Sabit IP ile (aşağıya bakın) bir IP adresi atamalısınız."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:250
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:313
+msgid "Wireless"
+msgstr "Kablosuz"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:251
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:254
+msgid "WIRELESS CONFIGURATION OF"
+msgstr "KABLOSUZ YAPILANDIRMA:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:252
+msgid "FAILED!\nYou might want to try using a different profile. "
+msgstr "BAŞARISIZ!\nFarklı bir profil kullanmayı deneyebilirsiniz. "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:255
+msgid "CANCELED!\nTo connect to a wireless network you have to select a profile to use. "
+msgstr "İPTAL EDİLDİ!\nKablosuz ağa bağlanmak için kullanılacak bir profil seçmelisiniz. "
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:257
+msgid "Set Static IP"
+msgstr "Sabit IP Ayarla"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:258
+msgid "Please enter your static IP parameters:\n- If you use a router, check its status page for these values. \n- If you connect directly to your modem, you will need\nto get these values from your ISP.\n(To directly connect two computers: set all but the IP and \nNetmask to 0.0.0.0)\n\nUse only dotted-quad decimal format (xxx.xxx.xxx.xxx).\nOther formats will not be recognized.\n"
+msgstr "Lütfen sabit IP parametrelerinizi girin:\n- Bir yönlendirici kullanıyorsanız, bu değerler için durum sayfasına bakın. \n- Doğrudan modeme bağlanıyorsanız, bu değerleri\nİSS'nizden almanız gerekir.\n(İki bilgisayarı doğrudan bağlamak için: IP ve Ağ Maskesi\ndışındakilerin hepsini 0.0.0.0 yapın)\n\nYalnızca noktalı dörtlü ondalık biçimi (xxx.xxx.xxx.xxx) kullanın.\nDiğer biçimler tanınmaz.\n"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:268
+msgid "Static IP parameters"
+msgstr "Sabit IP parametreleri"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:269
+msgid "IP address:"
+msgstr "IP adresi:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:270
+msgid "Net Mask:"
+msgstr "Ağ Maskesi:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:271
+msgid "Gateway:"
+msgstr "Ağ Geçidi:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:272
+msgid "DNS parameters"
+msgstr "DNS parametreleri"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:273
+msgid "Primary:"
+msgstr "Birincil:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:274
+msgid "Secondary:"
+msgstr "İkincil:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:275
+msgid "Invalid IP Address"
+msgstr "Geçersiz IP Adresi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:276
+msgid "Invalid Netmask"
+msgstr "Geçersiz Ağ Maskesi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:277
+msgid "Invalid Gateway address"
+msgstr "Geçersiz Ağ Geçidi adresi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:278
+msgid "Invalid DNS server 1 address"
+msgstr "Geçersiz DNS sunucusu 1 adresi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:279
+msgid "Invalid DNS server 2 address"
+msgstr "Geçersiz DNS sunucusu 2 adresi"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:280
+msgid "Error!\nSome of the addresses provided are invalid."
+msgstr "Hata!\nGirilen adreslerden bazıları geçersiz."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:282
+msgid "WARNING:\nYour netmask does not correspond to your network address class.\n\nAre you sure it is correct?"
+msgstr "UYARI:\nAğ maskeniz ağ adresi sınıfınızla uyuşmuyor.\n\nDoğru olduğundan emin misiniz?"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:292
+msgid "Error!\nCould not set default route through"
+msgstr "Hata!\nVarsayılan yol şu üzerinden ayarlanamadı:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:294
+msgid "Note that the OS has tried to do this:"
+msgstr "İşletim sisteminin şunu yapmaya çalıştığını unutmayın:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:295
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:299
+msgid "and got the following error message:"
+msgstr "ve şu hata iletisini aldı:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:296
+msgid "Error! Interface configuration failed.\n\nThe OS has just tried to do this:"
+msgstr "Hata! Arayüz yapılandırması başarısız oldu.\n\nİşletim sistemi az önce şunu yapmayı denedi:"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:300
+msgid "\nIf you think that this is incorrect for your system \nand you can come up with something else that works,\nplease post it on the forum, so we can improve the wizard."
+msgstr "\nBunun sisteminiz için yanlış olduğunu düşünüyorsanız\nve işe yarayan başka bir çözüm bulabilirseniz,\nsihirbazı geliştirebilmemiz için lütfen forumda paylaşın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:304
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:307
+msgid "MODULE"
+msgstr "MODÜL"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:305
+msgid "RECORDED IN /etc/ethernetmodules\nThe OS will read this when booting up."
+msgstr "/etc/ethernetmodules DOSYASINA KAYDEDİLDİ\nİşletim sistemi bunu açılışta okuyacak."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:308
+msgid "UNLOADED.\nAlso,"
+msgstr "KALDIRILDI.\nAyrıca,"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:310
+msgid "removed from /etc/ethernetmodules (if it was there)."
+msgstr "/etc/ethernetmodules dosyasından kaldırıldı (orada varsa)."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:311
+msgid "If it appears the driver module for a network adaptor isn't loaded, or you want a different one, click on the 'Load module' button."
+msgstr "Bir ağ bağdaştırıcısının sürücü modülü yüklenmemiş görünüyorsa veya farklı bir tane istiyorsanız, 'Modül yükle' düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:312
+msgid "Load module"
+msgstr "Modül yükle"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:314
+msgid "Ethernet"
+msgstr "Ethernet"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:315
+msgid "Ethernet over firewire"
+msgstr "Firewire üzerinden Ethernet"
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:316
+msgid "Network Wizard cannot start now because it is already active."
+msgstr "Ağ Sihirbazı zaten etkin olduğu için şimdi başlatılamıyor."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:317
+msgid "Please use the active Network Wizard session or terminate it and start it again."
+msgstr "Lütfen etkin Ağ Sihirbazı oturumunu kullanın veya sonlandırıp yeniden başlatın."
+
+#: woof-code/rootfs-packages/network_wizard/usr/local/network-wizard/net-setup.sh:318
+msgid "Networking is not always easy to setup, but let's give it a go!"
+msgstr "Ağı kurmak her zaman kolay değildir, ama bir deneyelim!"
+

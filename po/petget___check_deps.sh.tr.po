@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/check_deps.sh:101
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:100
+msgid "Checking"
+msgstr "Denetleniyor:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/check_deps.sh:101
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:100
+msgid "for missing shared library files..."
+msgstr "için eksik paylaşılan kitaplık dosyaları aranıyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/check_deps.sh:117
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:116
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/check_deps.sh:117
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:116
+msgid "has these missing library files:"
+msgstr "için şu kitaplık dosyaları eksik:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/check_deps.sh:149
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:148
+msgid "Checking all user-installed packages for any missing dependencies..."
+msgstr "Kullanıcının kurduğu tüm paketler eksik bağımlılıklar için denetleniyor..."
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:166
+msgid "Check dependencies"
+msgstr "Bağımlılıkları denetle"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:182
+msgid "No packages installed by user, click 'Cancel' button"
+msgstr "Kullanıcı tarafından kurulmuş paket yok, 'İptal' düğmesine tıklayın"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:184
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:244
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:186
+msgid "Please choose what package you would like to check the dependencies of:"
+msgstr "Lütfen bağımlılıklarını denetlemek istediğiniz paketi seçin:"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:187
+msgid "User-installed packages"
+msgstr "Kullanıcı tarafından kurulan paketler"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:221
+msgid "No missing shared libraries"
+msgstr "Eksik paylaşılan kitaplık yok"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:223
+msgid "These libraries are missing:"
+msgstr "Şu kitaplıklar eksik:"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:226
+msgid "These needed libraries exist but are not in the library search path (it is assumed that a startup script in the package makes these libraries loadable by the application):"
+msgstr "Gereken bu kitaplıklar mevcut ancak kitaplık arama yolunda değil (paketteki bir başlangıç betiğinin bu kitaplıkları uygulama tarafından yüklenebilir hale getirdiği varsayılır):"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:228
+msgid "No missing dependent packages"
+msgstr "Eksik bağımlı paket yok"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:236
+msgid "View details"
+msgstr "Ayrıntıları göster"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:246
+msgid "Puppy has searched for any missing shared libraries of these packages:"
+msgstr "Puppy, bu paketlerin eksik paylaşılan kitaplıklarını aradı:"
+
+#: woof-code/rootfs-packages/check_deps_gui/usr/local/petget/check_deps_gui.sh:253
+msgid "Puppy has examined all user-installed packages and found these missing dependencies:"
+msgstr "Puppy, kullanıcı tarafından kurulan tüm paketleri inceledi ve şu eksik bağımlılıkları buldu:"
+

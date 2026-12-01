@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/snapmergepuppy:251
+#: woof-code/rootfs-skeleton/usr/sbin/snapmergepuppy.overlay:236
+msgid "WARNING!\nUnable to save all files. You need to delete some."
+msgstr "UYARI!\nTüm dosyalar kaydedilemedi. Bazılarını silmeniz gerekiyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/snapmergepuppy:260
+#: woof-code/rootfs-skeleton/usr/sbin/snapmergepuppy.overlay:245
+msgid "WARNING!\nThere were some errors detected.\n(see '/tmp/snapmergepuppy-error' for details)\nFilesystem check of the savefile (pfix=fsck) is highly recommended."
+msgstr "UYARI!\nBazı hatalar algılandı.\n(ayrıntılar için '/tmp/snapmergepuppy-error' dosyasına bakın)\nKayıt dosyasında dosya sistemi denetimi (pfix=fsck) önemle önerilir."
+

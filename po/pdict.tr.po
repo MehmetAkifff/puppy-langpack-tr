@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:16
+msgid "Please wait, accessing online Dict server..."
+msgstr "Lütfen bekleyin, çevrimiçi Dict sunucusuna erişiliyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:20
+msgid "Search all databases"
+msgstr "Tüm veritabanlarında ara"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:28
+msgid "Pdict dictionary and thesaurus"
+msgstr "Pdict sözlük ve eş anlamlılar sözlüğü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:31
+msgid "enter a word:"
+msgstr "bir sözcük girin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:41
+msgid "dict"
+msgstr "dict"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:46
+msgid "Choose which online database (default is all):"
+msgstr "Hangi çevrimiçi veritabanının kullanılacağını seçin (varsayılan hepsi):"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pdict:61
+msgid "exit"
+msgstr "çık"
+

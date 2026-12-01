@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:22
+msgid "The 'xdelta' package must be installed first"
+msgstr "Önce 'xdelta' paketi kurulmalıdır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:28
+msgid "Please wait, searching for old file..."
+msgstr "Lütfen bekleyin, eski dosya aranıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:40
+#, sh-format
+msgid "Sorry could not find ${OLDFILENAME}. You will have to manually drag it into the 'Old file' box"
+msgstr "Üzgünüz, ${OLDFILENAME} bulunamadı. Onu 'Eski dosya' kutusuna elle sürüklemeniz gerekecek"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:45
+msgid "Xdelta is an application program designed to compute changes between two files. These changes (deltas) are similar to the output of the 'diff' program in that they may be used to store and transmit only the changes between files.  However, unlike diff, the output of Xdelta is not expressed in a human-readable format -- Xdelta can also also apply these deltas to a copy of the original file. Xdelta uses a fast, linear algorithm and performs well on both binary and text files.\n\nTo create a '.delta' file, you need two original files, an 'old' and a 'new' file. The generated delta file will have an extension of '.delta'.\n\nYou can recreate the original 'new' file, as long as you have the original 'old' file and the '.delta' file. This GUI frontend makes this easy -- just drag the .delta file into the box, and the progam will search for and locate the original old file. Or, just click on a .delta file in a ROX-Filer window to regenerate the original new file.\n\nThe author of Xdelta is Joshua MacDonald. The Rsync algorithm, which inspired the core delta algorithm, is due to Andrew Tridgell and Paul Mackerras. The GUI is written by Barry Kauler. Licence is GPL v2."
+msgstr "Xdelta, iki dosya arasındaki değişiklikleri hesaplamak için tasarlanmış bir uygulama programıdır. Bu değişiklikler (deltalar), yalnızca dosyalar arasındaki farkları saklamak ve iletmek için kullanılabilmeleri bakımından 'diff' programının çıktısına benzer. Ancak diff'ten farklı olarak Xdelta'nın çıktısı insanlar tarafından okunabilir biçimde değildir. Xdelta ayrıca bu deltaları özgün dosyanın bir kopyasına uygulayabilir. Xdelta hızlı, doğrusal bir algoritma kullanır ve hem ikili hem de metin dosyalarında iyi performans gösterir.\n\nBir '.delta' dosyası oluşturmak için bir 'eski' ve bir 'yeni' olmak üzere iki özgün dosyaya ihtiyacınız vardır. Oluşturulan delta dosyasının uzantısı '.delta' olacaktır.\n\nÖzgün 'eski' dosya ve '.delta' dosyası elinizde olduğu sürece özgün 'yeni' dosyayı yeniden oluşturabilirsiniz. Bu grafik arayüz bunu kolaylaştırır: .delta dosyasını kutuya sürüklemeniz yeterlidir, program özgün eski dosyayı arayıp bulacaktır. Ya da özgün yeni dosyayı yeniden oluşturmak için bir ROX-Filer penceresinde bir .delta dosyasına tıklayın.\n\nXdelta'nın yazarı Joshua MacDonald'dır. Çekirdek delta algoritmasına ilham veren Rsync algoritması Andrew Tridgell ve Paul Mackerras'a aittir. Grafik arayüz Barry Kauler tarafından yazılmıştır. Lisans GPL v2'dir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:65
+msgid "does not exist"
+msgstr "mevcut değil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:129
+msgid "New file"
+msgstr "Yeni dosya"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:139
+msgid "Delta file"
+msgstr "Delta dosyası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:149
+msgid "New or .delta file"
+msgstr "Yeni veya .delta dosyası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:160
+msgid "Xdelta difference manager"
+msgstr "Xdelta fark yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:162
+msgid "The xdelta utility manage changes between two files."
+msgstr "xdelta aracı, iki dosya arasındaki değişiklikleri yönetir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:162
+msgid "Drag files into the fields or use the browse-button."
+msgstr "Dosyaları alanlara sürükleyin veya göz at düğmesini kullanın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:162
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:197
+msgid "Generate"
+msgstr "Oluştur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:162
+msgid "a .delta file: Define old and new files."
+msgstr ".delta dosyası: eski ve yeni dosyaları belirleyin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:162
+msgid "Recreate"
+msgstr "Yeniden Oluştur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:162
+msgid "the new file: Define old and .delta files."
+msgstr "yeni dosya: eski ve .delta dosyalarını belirleyin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:167
+msgid "Old file"
+msgstr "Eski dosya"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:185
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:192
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:225
+msgid "'New file' does not exist"
+msgstr "'Yeni dosya' mevcut değil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:262
+msgid "'Old file' does not exist"
+msgstr "'Eski dosya' mevcut değil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:281
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:303
+msgid "please wait"
+msgstr "lütfen bekleyin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:288
+#, sh-format
+msgid "SUCCESS! ${SOURCEFILE_NEW} generated"
+msgstr "BAŞARILI! ${SOURCEFILE_NEW} oluşturuldu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:290
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:312
+msgid "Failed to recreate the new file. Error message:"
+msgstr "Yeni dosya yeniden oluşturulamadı. Hata iletisi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xdelta_gui:310
+#, sh-format
+msgid "SUCCESS! ${SOURCEFILE_DELTA} generated"
+msgstr "BAŞARILI! ${SOURCEFILE_DELTA} oluşturuldu"
+

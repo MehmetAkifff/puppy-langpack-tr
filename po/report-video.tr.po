@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:142
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:152
+msgid "unknown"
+msgstr "bilinmiyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:186
+msgid "VIDEO REPORT:"
+msgstr "VİDEO RAPORU:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:186
+msgid "version"
+msgstr "sürüm"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:192
+msgid "Screen Resolution"
+msgstr "Ekran Çözünürlüğü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:197
+msgid "Chip description:"
+msgstr "Yonga açıklaması:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:204
+msgid "Resolution (widthxheight, in pixels): "
+msgstr "Çözünürlük (genişlikxyükseklik, piksel): "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:205
+msgid "Depth (bits, or planes):              "
+msgstr "Derinlik (bit veya düzlem):           "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:207
+msgid "Modules requested to be loaded:       "
+msgstr "Yüklenmesi istenen modüller:          "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:209
+msgid "Modules requested to not be loaded:   "
+msgstr "Yüklenmemesi istenen modüller:        "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:212
+msgid "Drivers requested to be loaded:       "
+msgstr "Yüklenmesi istenen sürücüler:         "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:214
+msgid "NOTE: there is no /etc/X11/xorg.conf configuration file."
+msgstr "NOT: /etc/X11/xorg.conf yapılandırma dosyası yok."
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:217
+msgid "Probing Xorg startup log file (/var/log/Xorg.0.log):"
+msgstr "Xorg başlangıç günlük dosyası inceleniyor (/var/log/Xorg.0.log):"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:219
+msgid "Driver loaded (and currently in use):"
+msgstr "Yüklenen (ve şu anda kullanılan) sürücü:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:221
+msgid "Loaded modules:"
+msgstr "Yüklenen modüller:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:223
+msgid "Actual rendering on monitor:"
+msgstr "Monitördeki gerçek görüntü:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:225
+msgid "Resolution:  "
+msgstr "Çözünürlük:  "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:227
+msgid "Depth:       "
+msgstr "Derinlik:    "
+
+#: woof-code/rootfs-skeleton/usr/sbin/report-video:248
+msgid "...the above also recorded in /tmp/report-video"
+msgstr "...yukarıdakiler ayrıca /tmp/report-video dosyasına kaydedildi"
+

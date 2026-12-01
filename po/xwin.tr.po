@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:271
+msgid "Warning"
+msgstr "Uyarı"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:271
+msgid "Ignore"
+msgstr "Yoksay"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:271
+msgid "Commandline"
+msgstr "Komut Satırı"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:271
+msgid "X seems to have exited uncleanly the last time you ran Puppy.  This is usually because of an improper shutdown (such as a power failure), but may be because something is broken."
+msgstr "X, Puppy'yi en son çalıştırdığınızda düzgün sonlanmamış gibi görünüyor.  Bu genellikle uygunsuz bir kapatmadan (elektrik kesintisi gibi) kaynaklanır, ancak bir şeyin bozuk olmasından da kaynaklanabilir."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:273
+msgid "If it was just something like a power failure, wait for 30 seconds or choose <Ignore> for normal startup of X..."
+msgstr "Yalnızca elektrik kesintisi gibi bir durumsa 30 saniye bekleyin ya da X'in normal başlatılması için 'Yoksay' seçeneğini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:275
+msgid "If there is a problem, such as X not working, choose <Commandline> to drop out to a commandline. There will then be further advice how to fix X..."
+msgstr "X'in çalışmaması gibi bir sorun varsa komut satırına çıkmak için 'Komut Satırı' seçeneğini seçin. Ardından X'in nasıl düzeltileceğine dair başka öneriler verilecektir..."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:277
+msgid "If undecided, wait 30 seconds for normal startup of X..."
+msgstr "Kararsızsanız X'in normal başlatılması için 30 saniye bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:283
+msgid "It seems that last time X ran, the computer hung and you had to reboot."
+msgstr "X'in son çalışmasında bilgisayarın donduğu ve yeniden başlatmanız gerektiği anlaşılıyor."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:284
+msgid "Have now dropped down to the commandline. If you want to run the Xorg"
+msgstr "Şimdi komut satırına düşüldü. Xorg Video Sihirbazı'nı çalıştırmak"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:285
+msgid "Video Wizard, type \"xorgwizard\", and after configuring /etc/X11/xorg.conf"
+msgstr "isterseniz \"xorgwizard\" yazın ve /etc/X11/xorg.conf dosyasını"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:286
+msgid "(hopefully correctly this time!) type \"xwin\" to start X."
+msgstr "(umarız bu sefer doğru!) yapılandırdıktan sonra X'i başlatmak için \"xwin\" yazın."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:317
+msgid "Starting X, specs in /etc/X11/xorg.conf"
+msgstr "X başlatılıyor, belirtimler /etc/X11/xorg.conf dosyasında"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:358
+msgid "Exited from X. Type \"xwin [jwm]\" to restart X ([ ] mean optional)."
+msgstr "X'ten çıkıldı. X'i yeniden başlatmak için \"xwin [jwm]\" yazın ([ ] isteğe bağlı demektir)."
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:359
+msgid "Type \"xwin -default [jwm]\" to restart X with the default xorg.conf"
+msgstr "X'i varsayılan xorg.conf ile yeniden başlatmak için \"xwin -default [jwm]\" yazın"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:361
+msgid "(To shutdown PC type \"poweroff\", to reboot PC type \"reboot\")"
+msgstr "(Bilgisayarı kapatmak için \"poweroff\", yeniden başlatmak için \"reboot\" yazın)"
+
+#: woof-code/rootfs-skeleton/usr/bin/xwin:362
+msgid "If X failed to start, type \"xorgwizard\" to setup X"
+msgstr "X başlatılamadıysa X'i kurmak için \"xorgwizard\" yazın"
+

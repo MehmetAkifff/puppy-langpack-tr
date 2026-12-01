@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:37
+msgid "However, there is one item of recommended housekeeping: you really should be running a firewall. Puppy is inherently secure, however a firewall will give you that extra protection while online. Recommend that you tick the 'Start firewall' checkbox (the firewall will install and will automatically run at all future boots)..."
+msgstr "Ancak önerilen bir bakım adımı var: mutlaka bir güvenlik duvarı çalıştırmalısınız. Puppy doğası gereği güvenlidir, yine de güvenlik duvarı çevrimiçiyken size ek koruma sağlar. 'Güvenlik duvarını başlat' kutusunu işaretlemenizi öneririz (güvenlik duvarı kurulacak ve sonraki tüm açılışlarda otomatik olarak çalışacaktır)..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:38
+msgid "Start firewall"
+msgstr "Güvenlik duvarını başlat"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:40
+msgid "Wizard: PupDial post-connect"
+msgstr "Sihirbaz: PupDial bağlantı sonrası"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:43
+msgid "It seems that you have successfully dialed the Internet!"
+msgstr "İnternet'e başarıyla bağlanmış görünüyorsunuz!"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:46
+msgid "Recommend leave this checkbox ticked, so that Puppy will use PupDial to automatically connect to the Internet at bootup. Also clicking the 'connect' icon on the desktop will immediately launch PupDial..."
+msgstr "Puppy'nin açılışta İnternet'e otomatik bağlanmak için PupDial'i kullanması amacıyla bu kutuyu işaretli bırakmanızı öneririz. Ayrıca masaüstündeki 'bağlan' simgesine tıklamak PupDial'i hemen başlatır..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:47
+msgid "Set PupDial as default network setup tool"
+msgstr "PupDial'i varsayılan ağ kurulum aracı olarak ayarla"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:48
+msgid "If you sometimes connect with PupDial, sometimes by other means such as via a LAN or router, and you don't want to set PupDial as the default connection method and you don't want this dialog box to pop up everytime you run PupDial, then leave the above checkbox unticked and tick this box..."
+msgstr "PupDial ile bazen, bazen de yerel ağ ya da yönlendirici gibi başka yollarla bağlanıyorsanız ve PupDial'i varsayılan bağlantı yöntemi yapmak ile bu iletişim kutusunun PupDial'i her çalıştırışınızda açılmasını istemiyorsanız, yukarıdaki kutuyu işaretsiz bırakın ve bu kutuyu işaretleyin..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial_wizard_helper:49
+msgid "Do not display this dialog box again"
+msgstr "Bu iletişim kutusunu bir daha gösterme"
+

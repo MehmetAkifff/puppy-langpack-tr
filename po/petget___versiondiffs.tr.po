@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:33
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:41
+msgid "Version differences"
+msgstr "Sürüm farkları"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:44
+msgid "Normally in the PPM main window, if a package, regardless of version, is already installed, it will not be listed. HOWEVER, the output of a search lists all matching packages, including installed, and identifies already-installed packages with the text 'ALREADY INSTALLED' and a 'tick' icon."
+msgstr "PPM ana penceresinde normalde, bir paket sürümü ne olursa olsun zaten kuruluysa listelenmez. ANCAK bir aramanın çıktısı, kurulu olanlar dahil tüm eşleşen paketleri listeler ve zaten kurulu paketleri 'ALREADY INSTALLED' metni ve bir 'onay' simgesiyle belirtir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:47
+msgid "If a package found by a search is a different version than already installed, it is listed below. Please do not install such packages unless there is a particular reason to do so."
+msgstr "Bir aramada bulunan paket, kurulu olandan farklı bir sürümse aşağıda listelenir. Özel bir nedeniniz yoksa lütfen bu tür paketleri kurmayın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:52
+msgid "Found package"
+msgstr "Bulunan paket"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:52
+msgid "Installed package"
+msgstr "Kurulu paket"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/show_installed_version_diffs.sh:60
+msgid "Ok"
+msgstr "Tamam"
+

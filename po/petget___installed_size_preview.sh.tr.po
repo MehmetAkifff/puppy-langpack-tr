@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installed_size_preview.sh:80
+msgid "Warning"
+msgstr "Uyarı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installed_size_preview.sh:80
+msgid "WARNING: devx not installed"
+msgstr "UYARI: devx kurulu değil"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installed_size_preview.sh:80
+msgid "Package:"
+msgstr "Paket:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installed_size_preview.sh:80
+msgid "This package has dependencies that are in the 'devx' SFS file, which is Puppy's C/C++/Vala/Genie/BaCon mega-package, a complete compiling environment."
+msgstr "Bu paketin, Puppy'nin C/C++/Vala/Genie/BaCon mega paketi ve eksiksiz bir derleme ortamı olan 'devx' SFS dosyasında bulunan bağımlılıkları var."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installed_size_preview.sh:80
+msgid "The devx file is named:"
+msgstr "devx dosyasının adı:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installed_size_preview.sh:80
+msgid "Please cancel installation, close the Puppy Package Manager, then click the 'install' icon on the desktop and install the devx SFS file first."
+msgstr "Lütfen kurulumu iptal edin, Puppy Paket Yöneticisini kapatın, ardından masaüstündeki 'kur' simgesine tıklayın ve önce devx SFS dosyasını kurun."
+

@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:46
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:55
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:215
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:436
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:456
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:46
+msgid "There are no user-installed packages yet, so nothing to uninstall!"
+msgstr "Henüz kullanıcı tarafından kurulmuş paket yok, bu yüzden kaldırılacak bir şey yok!"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:55
+msgid "Do you want to uninstall package"
+msgstr "Aşağıdaki paketi kaldırmak istiyor musunuz"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:58
+msgid "Do you want to uninstall package "
+msgstr "Şu paketi kaldırmak istiyor musunuz: "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:174
+msgid "No pkgs beginning with"
+msgstr "Adı şununla başlayan paket:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:174
+msgid "found"
+msgstr "bulunamadı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:178
+msgid "Found more than 5 pkgs starting with"
+msgstr "Şununla başlayan 5'ten fazla paket bulundu:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:179
+msgid "The first 5 are"
+msgstr "İlk 5 tanesi:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "Puppy package manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "No file named"
+msgstr "Şu adlı dosya:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "found in"
+msgstr "bulunamadı, aranan yer:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "folder."
+msgstr "klasörü."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "refusing cowardly to remove the package."
+msgstr "paketi kaldırmayı çekinerek reddediyor."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "Possible suggestions:"
+msgstr "Olası öneriler:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "Possible solution:"
+msgstr "Olası çözüm:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "Edit"
+msgstr "Şu dosyayı düzenleyin:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "to match the pkgname"
+msgstr "(paket adıyla eşleşmesi için)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:183
+msgid "and start again."
+msgstr "ardından yeniden başlayın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:189
+msgid "No file named "
+msgstr "Şu adlı dosya: "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:189
+msgid " found. Refusing cowardly to remove the package. Possible solution: Edit /var/packages/user-installed-packages and start again."
+msgstr " bulunamadı. Paket kaldırma işlemi reddediliyor. Olası çözüm: /var/packages/user-installed-packages dosyasını düzenleyip yeniden başlayın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:215
+msgid "Cannot uninstall"
+msgstr "Kaldırılamıyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:215
+msgid "Sorry, but these other installed packages depend on the package that you want to uninstall"
+msgstr "Üzgünüz, ancak kurulu olan şu diğer paketler, kaldırmak istediğiniz pakete bağımlı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:215
+msgid "Aborting uninstall operation."
+msgstr "Kaldırma işlemi iptal ediliyor."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:431
+msgid "Perhaps you do not need these dependencies that you had also installed:"
+msgstr "Birlikte kurduğunuz şu bağımlılıklara belki gerek yoktur:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:431
+msgid "...if you do want to remove them, you will have to do so back on the main window, after clicking the 'Ok' button below (perhaps make a note of the package names on a scrap of paper right now)"
+msgstr "...bunları kaldırmak istiyorsanız, aşağıdaki 'Tamam' düğmesine tıkladıktan sonra ana pencereye dönüp kaldırmanız gerekir (paket adlarını şimdiden bir kâğıda not etmek isteyebilirsiniz)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:442
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:456
+msgid "Package"
+msgstr "Paket"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:442
+#: woof-code/rootfs-skeleton/usr/local/petget/removepreview.sh:456
+msgid "has been removed."
+msgstr "kaldırıldı."
+

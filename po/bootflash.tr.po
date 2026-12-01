@@ -1,0 +1,252 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:27
+msgid "No USB drive plugged in"
+msgstr "Takılı USB sürücü yok"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:41
+msgid "BootFlash: make USB drive bootable"
+msgstr "BootFlash: USB sürücüyü önyüklenebilir yap"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:41
+msgid "Choose which drive to format:"
+msgstr "Biçimlendirilecek sürücüyü seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:416
+msgid "ERROR"
+msgstr "HATA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:416
+#, sh-format
+msgid "Oh dear, a 'sanity check' has failed. \\nThis file: $SRCPATH/${DISTRO_PUPPYSFS}\\ndoes not exist.\\nThe above  is supposed to be path-to-where-puppy-files-are/${DISTRO_PUPPYSFS} \\nClick OK button to quit..."
+msgstr "Hay aksi, bir 'tutarlılık denetimi' başarısız oldu. \\nŞu dosya: $SRCPATH/${DISTRO_PUPPYSFS}\\nmevcut değil.\\nYukarıdaki yol, puppy-dosyalarının-bulunduğu-yol/${DISTRO_PUPPYSFS} biçiminde olmalıdır. \\nÇıkmak için Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:446
+msgid "<b>Create UEFI USB (GPT / GRUB2)</b>"
+msgstr "<b>UEFI USB Oluştur (GPT / GRUB2)</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:447
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:455
+msgid "For UEFI-enabled machines booting in UEFI mode. Installs the running system. Not compatible with old BIOS"
+msgstr "UEFI kipinde açılan UEFI destekli makineler içindir. Çalışan sistemi kurar. Eski BIOS ile uyumlu değildir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:454
+msgid "<b>Create UEFI USB (GPT / efilinux)</b>"
+msgstr "<b>UEFI USB Oluştur (GPT / efilinux)</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:462
+msgid "<b>Create syslinux USB (MBR - BIOS)</b>"
+msgstr "<b>syslinux USB Oluştur (MBR - BIOS)</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:463
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:471
+msgid "Does not support UEFI. Installs the running system. For computers booting with BIOS."
+msgstr "UEFI desteklemez. Çalışan sistemi kurar. BIOS ile açılan bilgisayarlar içindir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:470
+msgid "<b>Create grub4dos USB (MBR - BIOS)</b>"
+msgstr "<b>grub4dos USB Oluştur (MBR - BIOS)</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:480
+msgid "This tool allows to quickly create a bootable usb drive ready to use. Be aware that ALL DATA ON THE USB DRIVE WILL BE LOST"
+msgstr "Bu araç, kullanıma hazır önyüklenebilir bir USB sürücüyü hızlıca oluşturmanızı sağlar. USB sürücüdeki TÜM VERİLERİN KAYBOLACAĞINI unutmayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:490
+msgid "<b>Write .img[.gz|.xz] file to USB drive</b>"
+msgstr "<b>.img[.gz|.xz] Dosyasını USB Sürücüye Yaz</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:491
+msgid "IMG files meant to be written to usb sticks/SD cards..."
+msgstr "USB belleklere/SD kartlara yazılmak üzere hazırlanmış IMG dosyaları..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:495
+msgid "<b>Write Hybrid ISO file to USB drive</b>"
+msgstr "<b>Hibrit ISO Dosyasını USB Sürücüye Yaz</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:496
+msgid "It's probably only useful if you want to try/install Linux distros that provide hybrid ISOs."
+msgstr "Muhtemelen yalnızca hibrit ISO sunan Linux dağıtımlarını denemek/kurmak istiyorsanız işe yarar."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:505
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:554
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:598
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:656
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:705
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:520
+msgid "<b>FAT32 partition + F2FS partition</b>"
+msgstr "<b>FAT32 bölümü + F2FS bölümü</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:521
+msgid "Enables use of F2FS partition"
+msgstr "F2FS bölümünün kullanılmasını sağlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:535
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:579
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:622
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:686
+msgid "The intention of BootFlash is to make a USB memory stick (Flash drive) bootable.. then to install Puppy on it"
+msgstr "BootFlash'in amacı, bir USB belleği (Flash sürücü) önyüklenebilir yapmak.. ardından Puppy'yi bunun üzerine kurmaktır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:537
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:583
+msgid "<b>FAT32 GPT UEFI</b>"
+msgstr "<b>FAT32 GPT UEFI</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:538
+msgid "Create FAT32 partition and install grub2"
+msgstr "FAT32 bölümü oluştur ve grub2 kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:584
+msgid "Create FAT32 partition and install efilinux"
+msgstr "FAT32 bölümü oluştur ve efilinux kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:626
+msgid "<b>FAT32 partition + grub4dos</b>"
+msgstr "<b>FAT32 bölümü + grub4dos</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:627
+msgid "Create FAT32 partition and install grub4dos"
+msgstr "FAT32 bölümü oluştur ve grub4dos kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:631
+msgid "<b>EXT4 partition + grub4dos</b>"
+msgstr "<b>EXT4 bölümü + grub4dos</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:632
+msgid "Create ext4 partition and install grub4dos"
+msgstr "ext4 bölümü oluştur ve grub4dos kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:636
+msgid "<b>EXT3 partition + grub4dos</b>"
+msgstr "<b>EXT3 bölümü + grub4dos</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:637
+msgid "Create ext3 partition and install grub4dos"
+msgstr "ext3 bölümü oluştur ve grub4dos kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:641
+msgid "<b>NTFS partition + grub4dos</b>"
+msgstr "<b>NTFS bölümü + grub4dos</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:642
+msgid "Create NTFS partition and install grub4dos"
+msgstr "NTFS bölümü oluştur ve grub4dos kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:690
+msgid "<b>FAT32 partition + syslinux</b>"
+msgstr "<b>FAT32 bölümü + syslinux</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:691
+msgid "Create FAT32 partition and install syslinux"
+msgstr "FAT32 bölümü oluştur ve syslinux kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:731
+msgid "Only .img/.img.gz/img.xz are supported.."
+msgstr "Yalnızca .img/.img.gz/img.xz desteklenir.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:734
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:735
+msgid "Write IMG to USB"
+msgstr "IMG'yi USB'ye Yaz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:735
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:771
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:795
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:804
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:760
+msgid "You did not select an ISO file.."
+msgstr "Bir ISO dosyası seçmediniz.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:765
+msgid "We can also try to make the extra space usable again and create a new partition. This is not guaranteed to work. Select filesystem:"
+msgstr "Fazladan alanı yeniden kullanılabilir hale getirmeyi ve yeni bir bölüm oluşturmayı da deneyebiliriz. Bunun çalışacağı garanti değildir. Dosya sistemini seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:766
+msgid "Filesystem"
+msgstr "Dosya sistemi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:770
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:771
+msgid "Write ISO to USB"
+msgstr "ISO'yu USB'ye Yaz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:777
+msgid "Finished writing ISO file to"
+msgstr "ISO dosyası şuraya yazıldı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:795
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:804
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:796
+msgid "Please reconfirm that this is the USB drive that you want to format:"
+msgstr "Lütfen biçimlendirmek istediğiniz sürücünün bu USB sürücü olduğunu yeniden onaylayın:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:798
+msgid "Please also reconfirm that you want to use BootFlash to reformat the drive (and install Puppy)."
+msgstr "Ayrıca sürücüyü yeniden biçimlendirmek (ve Puppy'yi kurmak) için BootFlash kullanmak istediğinizi de yeniden onaylayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:799
+msgid "Click 'OK' to continue, 'Cancel' to quit:"
+msgstr "Devam etmek için 'Tamam'a, çıkmak için 'İptal'e tıklayın:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:805
+#, sh-printf-format
+msgid "<b>Drive %s is still mounted. Please unmount it before continuing. If the drive has multiple partitions, are they all unmounted?</b>"
+msgstr "<b>%s sürücüsü hâlâ bağlı. Devam etmeden önce lütfen bağlantısını kesin. Sürücüde birden fazla bölüm varsa hepsinin bağlantısı kesilmiş mi?</b>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:806
+msgid "Note: click on the appropriate mounted desktop drive icon, and you will receive an offer to unmount it."
+msgstr "Not: ilgili bağlı masaüstü sürücü simgesine tıklayın, bağlantıyı kesmeniz için bir seçenek sunulacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:807
+msgid "Click OK to continue, Cancel to quit:"
+msgstr "Devam etmek için Tamam'a, çıkmak için İptal'e tıklayın:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:817
+#, sh-printf-format
+msgid "Please wait, formatting %s drive..."
+msgstr "Lütfen bekleyin, %s sürücüsü biçimlendiriliyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:849
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:893
+msgid "Error mounting USB drive"
+msgstr "USB sürücü bağlanırken hata"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:853
+msgid "Please wait, copying files..."
+msgstr "Lütfen bekleyin, dosyalar kopyalanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:942
+msgid "BootFlash: Puppy installed"
+msgstr "BootFlash: Puppy kuruldu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:943
+msgid "Puppy installed!"
+msgstr "Puppy kuruldu!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:944
+msgid "USB drive now (hopefully) bootable!"
+msgstr "USB sürücü artık (umarım) önyüklenebilir!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bootflash:945
+msgid "The desktop drive icons should have been updated, so you can click on them to check that everything looks right. Then reboot and find out for sure..."
+msgstr "Masaüstü sürücü simgeleri güncellenmiş olmalı, bu yüzden her şeyin doğru göründüğünü denetlemek için onlara tıklayabilirsiniz. Ardından kesin olarak öğrenmek için yeniden başlatın..."
+

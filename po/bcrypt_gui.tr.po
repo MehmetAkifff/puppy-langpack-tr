@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:21
+msgid "The 'bcrypt' package must be installed first."
+msgstr "Önce 'bcrypt' paketi kurulmalıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:27
+msgid "Bcrypt is a cross-platform file encryption utility which means that encrypted files are portable across all supported operating systems and processors, of which Linux and Win32 are two of them.\n\nIt is used for encrypting files, and can be used for secure deletion, which is better than any common file shredder since the deleted file has been encrypted beforehand. It is available from the main menu and from the right-click context menu by default for most of the basic text, image, and audio file types.\n \nPassphrases must be between 8 and 56 characters and are hashed internally to a 448 bit key (the largest keysize supported by the blowfish algorithm) regardless of the passphrase size. However, all characters supplied are significant since the stronger your passphrase, the more secure your data will be. WARNING: If you forget the encryption key (passphrase) your file can never be opened again in your lifetime and probably never will.\n\nBy default, bcrypt will compress input files before encryption, remove input files after they are processed (assuming they are processed successfully), and overwrite the original input files with random data three times before deleting them in order to prevent data recovery by unauthorized persons.\n\nEncrypted files will be saved with an extension of .bfe. Any files ending in .bfe will be assumed to be encrypted with bcrypt, and so bcrypt will attempt to decrypt them. Any other input files will be encrypted. Bcrypt uses the blowfish encryption algorithm published by Bruce Schneier in 1993.\n\nPcrypt was created by coolpup for Puppy Linux, February 2009 GPL v3 Licence.\n\nBcrypt_gui based on Pcrypt, by Barry Kauler, April 2009.\n\nBcrypt copyright (c) 2002 Johnny Shelley All rights reserved. Licence supplied."
+msgstr "Bcrypt, platformlar arası bir dosya şifreleme aracıdır. Bu, şifrelenmiş dosyaların, aralarında Linux ve Win32'nin de bulunduğu desteklenen tüm işletim sistemleri ve işlemciler arasında taşınabilir olduğu anlamına gelir.\n\nDosyaları şifrelemek için kullanılır ve güvenli silme için de kullanılabilir. Silinen dosya önceden şifrelendiği için bu, herhangi bir yaygın dosya parçalayıcıdan daha iyidir. Varsayılan olarak ana menüden ve çoğu temel metin, resim ve ses dosyası türü için sağ tıklama bağlam menüsünden erişilebilir.\n \nParolalar 8 ile 56 karakter arasında olmalıdır ve parola boyutundan bağımsız olarak dahili olarak 448 bitlik bir anahtara (blowfish algoritmasının desteklediği en büyük anahtar boyutu) özetlenir. Ancak girilen tüm karakterler önemlidir, çünkü parolanız ne kadar güçlüyse verileriniz o kadar güvenli olur. UYARI: Şifreleme anahtarını (parolayı) unutursanız dosyanız ömrünüz boyunca bir daha asla açılamaz ve büyük olasılıkla hiçbir zaman açılamayacaktır.\n\nVarsayılan olarak bcrypt, girdi dosyalarını şifrelemeden önce sıkıştırır, işlendikten sonra (başarıyla işlendiklerini varsayarak) girdi dosyalarını kaldırır ve yetkisiz kişilerin veri kurtarmasını önlemek için silmeden önce özgün girdi dosyalarının üzerine üç kez rastgele veri yazar.\n\nŞifrelenmiş dosyalar .bfe uzantısıyla kaydedilir. .bfe ile biten tüm dosyaların bcrypt ile şifrelendiği varsayılır ve bcrypt bunların şifresini çözmeye çalışır. Diğer tüm girdi dosyaları şifrelenir. Bcrypt, Bruce Schneier tarafından 1993'te yayımlanan blowfish şifreleme algoritmasını kullanır.\n\nPcrypt, coolpup tarafından Puppy Linux için oluşturuldu, Şubat 2009, GPL v3 Lisansı.\n\nBcrypt_gui, Barry Kauler'in Pcrypt'ini temel alır, Nisan 2009.\n\nBcrypt telif hakkı (c) 2002 Johnny Shelley Tüm hakları saklıdır. Lisans sağlanmıştır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:62
+msgid "File encryption"
+msgstr "Dosya şifreleme"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:64
+msgid "Bcrypt is a utility to encrypt or decrypt a file"
+msgstr "Bcrypt, bir dosyayı şifrelemek veya şifresini çözmek için kullanılan bir araçtır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:64
+msgid "Drag the file you want to <b>encrypt or decrypt</b> into the field or use the browse-button."
+msgstr "<b>Şifrelemek veya şifresini çözmek</b> istediğiniz dosyayı alana sürükleyin veya göz at düğmesini kullanın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:68
+msgid "File to encrypt / decrypt"
+msgstr "Şifrelenecek / şifresi çözülecek dosya"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:84
+msgid "Do NOT remove input file after processing"
+msgstr "İşlemden sonra girdi dosyasını KALDIRMA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:89
+msgid "Enter password"
+msgstr "Parolayı girin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:96
+msgid "Reenter password"
+msgstr "Parolayı yeniden girin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:109
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:116
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:121
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:152
+msgid "Password needs to be at least 8 characters!"
+msgstr "Parola en az 8 karakter olmalıdır!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/bcrypt_gui:156
+msgid "The password entries do not match!"
+msgstr "Parola girişleri eşleşmiyor!"
+

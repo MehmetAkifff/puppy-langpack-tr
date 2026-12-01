@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:35
+msgid "You have modified the proxy server settings. Note, you can see the result in files /etc/profile.d/proxy_setup. However, MOST IMPORTANT, you must reboot for this to take effect"
+msgstr "Vekil sunucu ayarlarını değiştirdiniz. Sonucu /etc/profile.d/proxy_setup dosyasında görebilirsiniz. Ancak EN ÖNEMLİSİ, bunun etkili olması için yeniden başlatmanız gerekir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:36
+msgid "You have chosen NOT to use a proxy server. Note, if you previously did have a proxy server enabled, you MUST REBOOT for the change to take effect"
+msgstr "Vekil sunucu KULLANMAMAYI seçtiniz. Daha önce etkin bir vekil sunucunuz varsa, değişikliğin etkili olması için YENİDEN BAŞLATMANIZ gerekir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:37
+msgid "You can revert this now by typing 'proxy-setup -unset'"
+msgstr "Bunu şimdi 'proxy-setup -unset' yazarak geri alabilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:116
+msgid "Proxy server setup"
+msgstr "Vekil sunucu ayarı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:141
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:143
+msgid "You must specify a proxy server"
+msgstr "Bir vekil sunucu belirtmelisiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:149
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:151
+msgid "You must specify a port number"
+msgstr "Bir bağlantı noktası numarası belirtmelisiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:157
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:159
+msgid "Sorry, the password entries are not the same"
+msgstr "Üzgünüz, parola girişleri aynı değil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:165
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:167
+msgid "You must specify a username"
+msgstr "Bir kullanıcı adı belirtmelisiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:223
+msgid "Proxy Setup"
+msgstr "Vekil Sunucu Ayarı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:224
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:225
+msgid "Disable"
+msgstr "Devre Dışı Bırak"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:226
+msgid "Exit"
+msgstr "Çıkış"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:279
+msgid "If you connect to the Internet through a proxy server, tick the checkbox and fill in the fields, (leave Username/Password blank if not needed)"
+msgstr "İnternet'e vekil sunucu üzerinden bağlanıyorsanız onay kutusunu işaretleyin ve alanları doldurun (gerekmiyorsa Kullanıcı adı/Parola alanlarını boş bırakın)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:284
+msgid "Enable Internet connection through proxy server"
+msgstr "İnternet bağlantısını vekil sunucu üzerinden etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:297
+msgid "Proxy Server"
+msgstr "Vekil Sunucu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:299
+msgid "Hostname:"
+msgstr "Ana bilgisayar adı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:306
+msgid "Port:"
+msgstr "Bağlantı noktası:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:313
+msgid "Proxy Authentification"
+msgstr "Vekil Sunucu Kimlik Doğrulaması"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:315
+msgid "Username:"
+msgstr "Kullanıcı adı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:322
+msgid "Password:"
+msgstr "Parola:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:323
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:330
+msgid "Enter password"
+msgstr "Parolayı girin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:329
+msgid "Confirm password:"
+msgstr "Parolayı doğrulayın:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:339
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/proxy-setup:344
+msgid "Cancel"
+msgstr "İptal"
+

@@ -1,0 +1,148 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:51
+msgid "pClock uses the program pSchedule \nto keep track of alarming. Click the \nDefine-Alarm button and you will \nget new options to define time and \naction. By default, the audioplayer plays \nthe defined audio track."
+msgstr "pClock, alarmı takip etmek için pSchedule \nprogramını kullanır. Alarm Tanımla düğmesine \ntıklarsanız zamanı ve eylemi tanımlamak için \nyeni seçenekler görürsünüz. Varsayılan olarak \nses oynatıcı, tanımlanan ses parçasını \nçalar."
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:281
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:284
+msgid "Font size"
+msgstr "Yazı tipi boyutu"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:288
+msgid "Background Colour"
+msgstr "Arka Plan Rengi"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:292
+msgid "Foreground Colour"
+msgstr "Ön Plan Rengi"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:296
+msgid "Restart pClock to activate changes"
+msgstr "Değişikliklerin etkinleşmesi için pClock'u yeniden başlatın"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:376
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:514
+msgid "Set system time"
+msgstr "Sistem saatini ayarla"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:379
+msgid "Set system time zone"
+msgstr "Sistem saat dilimini ayarla"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:386
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:393
+msgid "View"
+msgstr "Görünüm"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:399
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:405
+msgid "Clock"
+msgstr "Saat"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:412
+msgid "Stopwatch"
+msgstr "Kronometre"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:419
+msgid "Countdown"
+msgstr "Geri Sayım"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:429
+msgid "Alarm"
+msgstr "Alarm"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:436
+msgid "System"
+msgstr "Sistem"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:504
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:508
+msgid "Hours"
+msgstr "Saat"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:518
+msgid "Set time zone"
+msgstr "Saat dilimini ayarla"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:527
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:577
+msgid "Start"
+msgstr "Başlat"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:539
+msgid "Count hundredths"
+msgstr "Yüzde saniyeleri say"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:546
+msgid "Split"
+msgstr "Ara Süre"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:557
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:566
+msgid "Lap"
+msgstr "Tur"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:566
+msgid "Laptime"
+msgstr "Tur Süresi"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:566
+msgid "Time"
+msgstr "Zaman"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:588
+msgid "Pause"
+msgstr "Duraklat"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:596
+msgid "Stop"
+msgstr "Durdur"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:631
+msgid "Hour"
+msgstr "Saat"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:656
+msgid "Min"
+msgstr "Dk"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:681
+msgid "Sec"
+msgstr "Sn"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:705
+msgid "You can either play an audio-file\nor execute a defined command."
+msgstr "Bir ses dosyası çalabilir\nya da tanımlı bir komut çalıştırabilirsiniz."
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:707
+msgid "Sound/Action at zero"
+msgstr "Sıfırda ses/eylem"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:723
+msgid "Define Alarm"
+msgstr "Alarm Tanımla"
+
+#: woof-code/rootfs-packages/pclock/usr/sbin/pclock:728
+msgid "Audio"
+msgstr "Ses"
+

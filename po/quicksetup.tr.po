@@ -1,0 +1,490 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:81
+msgid "Quick Setup"
+msgstr "Hızlı Kurulum"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:82
+msgid "Country"
+msgstr "Ülke"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:83
+msgid "Graphics"
+msgstr "Grafikler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:84
+msgid "<b>Quick setup</b>. All these settings (and many more) are available from the Setup and Desktop menu. Please set these to suit yourself, then click <b>Ok</b>"
+msgstr "<b>Hızlı kurulum</b>. Bu ayarların tümü (ve çok daha fazlası) Kurulum ve Masaüstü menüsünden de kullanılabilir. Lütfen bunları kendinize göre ayarlayın, ardından <b>Tamam</b> düğmesine tıklayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:90
+msgid "Choose Locale"
+msgstr "Yerel Ayar Seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:91
+msgid "Set font, money and language for your location"
+msgstr "Konumunuz için yazı tipi, para birimi ve dili ayarlayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:93
+msgid "Language and Country"
+msgstr "Dil ve Ülke"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:97
+msgid "Choose Timezone"
+msgstr "Saat Dilimi Seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:98
+msgid "Set time and date for your location"
+msgstr "Konumunuz için saat ve tarihi ayarlayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:100
+msgid "Timezone"
+msgstr "Saat Dilimi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:104
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:941
+msgid "Choose keyboard layout"
+msgstr "Klavye düzeni seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:105
+msgid "Choose keyboard layout for your country, or whatever keyboard you are using"
+msgstr "Ülkeniz için ya da kullandığınız klavyeye uygun klavye düzenini seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:107
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:151
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:936
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:940
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1212
+msgid "Keyboard Layout"
+msgstr "Klavye Düzeni"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:111
+msgid "Country Setup"
+msgstr "Ülke Ayarları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:112
+msgid "Country settings is required for correct keyboard layout, time zone, language, currency, decimal separator, calendar... Please set these to suit your country and language"
+msgstr "Doğru klavye düzeni, saat dilimi, dil, para birimi, ondalık ayırıcı, takvim vb. için ülke ayarları gereklidir. Lütfen bunları ülkenize ve dilinize göre ayarlayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:114
+msgid "Country Settings"
+msgstr "Ülke Ayarları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:120
+msgid "Change Resolution"
+msgstr "Ekran Çözünürlüğünü Değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:121
+msgid "These are available resolutions that the <b>xrandr</b> utility can change the screen to. Please choose the one that you would like to test."
+msgstr "Bunlar, <b>xrandr</b> aracının ekranı geçirebileceği kullanılabilir çözünürlüklerdir. Lütfen denemek istediğinizi seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:124
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:243
+msgid "Screen Resolution"
+msgstr "Ekran Çözünürlüğü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:141
+#, sh-printf-format
+msgid "Welcome to %s!"
+msgstr "%s Sistemine Hoş Geldiniz!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:152
+msgid "Computer keyboards have different layouts, depending on the country and language.\n\n<b>Note:</b> After making a choice here, clicking the <b>OK</b> button will update the layout in X (graphical desktop) but not the console (when X not running) -- that requires a reboot.\n\n<b>Tip</b>\nThis list is large. To speed up navigation of the list use keyboard keys Page Down, Page Up, Home and End.\n\n<b>Technical</b>\nThe choice made here is saved in /etc/keymap. The value specifies a console layout, from the directory /lib/keymaps. When X starts, the startup script /usr/bin/xwin translates that to the equivalent for X, from directory /etc/X11/xkb/symbols -- note, if no match is found, X falls back to using <b>us</b> layout -- please report if that happens to you."
+msgstr "Bilgisayar klavyelerinin düzeni ülkeye ve dile göre farklılık gösterir.\n\n<b>Not:</b> Burada bir seçim yaptıktan sonra <b>Tamam</b> düğmesine tıklamak düzeni X'te (grafik masaüstü) günceller, ancak konsolda (X çalışmıyorken) güncellemez, bunun için yeniden başlatma gerekir.\n\n<b>İpucu</b>\nBu liste büyüktür. Listede daha hızlı gezinmek için Page Down, Page Up, Home ve End tuşlarını kullanın.\n\n<b>Teknik</b>\nBuradaki seçim /etc/keymap dosyasına kaydedilir. Değer, /lib/keymaps dizinindeki bir konsol düzenini belirtir. X başlarken /usr/bin/xwin başlangıç betiği bunu /etc/X11/xkb/symbols dizinindeki X karşılığına çevirir. Eşleşme bulunamazsa X, <b>us</b> düzenine geri döner, bu durumla karşılaşırsanız lütfen bildirin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:163
+msgid "Keyboard Numlock"
+msgstr "Klavye Numlock"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:164
+msgid "Most keyboards have a group of keys on the right side of the keyboard that are labeled <b>0</b> to <b>9</b>. These are intended for when heavy entry of numbers is required. They are dual-purpose, that is can also serve as arrow-keys, Home, End, PgUp, PgDn -- and the latter is usually the default. That is, numlock defaults to off.\n\nIf the checkbox is ticked, numlock will be on when X starts.\n\n<b>Technical</b>\nThe file ~/Startup/numlockx specifies whether numlock is on or off. if the file attribute is executable, then it will execute when X starts. The file contains either <b>numlockx on</b> or <b>numlockx off</b>, and may be edited directly if desired."
+msgstr "Çoğu klavyenin sağ tarafında <b>0</b> ile <b>9</b> arası etiketli bir grup tuş bulunur. Bunlar yoğun sayı girişi gerektiğinde kullanılmak üzere tasarlanmıştır. Çift amaçlıdırlar, yani ok tuşları, Home, End, PgUp, PgDn olarak da çalışabilirler ve genellikle varsayılan olarak bu işlevlerdedirler. Yani numlock varsayılan olarak kapalıdır.\n\nKutu işaretlenirse X başlarken numlock açık olur.\n\n<b>Teknik</b>\n~/Startup/numlockx dosyası, numlock'un açık mı kapalı mı olacağını belirler. Dosya özelliği çalıştırılabilir ise X başlarken çalıştırılır. Dosya <b>numlockx on</b> ya da <b>numlockx off</b> içerir ve istenirse doğrudan düzenlenebilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:172
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:877
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1431
+msgid "Time Zone"
+msgstr "Saat Dilimi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:173
+msgid "This needs to be set to ensure that Puppy knows the correct time and date.\nIf you cannot find an entry for your location, choose one of the <b>GMT</b> entries. Finding the correct entry is best, as it automatically applies DST (Daylight Saving Time), whereas the GMT entries are fixed offsets from the GMT (UTC) reference.\n\n<b>Tip</b>\nThis list is large. To speed up navigation of the list use keyboard keys Page Down, Page Up, Home and End.\n\n<b>Technical</b>\nAfter making a choice, /etc/localtime will point to the appropriate timezone file in /usr/share/zoneinfo."
+msgstr "Bu ayar, Puppy'nin doğru saati ve tarihi bilmesini sağlamak için gereklidir.\nKonumunuz için bir kayıt bulamazsanız <b>GMT</b> kayıtlarından birini seçin. Doğru kaydı bulmak en iyisidir, çünkü yaz saati uygulamasını (DST) otomatik olarak uygular, GMT kayıtları ise GMT (UTC) referansına göre sabit farklardır.\n\n<b>İpucu</b>\nBu liste büyüktür. Listede daha hızlı gezinmek için Page Down, Page Up, Home ve End tuşlarını kullanın.\n\n<b>Teknik</b>\nSeçim yapıldıktan sonra /etc/localtime, /usr/share/zoneinfo içindeki uygun saat dilimi dosyasını gösterir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:183
+msgid "UTC"
+msgstr "UTC"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:184
+msgid "All computers have a hardware clock that runs continuously from a battery, even when the computer is turned off. This clock can be set either to the local time or to UTC.\n\n<b>UTC/GMT</b>\nUTC is Coordinated Universal Time, which is basically the same as GMT, Greenwich Mean Time. The latter is the time at the Royal Observatory in Greenwich, London -- this is a time that does not have daylight saving or summer time as does the rest of the UK. It is said to simplify things if the computer hardware clock is set to UTC.\n\n<b>Local time</b>\nBy default, Puppy Linux assumes that the hardware clock is set to local time, as this is what MS DOS and Windows systems normally use. If you were to change the hardware clock to UTC, you would also have to ensure that all operating systems recognise that, else they will show the wrong time/date."
+msgstr "Tüm bilgisayarlarda, bilgisayar kapalıyken bile pille sürekli çalışan bir donanım saati bulunur. Bu saat yerel saate ya da UTC'ye ayarlanabilir.\n\n<b>UTC/GMT</b>\nUTC, Eş Güdümlü Evrensel Zaman'dır ve temelde GMT, yani Greenwich Ortalama Zamanı ile aynıdır. GMT, Londra'daki Greenwich Kraliyet Gözlemevi'nin saatidir ve Birleşik Krallık'ın geri kalanındaki gibi yaz saati uygulaması içermez. Bilgisayarın donanım saatinin UTC'ye ayarlanmasının işleri kolaylaştırdığı söylenir.\n\n<b>Yerel saat</b>\nPuppy Linux varsayılan olarak donanım saatinin yerel saate ayarlı olduğunu varsayar, çünkü MS DOS ve Windows sistemleri normalde bunu kullanır. Donanım saatini UTC'ye değiştirirseniz tüm işletim sistemlerinin bunu tanıdığından da emin olmalısınız, aksi halde yanlış saat ve tarih gösterirler."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:193
+msgid "Locale"
+msgstr "Yerel Ayar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:194
+msgid "The locale setting provides money, date and font localization for your country.\n\nThe format is, for example, <b>en_US</b> where <b>en</b> designates the language and <b>US</b> designates the country in which it is spoken and written.\n\nWhen you choose a non-English locale, you will also need a langpack PET package to provide full translation for applications in Puppy. You will receive more information about this after choosing the locale. Currently, we have these langpacks, with the (Forum) names of the maintainers shown:\n<i>Danish (da):  maans\nDutch (nl):   Bert\nFrench (fr):  esmourguit\nGerman (de):  L18L\nGreek (el):   kounelii\nItalian (it): vicmz (temporary)\nPolish (pl):  robwoj44\nPortuguese (pt): vicmz\nRussian (ru): rodin.s\nSpanish (es): vicmz</i>"
+msgstr "Yerel ayar, ülkeniz için para birimi, tarih ve yazı tipi yerelleştirmesini sağlar.\n\nBiçim örneğin <b>en_US</b> şeklindedir. Burada <b>en</b> dili, <b>US</b> ise o dilin konuşulup yazıldığı ülkeyi belirtir.\n\nİngilizce olmayan bir yerel ayar seçtiğinizde, Puppy'deki uygulamaların tam çevirisi için bir dil paketi PET paketine de ihtiyacınız olur. Yerel ayarı seçtikten sonra bu konuda daha fazla bilgi alacaksınız. Şu anda şu dil paketleri mevcuttur, bakımcıların (Forum) adları ile birlikte:\n<i>Danish (da):  maans\nDutch (nl):   Bert\nFrench (fr):  esmourguit\nGerman (de):  L18L\nGreek (el):   kounelii\nItalian (it): vicmz (temporary)\nPolish (pl):  robwoj44\nPortuguese (pt): vicmz\nRussian (ru): rodin.s\nSpanish (es): vicmz</i>"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:210
+msgid "Currently installed langpack:"
+msgstr "Şu anda kurulu dil paketi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:212
+msgid "Note: Even if no langpack is available for your language and country, choosing the correct locale does provide some useful localization. However, all the applications, menus and documentation will be in English."
+msgstr "Not: Diliniz ve ülkeniz için bir dil paketi olmasa bile doğru yerel ayarı seçmek bazı yararlı yerelleştirmeler sağlar. Ancak tüm uygulamalar, menüler ve belgeler İngilizce olacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:214
+msgid "<b>Tip</b>\nThis list is large. To speed up navigation of the list use keyboard keys Page Down, Page Up, Home and End."
+msgstr "<b>İpucu</b>\nBu liste büyüktür. Listede daha hızlı gezinmek için Page Down, Page Up, Home ve End tuşlarını kullanın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:217
+msgid "<b>Technical</b>\nThe chosen locale file is generated in /usr/lib/locale (if not already) and LANG variable set in /etc/profile."
+msgstr "<b>Teknik</b>\nSeçilen yerel ayar dosyası (yoksa) /usr/lib/locale içinde oluşturulur ve LANG değişkeni /etc/profile içinde ayarlanır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:221
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:222
+msgid "UTF-8 is a Unicode standard in which international characters are represented in 8, 16 or more bits, and plain ASCII (8th bit = 0) text files are valid UTF-8 encoding. UTF-8 has become the defacto standard in Linux. The reason is, basically, that UTF-8 encoded files can be used anywhere in the world and do not need a particular <b>character set</b> translation.\n\n<b>Note 1:</b> Many Puppy Linux users do not use UTF-8 as there is a slight speed penalty running applications -- all English users are ok running without UTF-8.\n\n<b>Note 2:</b> Non-unicode rendering is achieved by 8-bit character sets, such as ISO-8859-1 for normal Latin1 English, or ISO-8859-2 for Eastern European Latin2 languages.\n\nBasically, if your language is not a <b>Latin</b> derivative, such as all Asian languages, then you will need UTF-8. Most non-English Linux users enable UTF-8, even for Latin-derivative languages, <b>so recommend tick the box</b>!"
+msgstr "UTF-8, uluslararası karakterlerin 8, 16 ya da daha fazla bitle gösterildiği bir Unicode standardıdır ve düz ASCII (8. bit = 0) metin dosyaları geçerli UTF-8 kodlamasıdır. UTF-8, Linux'ta fiilî standart haline gelmiştir. Bunun nedeni, UTF-8 kodlu dosyaların dünyanın her yerinde kullanılabilmesi ve belirli bir <b>karakter kümesi</b> çevirisi gerektirmemesidir.\n\n<b>Not 1:</b> Birçok Puppy Linux kullanıcısı, uygulamaları çalıştırırken hafif bir hız kaybı olduğu için UTF-8 kullanmaz. Tüm İngilizce kullanıcılar UTF-8 olmadan sorunsuz çalışabilir.\n\n<b>Not 2:</b> Unicode olmayan görüntüleme, normal Latin1 İngilizce için ISO-8859-1, Doğu Avrupa Latin2 dilleri için ISO-8859-2 gibi 8 bitlik karakter kümeleriyle sağlanır.\n\nÖzetle, diliniz tüm Asya dilleri gibi <b>Latin</b> kökenli değilse UTF-8 gerekir. İngilizce olmayan Linux kullanıcılarının çoğu, Latin kökenli diller için bile UTF-8'i etkinleştirir, bu yüzden <b>kutuyu işaretlemenizi öneririz</b>!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:231
+msgid "NTP"
+msgstr "NTP"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:232
+msgid "This will synchronise the local time and date to an NTP server on the Internet. You do not need to do this, as computers normally have their date and time set by a battery-backed hardware clock. However, some tiny computers, such as some ARM boards (for example the Raspberry Pi) do not have a hardware clock, so you either have to set the time/date manually at every bootup, or enable NTP. Note, if you enable NTP now, you can change the settings any time in the future -- see the 'Psync' entry in the 'Desktop' menu."
+msgstr "Bu, yerel saati ve tarihi İnternet'teki bir NTP sunucusu ile eşitler. Bunu yapmanız gerekmez, çünkü bilgisayarların tarih ve saati normalde pille çalışan bir donanım saatinden ayarlanır. Ancak bazı küçük bilgisayarların, örneğin bazı ARM kartlarının (Raspberry Pi gibi) donanım saati yoktur, bu yüzden her açılışta saat ve tarihi elle ayarlamanız ya da NTP'yi etkinleştirmeniz gerekir. Not: NTP'yi şimdi etkinleştirirseniz ayarları ileride istediğiniz zaman 'Masaüstü' menüsündeki 'Psync' girişinden değiştirebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:235
+msgid "Firewall"
+msgstr "Güvenlik Duvarı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:236
+msgid "It is always recommended that the firewall be enabled when connected to a network, unless it is a local trusted network. Note that you can run the Firewall Wizard any time in the future if you want to change the settings -- see the 'Setup' menu."
+msgstr "Yerel ve güvenilir bir ağ değilse, bir ağa bağlıyken güvenlik duvarının etkin olması her zaman önerilir. Ayarları değiştirmek isterseniz Güvenlik Duvarı Sihirbazı'nı ileride istediğiniz zaman çalıştırabileceğinizi unutmayın, bunun için 'Kurulum' menüsüne bakın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:239
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:396
+msgid "Network"
+msgstr "Ağ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:240
+msgid "Your computer has been assigned a unique name, known as the 'hostname', by which it identifies itself on a network."
+msgstr "Bilgisayarınıza, ağda kendini tanıttığı 'ana bilgisayar adı' denen benzersiz bir ad atanmıştır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:240
+#, sh-format
+msgid "It is currently named '${HOSTNAME}', however you might wish to change that to a name that is more meaningful to yourself, such as 'johnsmithpc'."
+msgstr "Şu anda adı '${HOSTNAME}', ancak bunu 'ahmetinpc' gibi sizin için daha anlamlı bir adla değiştirmek isteyebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:240
+msgid "The hostname can have letters and numbers, no spaces."
+msgstr "Ana bilgisayar adı harf ve rakam içerebilir, boşluk içeremez."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:244
+msgid "<b>Screen resolution</b>\nThe choices are in the format, for example, <b>1024x768</b>, which means 1024 pixels (dots) horizontally and 768 pixels vertically.\n\n<b>Refresh frequency</b>\nAlso listed is the vertical refresh frequency, for example <b>1024x768 60.0</b> means that the screen is refreshing (redrawing) 60 times per second. For older cathode-ray-tube monitors, a value of at least 75 is required to minimize flicker. For modern LCD screens, 60 is satisfactory, and even preferred in most cases.\n\n<b>Warning 1</b>\nAfter testing a resolution, you will be given the opportunity to make it permanent if you wish. <b>IF THE NEW RESOLUTION MESSES UP THE SCREEN, WAIT 60 SECONDS OR PRESS CTRL-ALT-BACKSPACE</b>\n\n<b>Warning 2</b>\nThis resolution selection box uses the <b>xrandr</b> utility to set the resolution, and is intended for testing only, not for a permanent change, as this does not really change the default resolution, instead it switches resolutions after X has started, which causes a delay and flicker at startup and may have other undesirable side-effects. With some X drivers/hardware it may not work at all. Instead, run the Video Wizard to choose a permanent resolution."
+msgstr "<b>Ekran çözünürlüğü</b>\nSeçenekler örneğin <b>1024x768</b> biçimindedir, bu yatayda 1024, dikeyde 768 piksel (nokta) demektir.\n\n<b>Yenileme sıklığı</b>\nDikey yenileme sıklığı da listelenir. Örneğin <b>1024x768 60.0</b>, ekranın saniyede 60 kez yenilendiği (yeniden çizildiği) anlamına gelir. Eski katot ışınlı tüp monitörlerde titremeyi en aza indirmek için en az 75 değeri gerekir. Modern LCD ekranlarda 60 yeterlidir ve çoğu durumda tercih edilir.\n\n<b>Uyarı 1</b>\nBir çözünürlüğü denedikten sonra onu kalıcı yapma imkânı verilir. <b>YENİ ÇÖZÜNÜRLÜK EKRANI BOZARSA 60 SANİYE BEKLEYİN YA DA CTRL-ALT-BACKSPACE TUŞLARINA BASIN</b>\n\n<b>Uyarı 2</b>\nBu çözünürlük seçim kutusu çözünürlüğü ayarlamak için <b>xrandr</b> aracını kullanır ve yalnızca deneme amaçlıdır, kalıcı değişiklik için değildir. Çünkü varsayılan çözünürlüğü gerçekten değiştirmez, bunun yerine X başladıktan sonra çözünürlükleri değiştirir. Bu da açılışta gecikmeye ve titremeye neden olur ve başka istenmeyen yan etkileri olabilir. Bazı X sürücüleri/donanımlarla hiç çalışmayabilir. Bunun yerine kalıcı bir çözünürlük seçmek için Video Sihirbazı'nı çalıştırın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:257
+msgid "CRD wireless"
+msgstr "CRD kablosuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:258
+msgid "<b>CRD wireless</b>\nA wireless network in a home or office will broadcast on a channel. These are radio frequencies and are numbered 1 to 14. Some countries support only a subset of these channels, and it is possible that a network could use a channel that the Linux kernel thinks is invalid for the country, hence will ignore it.\n    \nIf a channel is ignored, using a network manager, such as <b>SNS</b> (Simple Network Setup), will not find that network.\n    \n<span color=\"red\">Recommend, leave the setting at <b>00</b> (unset), unless you encounter the problem of being unable to see a wireless network. Setting it may cause a longer time to establish the wifi connection.</span>\n    \n<b>Technical notes</b>\nA list of country codes is in /etc/iso3166-1-alpha2, and /etc/modprobe.d/crdw.conf has the currently selected country code. QuickSetup may be used to change the setting, and this will create /etc/modprobe.d/crdw.conf which sets country code when the cfg80211 kernel module loads, which also informs the kernel (verifiable by \"iw reg get\")."
+msgstr "<b>CRD kablosuz</b>\nEv ya da ofisteki bir kablosuz ağ bir kanal üzerinden yayın yapar. Bunlar 1 ile 14 arası numaralandırılmış radyo frekanslarıdır. Bazı ülkeler bu kanalların yalnızca bir kısmını destekler ve bir ağın, Linux çekirdeğinin o ülke için geçersiz saydığı bir kanalı kullanması mümkündür, bu durumda çekirdek o kanalı yok sayar.\n    \nBir kanal yok sayılırsa <b>SNS</b> (Basit Ağ Kurulumu) gibi bir ağ yöneticisi o ağı bulamaz.\n    \n<span color=\"red\">Kablosuz bir ağı görememe sorunuyla karşılaşmazsanız ayarı <b>00</b> (ayarsız) olarak bırakmanızı öneririz. Ayarlamak Wi-Fi bağlantısının daha geç kurulmasına neden olabilir.</span>\n    \n<b>Teknik notlar</b>\nÜlke kodlarının listesi /etc/iso3166-1-alpha2 dosyasındadır ve /etc/modprobe.d/crdw.conf şu anda seçili ülke kodunu içerir. Ayarı değiştirmek için Hızlı Kurulum kullanılabilir, bu /etc/modprobe.d/crdw.conf dosyasını oluşturur. Bu dosya cfg80211 çekirdek modülü yüklendiğinde ülke kodunu ayarlar ve çekirdeği de bilgilendirir (\"iw reg get\" ile doğrulanabilir)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:298
+msgid "Tick checkbox to activate the firewall (recommended)"
+msgstr "Güvenlik duvarını etkinleştirmek için kutuyu işaretleyin (önerilir)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:300
+msgid "Firewall can not be activated until you are connected"
+msgstr "Bağlanana kadar güvenlik duvarı etkinleştirilemez"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:321
+msgid "Set this computer's time and date from an Internet NTP server"
+msgstr "Bu bilgisayarın saatini ve tarihini bir İnternet NTP sunucusundan ayarla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:322
+msgid "Time from Internet"
+msgstr "İnternet'ten Saat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:338
+msgid "Tick this if interested in running Internet applications as non-root user spot, for extra security"
+msgstr "Ek güvenlik için İnternet uygulamalarını root olmayan spot kullanıcısı olarak çalıştırmak istiyorsanız bunu işaretleyin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:339
+msgid "Run Internet apps as spot"
+msgstr "İnternet uygulamalarını spot olarak çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:355
+msgid "Tick this to change the root password"
+msgstr "Root parolasını değiştirmek için bunu işaretleyin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:356
+msgid "Change root password"
+msgstr "Root parolasını değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:381
+msgid "To use WiFi channels 12-14 where legal or to avoid using them where illegal, choose the country where you are using WiFi -- if your WiFi device(s) cannot use those channels, you can leave it unset (00)"
+msgstr "Yasal olan yerlerde Wi-Fi kanalları 12-14'ü kullanmak ya da yasadışı olan yerlerde bunlardan kaçınmak için Wi-Fi'yi kullandığınız ülkeyi seçin. Wi-Fi aygıtlarınız bu kanalları kullanamıyorsa ayarsız (00) bırakabilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:382
+msgid "CRD:"
+msgstr "CRD:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:401
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1556
+msgid "Firewall enabled"
+msgstr "Güvenlik duvarı etkin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:422
+msgid "Hostname:"
+msgstr "Ana bilgisayar adı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:423
+msgid "Type your computer name to identify in the network. Alpha-numeric without spaces."
+msgstr "Ağda tanınmak için bilgisayarınızın adını yazın. Boşluksuz harf ve rakam kullanın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:745
+msgid "Tick checkbox to support UTF-8 encoding"
+msgstr "UTF-8 kodlamasını desteklemek için kutuyu işaretleyin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:747
+msgid "UTF-8 encoding"
+msgstr "UTF-8 kodlaması"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:759
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1252
+msgid "Main Language"
+msgstr "Ana Dil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:763
+msgid "Main language"
+msgstr "Ana dil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:765
+msgid "Choose main language"
+msgstr "Ana dili seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:862
+msgid "Tick checkbox if hardware clock is set to UTC, untick if hardware clock set to local time"
+msgstr "Donanım saati UTC'ye ayarlıysa kutuyu işaretleyin, yerel saate ayarlıysa işaretini kaldırın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:864
+msgid "Hardware clock set to UTC"
+msgstr "Donanım saati UTC'ye ayarlı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:881
+msgid "Time zone"
+msgstr "Saat dilimi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:883
+msgid "Choose time zone"
+msgstr "Saat dilimini seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:918
+msgid "Tick checkbox to turn on keyboard numlock"
+msgstr "Klavye numlock'unu açmak için kutuyu işaretleyin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:920
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1223
+msgid "Keyboard numlock"
+msgstr "Klavye numlock"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:973
+msgid "Xorg Video Wizard"
+msgstr "Xorg Video Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:978
+msgid "Wayland Video Wizard"
+msgstr "Wayland Video Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:979
+msgid "The <b>Wayland Display Server</b> is currently being used. Ok, if you need to adjust screen resolution or displacement, run the Video Wizard."
+msgstr "<b>Wayland Ekran Sunucusu</b> şu anda kullanılıyor. Ekran çözünürlüğünü ya da konumunu ayarlamanız gerekirse Video Sihirbazı'nı çalıştırın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:983
+msgid "Run Video Wizard"
+msgstr "Video Sihirbazı'nı Çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1032
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1452
+msgid "Xrandr Screen Resolution"
+msgstr "Xrandr Ekran Çözünürlüğü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1033
+msgid "Set screen resolution with xrandr"
+msgstr "Ekran çözünürlüğünü xrandr ile ayarla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1078
+msgid "Raspberry Pi Audio Settings"
+msgstr "Raspberry Pi Ses Ayarları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1079
+msgid "Automatic output routing"
+msgstr "Otomatik çıkış yönlendirme"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1080
+msgid "Output to round analog socket"
+msgstr "Yuvarlak analog yuvaya çıkış"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1081
+msgid "Output to HDMI TV/monitor"
+msgstr "HDMI TV/monitöre çıkış"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1085
+msgid "run the pi overscan underscan wizard"
+msgstr "Pi overscan underscan sihirbazını çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1086
+msgid "Is your desktop too big or small for your screen? Check the box to fix underscan or overscan."
+msgstr "Masaüstünüz ekranınız için çok büyük ya da küçük mü? Underscan veya overscan sorununu gidermek için kutuyu işaretleyin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1087
+msgid "Overscan / Underscan wizard"
+msgstr "Overscan / Underscan sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1139
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1150
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1171
+msgid "Processing, please wait..."
+msgstr "İşleniyor, lütfen bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1234
+msgid "Numlock for Labwc"
+msgstr "Labwc için Numlock"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1407
+#, sh-format
+msgid "Note, you will need to install langpack_${LANG12} or langpack_${LANG1} PET package to more fully translate Puppy to your language. Run the Puppy Package Manager after connection to the Internet, to download and install this package."
+msgstr "Not: Puppy'yi dilinize daha eksiksiz çevirmek için langpack_${LANG12} ya da langpack_${LANG1} PET paketini kurmanız gerekir. Bu paketi indirip kurmak için İnternet'e bağlandıktan sonra Puppy Paket Yöneticisi'ni çalıştırın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1453
+msgid "Change resolution to:"
+msgstr "Çözünürlüğü şuna değiştir:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1454
+msgid "Click the OK button to change the resolution."
+msgstr "Çözünürlüğü değiştirmek için Tamam düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1455
+msgid "If the new resolution does not work, wait 60 seconds, or hit the CTRL-ALT-BACKSPACE key combination to kill X."
+msgstr "Yeni çözünürlük çalışmazsa 60 saniye bekleyin ya da X'i sonlandırmak için CTRL-ALT-BACKSPACE tuş birleşimine basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1456
+msgid "Note, the drive icons may be in wrong place after resolution change, but will be correct after X is restarted."
+msgstr "Not: Çözünürlük değişikliğinden sonra sürücü simgeleri yanlış yerde olabilir, ancak X yeniden başlatıldıktan sonra doğru olacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1484
+msgid "Can you see this?"
+msgstr "Bunu görebiliyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1485
+msgid "Click <b>Permanent</b> button to keep this resolution permanently.\nClick <b>Session</b> button to keep this resolution for current session only.\nClick <b>Cancel</b> button to revert to default resolution."
+msgstr "Bu çözünürlüğü kalıcı olarak korumak için <b>Kalıcı</b> düğmesine tıklayın.\nBu çözünürlüğü yalnızca geçerli oturum için korumak üzere <b>Oturum</b> düğmesine tıklayın.\nVarsayılan çözünürlüğe dönmek için <b>İptal</b> düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1488
+msgid "<b>Warning</b>\nIt is NOT recommended to choose <b>Permanent</b> here, as the default resolution is not really changed, instead it switches resolutions after X has started, which causes a delay and flicker at startup and may have other undesirable side-effects. Instead, run the Video Wizard to choose a permanent resolution."
+msgstr "<b>Uyarı</b>\nBurada <b>Kalıcı</b> seçeneğini seçmeniz ÖNERİLMEZ, çünkü varsayılan çözünürlük gerçekten değişmez, bunun yerine X başladıktan sonra çözünürlükler değiştirilir. Bu da açılışta gecikmeye ve titremeye neden olur ve başka istenmeyen yan etkileri olabilir. Bunun yerine kalıcı bir çözünürlük seçmek için Video Sihirbazı'nı çalıştırın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1490
+msgid "Permanent"
+msgstr "Kalıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1491
+msgid "Session"
+msgstr "Oturum"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1499
+msgid "Or, it will be canceled in 60 seconds."
+msgstr "Aksi halde 60 saniye içinde iptal edilecek."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1543
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1544
+msgid "Hostname"
+msgstr "Ana bilgisayar adı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1554
+msgid "Firewall disabled"
+msgstr "Güvenlik duvarı devre dışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1574
+msgid "NTP set-time disabled"
+msgstr "NTP saat ayarı devre dışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1579
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1583
+msgid "NTP set-time enabled"
+msgstr "NTP saat ayarı etkin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1586
+msgid "NTP set-time (this session only)"
+msgstr "NTP saat ayarı (yalnızca bu oturum)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1601
+msgid "CRD changed to"
+msgstr "CRD şuna değişti:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1631
+msgid "Automatic audio output"
+msgstr "Otomatik ses çıkışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1632
+msgid "Analog audio output"
+msgstr "Analog ses çıkışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1633
+msgid "HDMI audio output"
+msgstr "HDMI ses çıkışı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1649
+msgid "restart"
+msgstr "yeniden başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1652
+msgid "Quick Setup: finished"
+msgstr "Hızlı Kurulum: bitti"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1653
+msgid "Restart X"
+msgstr "X'i Yeniden Başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1654
+msgid "Exit"
+msgstr "Çıkış"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1655
+msgid "These are the changed items:"
+msgstr "Değişen öğeler:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1656
+msgid "Those marked with <b>restart</b> require a restart of X (the graphical desktop) to take effect. Recommend, if it is ok to continue without restarting X for now, choose that option (<b>Exit</b> button)."
+msgstr "<b>yeniden başlat</b> ile işaretlenenlerin etkili olması için X'in (grafik masaüstü) yeniden başlatılması gerekir. X'i şimdilik yeniden başlatmadan devam etmek sorun değilse bu seçeneği (<b>Çıkış</b> düğmesi) seçmeniz önerilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1657
+msgid "Make sure no other applications are running, and click the <b>Restart X</b> button, which will exit from the graphical desktop and restart it."
+msgstr "Başka uygulama çalışmadığından emin olun ve grafik masaüstünden çıkıp onu yeniden başlatacak olan <b>X'i Yeniden Başlat</b> düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/quicksetup:1658
+msgid "Or, if the <b>Exit</b> button is clicked, the desktop will be retained, and changes marked with <b>restart</b> will not take effect. However, they will take effect the next time that X is started."
+msgstr "Ya da <b>Çıkış</b> düğmesine tıklanırsa masaüstü korunur ve <b>yeniden başlat</b> ile işaretlenen değişiklikler etkili olmaz. Ancak X'in bir sonraki başlatılışında etkili olacaklardır."
+

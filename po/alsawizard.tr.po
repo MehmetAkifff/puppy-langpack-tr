@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:25
+msgid "Sound Wizard"
+msgstr "Ses Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:27
+msgid "Sound wizard"
+msgstr "Ses sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:28
+msgid "Steps to hopefully fix or configure sound"
+msgstr "Sesi düzeltmek veya yapılandırmak için umut verici adımlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:37
+msgid "<b>Adjust levels</b>\nOften non-working sound is just a matter of unmuting (tick a checkbox) and/or bring up a level in the audio mixer. Click this button to run the mixer."
+msgstr "<b>Düzeyleri ayarla</b>\nSesin çalışmaması çoğu zaman sessize almayı kaldırmak (bir onay kutusunu işaretlemek) ve/veya ses karıştırıcısında bir düzeyi yükseltmekle çözülür. Karıştırıcıyı çalıştırmak için bu düğmeye tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:56
+msgid "<b>Play test sound</b>\nHaving adjusted the levels, click this button to play a test sound."
+msgstr "<b>Test sesi çal</b>\nDüzeyleri ayarladıktan sonra, bir test sesi çalmak için bu düğmeye tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:68
+msgid "On very rare cases sound plays but does not always stop!. Click X button to stop it."
+msgstr "Çok nadir durumlarda ses çalar ama her zaman durmaz! Durdurmak için X düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:85
+msgid "<b>Sound Card Wizard</b>\nLinux may have detected more than one audio interface or 'card', and has set the wrong one as default."
+msgstr "<b>Ses Kartı Sihirbazı</b>\nLinux birden fazla ses arayüzü veya 'kart' algılamış ve yanlış olanı varsayılan olarak ayarlamış olabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:104
+msgid "<b>Sound Card Wizard 2</b> In addition to selecting the active soundcard, it also has options to enable/disable the sample rate converter, equaliser, software volume control, pre-amp, swapping stereo channel, downmixing, and enabling mixout (record what you hear)."
+msgstr "<b>Ses Kartı Sihirbazı 2</b> Etkin ses kartını seçmenin yanı sıra örnekleme hızı dönüştürücüsünü, ekolayzırı, yazılımsal ses denetimini, ön yükselticiyi, stereo kanal değiştirmeyi, kanal indirgemeyi ve mixout'u (duyduğunuzu kaydet) etkinleştirme/devre dışı bırakma seçenekleri de sunar."
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsawizard:123
+msgid "Quit"
+msgstr "Çık"
+

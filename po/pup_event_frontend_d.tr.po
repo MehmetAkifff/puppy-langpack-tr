@@ -1,0 +1,140 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:155
+msgid "Drive icons are part of Puppy Event Manager, see System menu"
+msgstr "Sürücü simgeleri Puppy Olay Yöneticisinin bir parçasıdır, Sistem menüsüne bakın"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:159
+msgid "Run Pmount Puppy Drive Mounter"
+msgstr "Pmount Puppy Sürücü Bağlayıcısını Çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:159
+msgid "Run Desktop Drive Icon Manager"
+msgstr "Masaüstü Sürücü Simgesi Yöneticisini Çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:342
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:555
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:658
+msgid "Puppy drive manager"
+msgstr "Puppy sürücü yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:345
+msgid "Filesystem"
+msgstr "Dosya sistemi"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:345
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:348
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:374
+msgid "Size"
+msgstr "Boyut"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:351
+#, sh-format
+msgid "Unmount ${ONEDRVNAME} [if currently mounted]"
+msgstr "${ONEDRVNAME} bağlantısını kes [şu anda bağlıysa]"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:351
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:376
+msgid "Unmount ALL mounted partitions"
+msgstr "Bağlı TÜM bölümlerin bağlantısını kes"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:374
+msgid "Description"
+msgstr "Açıklama"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:555
+msgid "FAILURE! In the case of removable media, the most\ncommon reason is the media is not currently inserted.\nIf so, please remedy."
+msgstr "BAŞARISIZ! Çıkarılabilir ortamlarda en yaygın\nneden, ortamın şu anda takılı olmamasıdır.\nÖyleyse lütfen düzeltin."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:559
+msgid "Puppy drive manager: FAIL"
+msgstr "Puppy sürücü yöneticisi: BAŞARISIZ"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:559
+msgid "KILL"
+msgstr "SONLANDIR"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:559
+msgid "EXIT"
+msgstr "ÇIKIŞ"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:559
+msgid "FAILURE!"
+msgstr "BAŞARISIZ!"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:560
+msgid "One or more processes (programs) are currently\nusing the partition. Here they are:"
+msgstr "Bir veya daha fazla işlem (program) bölümü şu anda\nkullanıyor. Bunlar:"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:564
+msgid "If you press the 'KILL' button, Puppy will attempt to\nkill the offending programs for you. Only do this as a\nlast resort."
+msgstr "'SONLANDIR' düğmesine basarsanız Puppy sorunlu programları\nsizin için sonlandırmaya çalışır. Bunu yalnızca son\nçare olarak yapın."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:567
+msgid "Firstly you should try to close the programs\nmanually, so do not press 'KILL'."
+msgstr "Önce programları elle kapatmayı deneyin,\nbu yüzden 'SONLANDIR' düğmesine basmayın."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:569
+msgid "PLEASE PRESS THE 'EXIT' BUTTON!"
+msgstr "LÜTFEN 'ÇIKIŞ' DÜĞMESİNE BASIN!"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:595
+msgid "Swap is in use"
+msgstr "Takas kullanımda"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:595
+#, sh-format
+msgid "<b>${SWAPKB}Kb</b> of swap space is in use on <b>$SWAP</b>. The <b>$ONEDRVNAME</b> partition will be unmounted however you are advised not to remove the drive."
+msgstr "<b>$SWAP</b> üzerinde <b>${SWAPKB}KB</b> takas alanı kullanımda. <b>$ONEDRVNAME</b> bölümünün bağlantısı kesilecek, ancak sürücüyü çıkarmamanız önerilir."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "Turn Swap Off"
+msgstr "Takası Kapat"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "Dismiss"
+msgstr "Vazgeç"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "Swap is on"
+msgstr "Takas açık"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "swap partition is active on"
+msgstr "takas bölümü şu sürücüde etkin:"
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "drive."
+msgstr "sürücüsü."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "If you intend to remove the drive then please turn swap off."
+msgstr "Sürücüyü çıkarmayı düşünüyorsanız lütfen takası kapatın."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "Press the "
+msgstr "Sürücüyü serbest bırakmak için "
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid "button to release the drive or "
+msgstr "düğmesine basın ya da iptal etmek için "
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:599
+msgid " to cancel."
+msgstr " düğmesine basın."
+
+#: woof-code/rootfs-skeleton/usr/local/pup_event/frontend_rox_funcs:658
+#, sh-format
+msgid "/dev/${ONEDRVNAME} mounted on ${MNTPT}\nis in use by Puppy. You cannot unmount it."
+msgstr "/dev/${ONEDRVNAME}, ${MNTPT} noktasına bağlı\nve Puppy tarafından kullanılıyor. Bağlantısını kesemezsiniz."
+

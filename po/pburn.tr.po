@@ -1,0 +1,1490 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:7
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:9
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:11
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:28
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1462
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:24
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_chooser:14
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1458
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:49
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:348
+msgid "File already exists."
+msgstr "Dosya zaten var."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_save:50
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:348
+msgid "Do you want to overwrite existing file?"
+msgstr "Var olan dosyanın üzerine yazmak ister misiniz?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:9
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:97
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:110
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:113
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:236
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:239
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:292
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:295
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:354
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:357
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:409
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:412
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:495
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:498
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:582
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:585
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:678
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:681
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:714
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:717
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:621
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:624
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:146
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1438
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1441
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1478
+msgid "Information"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:17
+msgid "Apply"
+msgstr "Uygula"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:23
+msgid "Since the inserted disc is a DVD/BD, you can solve this by overwriting existing data on the disc. If not, read on..."
+msgstr "Takılan disk bir DVD/BD olduğundan, bunu diskteki var olan verilerin üzerine yazarak çözebilirsiniz. Değilse, okumaya devam edin..."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:27
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:65
+msgid "Overburn"
+msgstr "Aşırı yazma"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:27
+msgid "The size of burn content is more than the official media size."
+msgstr "Yazılacak içeriğin boyutu, resmi ortam boyutunu aşıyor."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:29
+msgid "Minimum size"
+msgstr "En küçük boyut"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:30
+msgid "Allow overburning"
+msgstr "Aşırı yazmaya izin ver"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:31
+msgid "Overwrite existing data"
+msgstr "Var olan verilerin üzerine yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:35
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:58
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:520
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:174
+msgid "Blank (Erase) disc"
+msgstr "Diski boşalt (sil)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:37
+msgid "<b>Inserted disc is not blank or writable</b>\n\n- Burning <b>Audio/Video</b> requires a blank disc.\n- Burning <b>Data</b> requires a writeable or blank disc."
+msgstr "<b>Takılan disk boş veya yazılabilir değil</b>\n\n- <b>Ses/Video</b> yazmak boş bir disk gerektirir.\n- <b>Veri</b> yazmak yazılabilir veya boş bir disk gerektirir."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:41
+msgid "Burning <b>Image (iso/nrg)</b> may require a blank disc. You can mix data from the chosen image with the content on the disc, but if burning a bootable disc it might be corupted. An exception is when updating the LIVE-disc to a newer version. Files in the new image will replace similar files on the disc. Press 'Continue' to add more data from the image to the disc."
+msgstr "<b>İmaj (iso/nrg)</b> yazmak boş bir disk gerektirebilir. Seçilen imajdaki verileri diskteki içerikle birleştirebilirsiniz, ancak önyüklenebilir bir disk yazıyorsanız bozulabilir. LIVE diski daha yeni bir sürüme güncellemek bunun istisnasıdır. Yeni imajdaki dosyalar diskteki benzer dosyaların yerini alır. İmajdan diske daha fazla veri eklemek için 'Devam'a basın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:43
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:41
+msgid "Overwrite existing data on disc"
+msgstr "Diskteki var olan verilerin üzerine yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:45
+msgid "<b>Notes for DVD/Blu-ray</b>\nBlanking a DVD or Blu-ray can give issues. The quick way (and sometimes the only way) is to <i>overwrite existing data on the disc</i>. pBurn will set the overwrite-flag, but if this fails, please consider to <b>Blank from the main gui</b>."
+msgstr "<b>DVD/Blu-ray için notlar</b>\nBir DVD'yi veya Blu-ray'i boşaltmak sorun çıkarabilir. Hızlı yol (ve bazen tek yol) <i>diskteki var olan verilerin üzerine yazmaktır</i>. pBurn üzerine yazma bayrağını ayarlar, ancak bu başarısız olursa lütfen <b>ana arayüzden Boşalt</b> seçeneğini değerlendirin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:49
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:68
+msgid "Blank (Erase) CD"
+msgstr "CD'yi boşalt (sil)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:52
+msgid "Continue with valid disc"
+msgstr "Geçerli diskle devam et"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:54
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:73
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:182
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:567
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:568
+msgid "Disc info"
+msgstr "Disk bilgisi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:60
+msgid "<b>Inserted disc contains data, and is not initialized by pBurn.</b>"
+msgstr "<b>Takılan disk veri içeriyor ve pBurn tarafından hazırlanmamış.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:61
+msgid "Adding data to an already used disc, recommends that the burn-options are equal to the first session. pBurn can't determine the settings of this disc, and further burning is risky. \n\nPlease use a pBurn-initialized or blank disc"
+msgstr "Zaten kullanılmış bir diske veri eklemek için yazma seçeneklerinin ilk oturumla aynı olması önerilir. pBurn bu diskin ayarlarını belirleyemez ve daha fazla yazmak risklidir. \n\nLütfen pBurn tarafından hazırlanmış veya boş bir disk kullanın"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:66
+msgid "Blank DVD/Blu-ray (Overwrite existing data)"
+msgstr "DVD/Blu-ray'i boşalt (var olan verilerin üzerine yaz)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:71
+msgid "Continue anyway"
+msgstr "Yine de devam et"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:77
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:295
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:443
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:465
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:157
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:162
+msgid "image"
+msgstr "imaj"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:79
+msgid "<b>You have chosen to burn a filesystem image (*.iso or *.nrg).\n\nNormally the filesystem should be unpacked onto the disc</b>, unless for some reason you want to put the image on the disc as a single file.\n\nWhat would you like to do?"
+msgstr "<b>Bir dosya sistemi imajı (*.iso veya *.nrg) yazmayı seçtiniz.\n\nÇoğunlukla dosya sistemi diske açılmalıdır</b>; imajı diske tek bir dosya olarak koymak istemiyorsanız.\n\nNe yapmak istersiniz?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:84
+msgid "Unpack filesystem"
+msgstr "Dosya sistemini aç"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:85
+msgid "Single file"
+msgstr "Tek dosya"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:90
+msgid "Export iso"
+msgstr "ISO olarak dışa aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:92
+msgid "The file list contains only movie/image files, and are valid for Video-DVD"
+msgstr "Dosya listesi yalnızca film/görüntü dosyaları içeriyor ve Video-DVD için geçerli"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:93
+msgid "Building an iso image for video-DVD requires some extra preparations, - compared to an ordinary iso for optical pc-drives.\nPlease choose your target."
+msgstr "Video-DVD için iso imajı oluşturmak, sıradan bir optik bilgisayar sürücüsü iso'suna göre bazı ek hazırlıklar gerektirir.\nLütfen hedefinizi seçin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:95
+msgid "Export as-is to iso-image"
+msgstr "Olduğu gibi iso imajına aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:96
+msgid "Build iso for video-DVD"
+msgstr "Video-DVD için iso oluştur"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box:102
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:62
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:192
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:300
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:93
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:167
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:308
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:319
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:335
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:357
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:362
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:369
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:380
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:385
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:399
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:520
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+msgid "Burner device"
+msgstr "Yazma aygıtı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:168
+msgid "pBurn has not detected your burner drive, and is set to /dev/cdrom. This will often work ok, but to be sure you should define (click on) the correct one."
+msgstr "pBurn disk yazıcınızı algılamadı ve /dev/cdrom olarak ayarlandı. Bu çoğunlukla sorunsuz çalışır, ancak emin olmak için doğru olanı tanımlamanız (üzerine tıklamanız) gerekir."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:175
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:325
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:66
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:125
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:241
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:331
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:396
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1149
+msgid "Device"
+msgstr "Aygıt"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:175
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:325
+msgid "Media"
+msgstr "Ortam"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:176
+msgid "Generic"
+msgstr "Genel"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:186
+msgid "pBurn's <b>temporary storage is small</b>. This can cause problems when burning a large amount of data. If running a system inside a virtual filesystem (like Puppylinux), We recommend you to change this setting to a directory on a mounted hard drive. 10Gb of free space would do for most burning tasks.\n\n<b>Temporary storage on a Windows FAT partition works mostly, but will fail for audio/video burning.</b> NTFS is fine."
+msgstr "pBurn'ün <b>geçici depolama alanı küçük</b>. Bu, çok miktarda veri yazarken sorunlara yol açabilir. Sanal bir dosya sistemi içinde (Puppylinux gibi) çalışıyorsanız, bu ayarı bağlı bir sabit sürücüdeki bir dizine değiştirmenizi öneririz. Çoğu yazma işi için 10Gb boş alan yeterlidir.\n\n<b>Windows FAT bölümündeki geçici depolama çoğunlukla çalışır, ancak ses/video yazmada başarısız olur.</b> NTFS sorunsuzdur."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:193
+msgid "<b>Important!</b> Temporary storage does not exist, or points to an unmounted partition. Please change the location, or mount the partition. <b>NOW!</b>"
+msgstr "<b>Önemli!</b> Geçici depolama alanı yok veya bağlı olmayan bir bölümü gösteriyor. Lütfen konumu değiştirin veya bölümü bağlayın. <b>ŞİMDİ!</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:203
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1357
+msgid "Temporary storage"
+msgstr "Geçici depolama"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:210
+msgid "Skip this message at next startup"
+msgstr "Bu iletiyi bir sonraki açılışta atla"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:238
+msgid "Pburn is already running, or it was previously exited incorrectly.\n<b>Clear storage, and continue?</b>"
+msgstr "Pburn zaten çalışıyor ya da daha önce doğru kapatılmadı.\n<b>Depolama temizlensin ve devam edilsin mi?</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/pburn:274
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1000
+msgid "CD/DVD/Blu-ray Burner"
+msgstr "CD/DVD/Blu-ray Yazıcı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:10
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/box_chooser:19
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:340
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:355
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:371
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:38
+msgid "Disc options"
+msgstr "Disk seçenekleri"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:56
+msgid "Close disc - Make disc unwritable after this burn"
+msgstr "Diski kapat - Bu yazmadan sonra diski yazılamaz yap"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:72
+msgid "On-the-fly (No local buffer)"
+msgstr "Anında (Yerel arabellek yok)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:77
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:152
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:527
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:508
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:570
+msgid "Mediatype"
+msgstr "Ortam türü"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:90
+msgid "More options"
+msgstr "Diğer seçenekler"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:102
+msgid "About burning a Puppy iso-image"
+msgstr "Bir Puppy iso imajı yazma hakkında"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:103
+msgid "Puppy Linux supports writing user-data back to the Live-CD/DVD during shutdown - no harddrive is needed. To do this, the disc must be open for more burning. You should not close disc if you intend to use the CD/DVD as your personal storage."
+msgstr "Puppy Linux, kapatma sırasında kullanıcı verilerini Live-CD/DVD'ye geri yazmayı destekler, sabit sürücü gerekmez. Bunun için diskin daha fazla yazmaya açık olması gerekir. CD/DVD'yi kişisel depolama alanı olarak kullanmayı düşünüyorsanız diski kapatmamalısınız."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:127
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:319
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:335
+msgid "Copy"
+msgstr "Kopyala"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:130
+msgid "On-the-fly - No temporary storage (MUST BE 2 different drives)"
+msgstr "Anında - Geçici depolama yok (2 FARKLI sürücü OLMALI)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:138
+msgid "Use temporary storage (Can copy with only 1 drive)"
+msgstr "Geçici depolama kullan (Yalnızca 1 sürücüyle kopyalanabilir)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:173
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:113
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:357
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:173
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:217
+msgid "Copy/shrink video DVD"
+msgstr "Video DVD'yi kopyala/küçült"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:176
+msgid "Copy the complete DVD - (requires most often to burn a dual layer DVD)"
+msgstr "DVD'nin tamamını kopyala - (çoğunlukla çift katmanlı bir DVD yazmayı gerektirir)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:186
+msgid "Copy only movie - shrink to fit on a common (single-layer) DVD"
+msgstr "Yalnızca filmi kopyala - yaygın (tek katmanlı) bir DVD'ye sığacak şekilde küçült"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:198
+msgid "Title (Field shows title with most chapters):"
+msgstr "Başlık (Alan, en çok bölüme sahip başlığı gösterir):"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:211
+msgid "Subtitle channel (your language):"
+msgstr "Altyazı kanalı (kendi diliniz):"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:224
+msgid "Audiostream (for dubbed movie):"
+msgstr "Ses akışı (dublajlı film için):"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:248
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:362
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:421
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:465
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:287
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+msgid "Filesystem"
+msgstr "Dosya sistemi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:252
+msgid "Recent Linux, Mac, Windows... "
+msgstr "Güncel Linux, Mac, Windows... "
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:259
+msgid "Others (Standalone players, Windows 95/98...)"
+msgstr "Diğerleri (Bağımsız oynatıcılar, Windows 95/98...)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:266
+msgid "Old standard (8.3 naming)"
+msgstr "Eski standart (8.3 adlandırma)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:275
+msgid "pBurn has detected the filesystem on the disc.\nPlease keep this to avoid burn error."
+msgstr "pBurn diskteki dosya sistemini algıladı.\nYazma hatasını önlemek için lütfen bunu koruyun."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:283
+msgid "Follow symlink - (When off, 'size' will probably show more than you actually need)"
+msgstr "Sembolik bağlantıyı izle - (Kapalıyken 'boyut' büyük olasılıkla gerçekte gerekenden fazlasını gösterir)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:288
+msgid "Allow files larger than 4 GB"
+msgstr "4 GB'tan büyük dosyalara izin ver"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:313
+msgid "My burner device"
+msgstr "Yazma aygıtım"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:335
+msgid "CD burn speed"
+msgstr "CD yazma hızı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:344
+msgid "DVD/Blu-ray burn speed"
+msgstr "DVD/Blu-ray yazma hızı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:367
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:319
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:335
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:357
+msgid "Input device"
+msgstr "Giriş aygıtı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:374
+msgid "The device you want to copy from, may be the same as the burner device"
+msgstr "Kopyalamak istediğiniz aygıt, yazma aygıtıyla aynı olabilir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:382
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:221
+msgid "Burn mode"
+msgstr "Yazma kipi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:385
+msgid "Track-at-once - Safe mode"
+msgstr "Parça parça - Güvenli kip"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:390
+msgid "Disc-at-once - No gaps between songs"
+msgstr "Diski tek seferde - Şarkılar arasında boşluk yok"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:396
+msgid "Raw mode - Some burners support only this"
+msgstr "Ham kip - Bazı disk yazıcılar yalnızca bunu destekler"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:405
+msgid "Normalize volume"
+msgstr "Ses düzeyini normalleştir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:426
+msgid "Activate CD-text"
+msgstr "CD-text'i etkinleştir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:448
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:335
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:369
+msgid "CD-text"
+msgstr "CD-text"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:453
+msgid "Album artist"
+msgstr "Albüm sanatçısı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:463
+msgid "Album title"
+msgstr "Albüm başlığı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:475
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:479
+msgid "Artist - Song"
+msgstr "Sanatçı - Şarkı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:485
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:377
+msgid "Retrieve CD-text from disc or internet"
+msgstr "CD-text'i diskten veya internetten al"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:508
+msgid "Aspect ratio"
+msgstr "En boy oranı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:517
+msgid "widescreen"
+msgstr "geniş ekran"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:524
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1378
+msgid "General"
+msgstr "Genel"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:537
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:628
+msgid "View images (in seconds)"
+msgstr "Görüntüleri göster (saniye cinsinden)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:547
+msgid "Pause between movies (in seconds)"
+msgstr "Filmler arasında duraklat (saniye cinsinden)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:561
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:576
+msgid "TV standard"
+msgstr "TV standardı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:576
+msgid "Country"
+msgstr "Ülke"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:596
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:380
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:421
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:443
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:303
+msgid "Slideshow"
+msgstr "Slayt gösterisi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:599
+msgid "Activate image slideshow"
+msgstr "Görüntü slayt gösterisini etkinleştir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:620
+msgid "Only build Slideshow file (*.mpg) - NO burn"
+msgstr "Yalnızca Slayt gösterisi dosyasını (*.mpg) oluştur - YAZMA"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:649
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:310
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:312
+msgid "Background music"
+msgstr "Arka plan müziği"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:669
+msgid "Time"
+msgstr "Süre"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:690
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:362
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:465
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+msgid "Publish"
+msgstr "Yayımla"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:694
+msgid "Project label"
+msgstr "Proje etiketi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui_options:704
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:577
+msgid "Publisher"
+msgstr "Yayımcı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:9
+msgid "Reading content of disc ... Please wait ..."
+msgstr "Disk içeriği okunuyor... Lütfen bekleyin..."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:32
+msgid "Unknown error."
+msgstr "Bilinmeyen hata."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:34
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:168
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:214
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:250
+msgid "No disc inserted"
+msgstr "Disk takılı değil"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:35
+msgid "<b>No blank disk detected, or no valid multisession disk.</b>"
+msgstr "<b>Boş disk algılanmadı ya da geçerli çoklu oturumlu disk yok.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:36
+msgid "<b>Joliet error.</b> Consider to deactivate the joliet filesystem."
+msgstr "<b>Joliet hatası.</b> Joliet dosya sistemini devre dışı bırakmayı düşünün."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:37
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:597
+msgid "<b>Can't detect burner.</b>"
+msgstr "<b>Yazıcı algılanamıyor.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:38
+msgid "<b>Too much data for chosen burn-media.</b>"
+msgstr "<b>Seçilen yazma ortamı için çok fazla veri var.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:39
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:51
+msgid "<b>This is probably NOT critical</b>. pBurn reports problem with closing session, but if media is a new Blu-ray disc, please reload and you will most likely find everything ok."
+msgstr "<b>Bu büyük olasılıkla kritik DEĞİLDİR</b>. pBurn oturumu kapatmada sorun bildiriyor, ancak ortam yeni bir Blu-ray disk ise lütfen yeniden yükleyin, büyük olasılıkla her şeyin yolunda olduğunu göreceksiniz."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:40
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:106
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:472
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:603
+msgid "Disc is mounted."
+msgstr "Disk bağlı."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:41
+msgid "<b>Not enough space in temporary storage.</b> Free up some space, or change the temporary storage location from menu 'File-Preferences'."
+msgstr "<b>Geçici depolama alanında yeterli yer yok.</b> Biraz yer açın ya da geçici depolama konumunu 'Dosya-Tercihler' menüsünden değiştirin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:42
+msgid "<b>Can't blank this media.</b> Be sure to use a complete blank."
+msgstr "<b>Bu ortam boşaltılamıyor.</b> Tam boşaltma kullandığınızdan emin olun."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:43
+msgid "<b>Problem writing to disc</b> Please blank disc in 'Blank complete' mode."
+msgstr "<b>Diske yazma sorunu</b> Lütfen diski 'Tamamen boşalt' kipinde boşaltın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:44
+msgid "<b>Media seems to be closed for more data.</b>"
+msgstr "<b>Ortam daha fazla veri için kapatılmış görünüyor.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:45
+msgid "Problem reading content of disc. Please try to"
+msgstr "Disk içeriği okunurken sorun oluştu. Lütfen şunu deneyin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:46
+msgid "Eject disc and reinsert, and 'Start all over again'"
+msgstr "Diski çıkarıp yeniden takın ve 'Baştan başla'ya tıklayın"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:47
+msgid "Inserted disc is not writeable\n\nIt could be that the disc is spinning up.\nIf so, please wait and try to burn again."
+msgstr "Takılan disk yazılabilir değil\n\nDisk hızlanıyor olabilir.\nÖyleyse lütfen bekleyin ve yeniden yazmayı deneyin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:56
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:124
+msgid "Save ripped movie"
+msgstr "Kopyalanan filmi kaydet"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:65
+msgid "See log for more information."
+msgstr "Daha fazla bilgi için günlüğe bakın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:69
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:169
+msgid "Save log"
+msgstr "Günlüğü kaydet"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:71
+msgid "Start burning once more"
+msgstr "Yazmayı bir kez daha başlat"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:72
+msgid "Start all over again"
+msgstr "Baştan başla"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:116
+msgid "Save ISO"
+msgstr "ISO'yu kaydet"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:120
+msgid "Save Slideshow file"
+msgstr "Slayt gösterisi dosyasını kaydet"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:130
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:136
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:141
+msgid "Note! <b>Verify may take time.</b> Depending on burnt complexity."
+msgstr "Not! <b>Doğrulama zaman alabilir.</b> Yazılan içeriğin karmaşıklığına bağlıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:131
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:137
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:142
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:244
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:274
+msgid "Verify burn"
+msgstr "Yazmayı doğrula"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:148
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:322
+msgid "Burn another copy"
+msgstr "Bir kopya daha yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:154
+msgid "Eject disc when finished"
+msgstr "Bittiğinde diski çıkar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:161
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:174
+msgid "Finished"
+msgstr "Bitti"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:164
+msgid "Operation finished!"
+msgstr "İşlem bitti!"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:234
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:249
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:261
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:279
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:296
+msgid "Verifying disc"
+msgstr "Disk doğrulanıyor"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:234
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:261
+msgid "Please wait..."
+msgstr "Lütfen bekleyin..."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:234
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:261
+msgid "NB! Do not use disc while verifying..."
+msgstr "NB! Doğrulama sırasında diski kullanmayın..."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:241
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:270
+msgid "Verifying finished"
+msgstr "Doğrulama bitti"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:244
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:274
+msgid "Errors found! Check the pBurn log"
+msgstr "Hatalar bulundu! pBurn günlüğüne bakın"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:245
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:275
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:297
+msgid "<b>Note!</b>\nDepending on the linux kernel, you might need to reload disc to verify it correct. Please reload (eject and insert) disc and try again."
+msgstr "<b>Not!</b>\nLinux çekirdeğine bağlı olarak, diski doğru doğrulamak için yeniden yüklemeniz gerekebilir. Lütfen diski yeniden yükleyin (çıkarıp takın) ve yeniden deneyin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:250
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:280
+msgid "No errors returned"
+msgstr "Hata döndürülmedi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:287
+msgid "Calculating md5sum, please wait"
+msgstr "md5sum hesaplanıyor, lütfen bekleyin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_exec:322
+msgid "Insert new disc, WAIT FOR MEDIA TO SPIN UP, and press OK."
+msgstr "Yeni bir disk takın, DİSK HIZLANANA KADAR BEKLEYİN ve Tamam'a basın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:30
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:58
+msgid "Please insert the disk you want to copy in"
+msgstr "Lütfen kopyalamak istediğiniz diski şuraya takın:"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:30
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:58
+msgid "Since you are using the same drive for both read and write this will be done in two stages."
+msgstr "Okuma ve yazma için aynı sürücüyü kullandığınızdan bu işlem iki aşamada yapılacak."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:30
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:33
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:58
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:66
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:171
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:215
+msgid "Copy data disc"
+msgstr "Veri diskini kopyala"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:33
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:66
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:113
+msgid "Insert a blank disc in"
+msgstr "Boş bir diski şuraya takın:"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:76
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:202
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:211
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:322
+msgid "<b>dvdauthor</b> must be installed to support Video DVD."
+msgstr "Video DVD'yi desteklemek için <b>dvdauthor</b> kurulu olmalıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:80
+msgid "<b>vobcopy</b> must be installed to copy Video DVD."
+msgstr "Video DVD'yi kopyalamak için <b>vobcopy</b> kurulu olmalıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:83
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:89
+msgid "<b>vamps</b> must be installed to shrink Video DVD."
+msgstr "Video DVD'yi küçültmek için <b>vamps</b> kurulu olmalıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:143
+msgid "must be installed to burn Audio and convert Video."
+msgstr "ses yazmak ve video dönüştürmek için kurulu olmalıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:212
+msgid "<b>ffmpeg</b> must be installed to burn Audio and convert Video."
+msgstr "Ses yazmak ve video dönüştürmek için <b>ffmpeg</b> kurulu olmalıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:302
+msgid "<b>vcdimager</b> must be installed to support Video CD (VCD/SVCD)."
+msgstr "Video CD'yi (VCD/SVCD) desteklemek için <b>vcdimager</b> kurulu olmalıdır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:345
+msgid "Specify only one iso-file."
+msgstr "Yalnızca bir iso dosyası belirtin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:396
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:162
+msgid "Blanking disc, please wait"
+msgstr "Disk boşaltılıyor, lütfen bekleyin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_build_command:398
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:164
+msgid "This operation runs a fast blank. If it for some reason fails to blank your disc, please use the 'blank complete' function from menu 'Burn'."
+msgstr "Bu işlem hızlı boşaltma yapar. Herhangi bir nedenle diskinizi boşaltamazsa lütfen 'Yaz' menüsündeki 'tamamen boşalt' işlevini kullanın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:19
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:399
+msgid "Burn image"
+msgstr "İmajı yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:24
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:136
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:635
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:735
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1009
+msgid "File not found."
+msgstr "Dosya bulunamadı."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:72
+msgid "<b>No valid Video-DVD.</b>\nPlease wait for the disc to spin up before trying again."
+msgstr "<b>Geçerli Video-DVD yok.</b>\nLütfen yeniden denemeden önce diskin hızlanmasını bekleyin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:80
+msgid "This is a reminder that your temporary storage is less than 9Gb. If you intend to shrink the video-DVD you might need more."
+msgstr "Geçici depolama alanınızın 9Gb'tan az olduğunu hatırlatırız. Video-DVD'yi küçültmeyi düşünüyorsanız daha fazlasına gereksinim duyabilirsiniz."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:88
+msgid "No files added."
+msgstr "Hiç dosya eklenmedi."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:99
+msgid "Can't detect burner."
+msgstr "Yazıcı algılanamıyor."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:106
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:472
+msgid "Do you want to unmount it and continue?"
+msgstr "Bağlantısını kesip devam etmek ister misiniz?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:116
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:481
+msgid "Checking media...\nBuilding command"
+msgstr "Ortam denetleniyor...\nKomut oluşturuluyor"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:124
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:554
+msgid "No writable media"
+msgstr "Yazılabilir ortam yok"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:192
+msgid "File(s) to be burnt, does not exist"
+msgstr "Yazılacak dosya(lar) yok"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:240
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:330
+msgid "It's not a valid CD in tray."
+msgstr "Tepside geçerli bir CD yok."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:295
+msgid "Info"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:295
+msgid "Disc is already blank"
+msgstr "Disk zaten boş"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:300
+msgid "Only Rewriteable discs can be blanked"
+msgstr "Yalnızca yeniden yazılabilir diskler boşaltılabilir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:301
+msgid "Note that you can still hide existing data on a DVD/Blu-ray by 'Overwriting existing data' in the burn options dialog."
+msgstr "Yine de yazma seçenekleri iletişim kutusundaki 'Var olan verilerin üzerine yaz' ile bir DVD/Blu-ray'deki var olan verileri gizleyebileceğinizi unutmayın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:319
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:335
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:357
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:362
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:369
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:380
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:385
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:399
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:421
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:443
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:465
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:520
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:357
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:380
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:153
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+msgid "Video DVD/CD"
+msgstr "Video DVD/CD"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:362
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:179
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+msgid "Burn"
+msgstr "Yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:369
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:152
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:224
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:259
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1162
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1376
+msgid "Audio CD"
+msgstr "Ses CD'si"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:392
+msgid "File is not recognized as a filesystem image (*.iso or *.nrg).\nIt could still be valid."
+msgstr "Dosya, dosya sistemi imajı (*.iso veya *.nrg) olarak tanınmadı.\nYine de geçerli olabilir."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:407
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:410
+msgid "Export to Video-DVD filesystem"
+msgstr "Video-DVD dosya sistemine aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:408
+msgid "Where should the new files/folders be saved?"
+msgstr "Yeni dosyalar/klasörler nereye kaydedilsin?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:421
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:443
+msgid "Video"
+msgstr "Video"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:429
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:432
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:451
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:454
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:90
+msgid "Export to ISO-image"
+msgstr "ISO imajına aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:430
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:452
+msgid "Where should the new ISO-image be saved?"
+msgstr "Yeni ISO imajı nereye kaydedilsin?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:487
+msgid "<b>Audio CD</b>\nBlanking an Audio CD (must be a RW disc) requires a complete blanking"
+msgstr "<b>Ses CD'si</b>\nBir Ses CD'sini boşaltmak (RW disk olmalıdır) tam boşaltma gerektirir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:491
+msgid "NOTE!\nBlanking a DVD or Blu-ray can give issues. The quick way (and sometimes the only way) is to <b>overwrite existing data on the disc</b>. This is set in the burn-option dialog."
+msgstr "NOT!\nBir DVD'yi veya Blu-ray'i boşaltmak sorun çıkarabilir. Hızlı yol (ve bazen tek yol) <b>diskteki var olan verilerin üzerine yazmaktır</b>. Bu, yazma seçenekleri iletişim kutusunda ayarlanır."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:500
+msgid "Type"
+msgstr "Tür"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:501
+msgid "Fast blank - Erase table of context"
+msgstr "Hızlı boşaltma - İçindekiler tablosunu sil"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:502
+msgid "Blank complete - Erase table of context and all data on disc"
+msgstr "Tam boşaltma - İçindekiler tablosunu ve diskteki tüm verileri sil"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:545
+msgid " Burn options"
+msgstr " Yazma seçenekleri"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:550
+msgid "Too many options?\nThe default settings are probably ok"
+msgstr "Çok mu fazla seçenek var?\nVarsayılan ayarlar büyük olasılıkla yeterlidir"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:572
+msgid "Edit burn-command (below) and pre-operations"
+msgstr "Yazma komutunu (aşağıda) ve ön işlemleri düzenle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:574
+msgid "Dummy burn"
+msgstr "Deneme yazma"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:579
+msgid "Allow manual edit"
+msgstr "El ile düzenlemeye izin ver"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:619
+msgid "CPU-priority"
+msgstr "CPU önceliği"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:635
+msgid "Start operation"
+msgstr "İşlemi başlat"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_burn_options:663
+msgid "<b>Burning on-the-fly requires 2 devices.</b>\n\tPlease specify the correct input drive."
+msgstr "<b>Anında yazmak 2 aygıt gerektirir.</b>\n\tLütfen doğru giriş sürücüsünü belirtin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:50
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1425
+msgid "Search"
+msgstr "Ara"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:75
+msgid "Import session(s) from disc"
+msgstr "Oturum(lar)ı diskten içe aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:79
+msgid "Import (play)list"
+msgstr "(Çalma) listesini içe aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:86
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:630
+msgid "Import ISO-image"
+msgstr "ISO imajını içe aktar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:95
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:101
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:105
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:106
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:310
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:336
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:682
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:685
+msgid "Add selection"
+msgstr "Seçimi ekle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:106
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:310
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:336
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:682
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:685
+msgid "right click"
+msgstr "sağ tıklayın"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:109
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:838
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:849
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:877
+msgid "New directory"
+msgstr "Yeni dizin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:113
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:839
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:850
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:906
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:117
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:837
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:851
+msgid "Remove"
+msgstr "Kaldır"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:122
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:123
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:687
+msgid "Add audio files"
+msgstr "Ses dosyaları ekle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:126
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:127
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:688
+msgid "Add videos"
+msgstr "Videolar ekle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:130
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:131
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:689
+msgid "Add images"
+msgstr "Görüntüler ekle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:134
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:135
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:690
+msgid "Add all"
+msgstr "Tümünü ekle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:141
+msgid "Add content of (play)list"
+msgstr "(Çalma) listesinin içeriğini ekle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:148
+msgid "Edit"
+msgstr "Düzenle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:151
+msgid "Data CD/DVD/Blu-ray"
+msgstr "Veri CD/DVD/Blu-ray"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:172
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:216
+msgid "Copy audio CD"
+msgstr "Ses CD'sini kopyala"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:177
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:19
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:20
+msgid "Audio from TOC file"
+msgstr "TOC dosyasından ses"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:178
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:51
+msgid "Audio from CUE file"
+msgstr "CUE dosyasından ses"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:184
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:185
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:345
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:355
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:360
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:371
+msgid "Fixate"
+msgstr "Sonlandır"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:186
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:319
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:340
+msgid "Verify CD quality"
+msgstr "CD kalitesini doğrula"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:187
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:131
+msgid "Convert NRG-image (Nero) to ISO-image"
+msgstr "NRG imajını (Nero) ISO imajına dönüştür"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:191
+msgid "Author files in list to Video-DVD filesystem"
+msgstr "Listedeki dosyaları Video-DVD dosya sistemine hazırla"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:192
+msgid "Author files in list to Video-DVD ISO-image"
+msgstr "Listedeki dosyaları Video-DVD ISO imajına hazırla"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:194
+msgid "Eject disc"
+msgstr "Diski çıkar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:195
+msgid "Load tray"
+msgstr "Tepsiyi yükle"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:196
+msgid "Tools"
+msgstr "Araçlar"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:202
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:125
+msgid "Dependency check"
+msgstr "Bağımlılık denetimi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:203
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:209
+msgid "Burn ISO-image"
+msgstr "ISO imajını yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:214
+msgid "Blank disc"
+msgstr "Diski boşalt"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:224
+msgid "Burn Data"
+msgstr "Veri yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:234
+msgid "Burn Audio"
+msgstr "Ses yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:244
+msgid "Burn Video"
+msgstr "Video yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:263
+msgid "Go to burn options"
+msgstr "Yazma seçeneklerine git"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:273
+msgid "Add data from here... (mouse-click-right)"
+msgstr "Verileri buradan ekle... (fareyle sağ tıklama)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:277
+msgid "Home"
+msgstr "Ana klasör"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:282
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:298
+msgid "Search for filename"
+msgstr "Dosya adı ara"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:322
+msgid "...burn content of this list"
+msgstr "...bu listenin içeriğini yaz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:324
+msgid "name"
+msgstr "ad"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:324
+msgid "size"
+msgstr "boyut"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:334
+msgid "Add item to burn-list. (mouse-click-right)"
+msgstr "Yazma listesine öğe ekle. (fareyle sağ tıklama)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:339
+msgid "Remove item from burn list.\nThis will NOT delete source file."
+msgstr "Öğeyi yazma listesinden kaldır.\nBu, kaynak dosyayı SİLMEZ."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:347
+msgid "Create new directory on the burn disc."
+msgstr "Yazma diskinde yeni dizin oluştur."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:354
+msgid "Rename item on the burn disc. \nThis will NOT change source file."
+msgstr "Yazma diskindeki öğeyi yeniden adlandır. \nBu, kaynak dosyayı DEĞİŞTİRMEZ."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:362
+msgid "Move item UP"
+msgstr "Öğeyi YUKARI taşı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_gui:369
+msgid "Move item DOWN"
+msgstr "Öğeyi AŞAĞI taşı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:6
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:11
+msgid "Select a toc file"
+msgstr "Bir toc dosyası seçin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:11
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:44
+msgid "Not a valid file!"
+msgstr "Geçerli bir dosya değil!"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:21
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:53
+msgid "Continue?"
+msgstr "Devam edilsin mi?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:39
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:44
+msgid "Select a cue file"
+msgstr "Bir cue dosyası seçin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func_toc_cue:52
+msgid "You are about to create a CD using the file"
+msgstr "Şu dosyayı kullanarak bir CD oluşturmak üzeresiniz"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:147
+msgid "Success! New file is"
+msgstr "Başarılı! Yeni dosya:"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:150
+msgid "Operation failed"
+msgstr "İşlem başarısız"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:162
+msgid "Scanning disc ... Please wait"
+msgstr "Disk taranıyor... Lütfen bekleyin"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:173
+msgid "Drive not found"
+msgstr "Sürücü bulunamadı"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:214
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:219
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:224
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:233
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:236
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:250
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:254
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:259
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:266
+msgid "Added"
+msgstr "Eklenen"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:214
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:219
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:224
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:233
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:236
+msgid "Min"
+msgstr "dk"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:229
+msgid "No CD"
+msgstr "CD yok"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:254
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:259
+msgid "read only"
+msgstr "salt okunur"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:286
+msgid "Free"
+msgstr "Boş"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:303
+msgid "images"
+msgstr "görüntü"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:303
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:310
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:312
+msgid "seconds"
+msgstr "saniye"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:320
+msgid "This scans the disc for C2 errors. The reader tries to interpolate these gaps in data, but if there are too many errors, it could give a reading failure. C2 errors can occur because the disc is physically out-of-balance (like a wheel which is out-of-round, or heavier on one side), in which case they may be avoided by reducing the burning speed.\n\n<b>Start scanning disc and evaluate output.</b>"
+msgstr "Bu, diski C2 hataları için tarar. Okuyucu bu veri boşluklarını tahmini değerlerle doldurmaya çalışır, ancak çok fazla hata varsa okuma hatası verebilir. C2 hataları, disk fiziksel olarak dengesiz olduğundan (yuvarlak olmayan ya da bir tarafı daha ağır bir tekerlek gibi) oluşabilir; bu durumda yazma hızını düşürerek önlenebilirler.\n\n<b>Diski taramayı başlat ve çıktıyı değerlendir.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:323
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:364
+msgid "Missing dependency"
+msgstr "Eksik bağımlılık"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:346
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:361
+msgid "It could happend that the burning process burns fine, but halts at the final fixating. The disc is like this not usable. Fixating disc builds data coordinates, so the disc will be readable.\n\n<b>Start fixating disc.</b>"
+msgstr "Yazma işleminin sorunsuz yazıp son sonlandırmada durması olabilir. Disk bu durumda kullanılamaz. Diski sonlandırmak veri koordinatlarını oluşturur, böylece disk okunabilir olur.\n\n<b>Diski sonlandırmayı başlat.</b>"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:395
+msgid "No valid audio-CD inserted."
+msgstr "Geçerli ses CD'si takılı değil."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:427
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:901
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:945
+msgid "Nothing is selected."
+msgstr "Hiçbir şey seçilmedi."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:465
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:493
+msgid "Burning progress"
+msgstr "Yazma ilerlemesi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:465
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:493
+msgid "Emergency STOP"
+msgstr "ACİL DURDUR"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:511
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:712
+msgid "Adding content..."
+msgstr "İçerik ekleniyor..."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:531
+msgid "Reading disc info from"
+msgstr "Disk bilgisi okunuyor:"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:547
+msgid "No info"
+msgstr "Bilgi yok"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:552
+msgid "Blank disc "
+msgstr "Boş disk "
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:571
+msgid "Media size"
+msgstr "Ortam boyutu"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:572
+msgid "Free space"
+msgstr "Boş alan"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:574
+msgid "Md5sum"
+msgstr "Md5sum"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:576
+msgid "Volume label"
+msgstr "Birim etiketi"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:578
+msgid "Preparer"
+msgstr "Hazırlayan"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:580
+msgid "Content of disc"
+msgstr "Disk içeriği"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:593
+msgid "Imports session(s) from"
+msgstr "Oturum(lar) şuradan içe aktarılıyor:"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:626
+msgid "Another ISO-image is already imported."
+msgstr "Başka bir ISO imajı zaten içe aktarılmış."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:649
+msgid "A data-disc contains files (and directories) for\nPCs, mp3-players, Divx-players...\nAdd from the browser/search to the burn list."
+msgstr "Bir veri diski; bilgisayarlar, mp3 oynatıcılar, Divx oynatıcılar...\niçin dosyalar (ve dizinler) içerir.\nGöz atıcıdan/aramadan yazma listesine ekleyin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:652
+msgid "An Audio CD can be used in ordinary CD-players.\nSupported formats are: *.mp3 *.ogg *.wav *.wma ..."
+msgstr "Ses CD'si sıradan CD oynatıcılarda kullanılabilir.\nDesteklenen biçimler: *.mp3 *.ogg *.wav *.wma ..."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:654
+msgid "1. Burn your movies and images, and play it on your TV.\n    Formats: *.avi *.flv *.mpg *.wmv ... *.gif *.jpg *.png ...\n2. Make an image slideshow with background music.\n3. Burn a predefined DVD-video filesystem (video_ts)."
+msgstr "1. Filmlerinizi ve görüntülerinizi yazın, TV'nizde oynatın.\n    Biçimler: *.avi *.flv *.mpg *.wmv ... *.gif *.jpg *.png ...\n2. Arka plan müziğiyle bir görüntü slayt gösterisi hazırlayın.\n3. Önceden tanımlı bir DVD-video dosya sistemi (video_ts) yazın."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:692
+msgid "<b>Nothing to add.</b> Select item in the left pane.\n\nNote! You can also add by mouse right click on item."
+msgstr "<b>Eklenecek bir şey yok.</b> Sol bölmeden bir öğe seçin.\n\nNot! Öğeye fareyle sağ tıklayarak da ekleyebilirsiniz."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:700
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:706
+msgid "<b>Not valid file format.</b> Operation failed."
+msgstr "<b>Geçerli dosya biçimi değil.</b> İşlem başarısız."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:719
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:918
+msgid "Already in burn list"
+msgstr "Zaten yazma listesinde"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:731
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1005
+msgid "Open"
+msgstr "Aç"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:745
+msgid "No (play)list is selected."
+msgstr "Hiçbir (çalma) listesi seçilmedi."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:752
+msgid "The list seems to be a music playlist. Should pBurn prepare it for burning an Audio-CD?"
+msgstr "Liste bir müzik çalma listesine benziyor. pBurn bunu Ses CD'si yazmak için hazırlasın mı?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:758
+msgid "The content of the list is valid for a Video-DVD. Should pBurn prepare it for burning a Video-DVD?"
+msgstr "Listenin içeriği bir Video-DVD için geçerli. pBurn bunu Video-DVD yazmak için hazırlasın mı?"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:763
+msgid "Imports external data"
+msgstr "Harici verileri içe aktarır"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:807
+msgid "Pfilesearch is not installed. Search will not work."
+msgstr "Pfilesearch kurulu değil. Arama çalışmayacak."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:860
+msgid "Pburn can't open files from imported sessions."
+msgstr "Pburn, içe aktarılan oturumlardaki dosyaları açamaz."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:877
+msgid "Create new directory"
+msgstr "Yeni dizin oluştur"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:895
+msgid "Pburn can't rename files from imported sessions."
+msgstr "Pburn, içe aktarılan oturumlardaki dosyaları yeniden adlandıramaz."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:939
+msgid "Pburn can't remove files from imported sessions."
+msgstr "Pburn, içe aktarılan oturumlardaki dosyaları kaldıramaz."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1029
+msgid "Unable to open file."
+msgstr "Dosya açılamıyor."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1147
+msgid "Please insert disc.\nIf disc is already in tray, - Please reload it."
+msgstr "Lütfen diski takın.\nDisk zaten tepsideyse lütfen yeniden yükleyin."
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1163
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1166
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1240
+msgid "Closed disc"
+msgstr "Kapatılmış disk"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1338
+msgid "Temporary storage should not be located inside\n../pburn_symlink_tree/"
+msgstr "Geçici depolama alanı\n../pburn_symlink_tree/ içinde bulunmamalıdır"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1357
+msgid "free"
+msgstr "boş"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1379
+msgid "Show hidden files in browser"
+msgstr "Gizli dosyaları göz atıcıda göster"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1384
+msgid "Show tooltips (restart required)"
+msgstr "Araç ipuçlarını göster (yeniden başlatma gerekir)"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1389
+msgid "Language"
+msgstr "Dil"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1399
+msgid "Theme"
+msgstr "Tema"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1409
+msgid "Sound when burn succeeds"
+msgstr "Yazma başarılı olunca ses çal"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1417
+msgid "Sound when burn fails"
+msgstr "Yazma başarısız olunca ses çal"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1427
+msgid "Search options / MIME settings"
+msgstr "Arama seçenekleri / MIME ayarları"
+
+#: woof-code/rootfs-packages/pburn/usr/local/pburn/func:1430
+msgid "Search paths"
+msgstr "Arama yolları"
+

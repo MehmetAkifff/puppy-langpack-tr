@@ -1,0 +1,309 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:52
+msgid "PupDial is already active."
+msgstr "PupDial zaten etkin."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:61
+msgid "This documentation has 2 chapters:\\n1. Run wvdial\\n2. Configure wvdial"
+msgstr "Bu belgede 2 bölüm vardır:\\n1. wvdial çalıştır\\n2. wvdial yapılandır"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:63
+msgid "R U N   W V D I A L"
+msgstr "W V D I A L   Ç A L I Ş T I R"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:68
+msgid "C O N F I G U R E   W V D I A L"
+msgstr "W V D I A L   Y A P I L A N D I R"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:73
+msgid "PupDial - Internet connection with analog dialup or digital wireless modem (3g)"
+msgstr "PupDial, analog çevirmeli ya da dijital kablosuz (3g) modem ile İnternet bağlantısı"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:82
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:83
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:102
+msgid "Removing firewall. You can reconfigure after successful connection."
+msgstr "Güvenlik duvarı kaldırılıyor. Başarılı bağlantıdan sonra yeniden yapılandırabilirsiniz."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:119
+msgid "PupDial modem Internet dialer"
+msgstr "PupDial modem İnternet çeviricisi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:121
+msgid "Welcome! First, a basic question: do you want to connect to the Internet using an internal fixed modem, or a removable (USB, serial, PCMCIA) modem?"
+msgstr "Hoş geldiniz! Önce temel bir soru: İnternet'e dahili sabit bir modemle mi, yoksa çıkarılabilir (USB, seri, PCMCIA) bir modemle mi bağlanmak istiyorsunuz?"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:122
+msgid "The reason for asking this, is an internal modem will have been detected at bootup, but a 'hotpluggable' external modem may not have have been detected if plugged in after bootup. Also, if you have both, say an internal analog dialup modem, plus a USB modem, PupDial may choose the wrong one -- ticking or unticking the checkbox here will avoid that confusion..."
+msgstr "Bunu sormamızın nedeni, dahili modemin açılışta algılanmış olması, ancak sonradan takılan 'sıcak takılabilir' bir harici modemin algılanmamış olabilmesidir. Ayrıca hem dahili bir analog çevirmeli modeminiz hem de bir USB modeminiz varsa PupDial yanlış olanı seçebilir. Buradaki kutuyu işaretlemek ya da işaretini kaldırmak bu karışıklığı önler..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:123
+msgid "Tick checkbox if external modem"
+msgstr "Harici modem ise kutuyu işaretleyin"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:218
+msgid "PupDial: modem changed"
+msgstr "PupDial: modem değişti"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:218
+#, sh-format
+msgid "It seems that the modem has changed.\\nIt was '${wvMODEM}', it is now '${newMODEM}'."
+msgstr "Modem değişmiş gibi görünüyor.\\nÖnceki '${wvMODEM}' idi, şimdi '${newMODEM}'."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:218
+msgid "UPDATE"
+msgstr "GÜNCELLE"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:218
+#, sh-format
+msgid "Do you want to update PupDial? (Recommended)"
+msgstr "PupDial'ı güncellemek istiyor musunuz? (Önerilir)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+msgid "PupDial: modem found"
+msgstr "PupDial: modem bulundu"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+#, sh-format
+msgid "It seems that you have a modem, at port ${MYDEVM}"
+msgstr "${MYDEVM} bağlantı noktasında bir modeminiz var gibi görünüyor"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+msgid "TEST"
+msgstr "TEST"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+msgid "However, it is recommended that you now click the 'TEST' button to test that it is working."
+msgstr "Ancak çalıştığını denemek için şimdi 'TEST' düğmesine tıklamanız önerilir."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+msgid "Note 1: The test will also optionally probe for what is called an 'initialization string'."
+msgstr "Not 1: Test, isteğe bağlı olarak 'başlatma dizesi' denen şeyi de arar."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+msgid "If you are running PupDial for the first time or have changed modems, you will definitely need to click the 'TEST' button and obtain an initialization string."
+msgstr "PupDial'ı ilk kez çalıştırıyorsanız ya da modemi değiştirdiyseniz kesinlikle 'TEST' düğmesine tıklayıp bir başlatma dizesi almanız gerekir."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+#, sh-format
+msgid "Note 2: If you think that ${MYDEVM} might be the wrong modem, click the 'No' button.  The main PupDial GUI has a 'Choose modem' button that will enable you to test alternative modem interfaces."
+msgstr "Not 2: ${MYDEVM} aygıtının yanlış modem olabileceğini düşünüyorsanız 'Hayır' düğmesine tıklayın.  Ana PupDial arayüzünde, alternatif modem arayüzlerini denemenizi sağlayan bir 'Modem seç' düğmesi vardır."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:229
+#, sh-format
+msgid "Recommend click 'TEST' to probe the modem."
+msgstr "Modemi yoklamak için 'TEST' düğmesine tıklamanız önerilir."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:237
+msgid "Reading modem configuration file..."
+msgstr "Modem yapılandırma dosyası okunuyor..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:247
+msgid "No modem detected! You cannot dialout!"
+msgstr "Modem algılanmadı! Arama yapamazsınız!"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:293
+msgid "Modem detected! Device interface:"
+msgstr "Modem algılandı! Aygıt arayüzü:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:294
+msgid "Selected modem device interface:"
+msgstr "Seçilen modem aygıt arayüzü:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:307
+msgid "Welcome to PupDial, written by Barry Kauler, with\ncontributions from Richard Erwin, for Puppy Linux.\n\nThere is a configuration file, /etc/wvdial.conf, that is read by\nPupDial, and changes made to any of the above boxes will be saved\nto wvdial.conf when you click the 'Exit' or 'Connect' buttons.\nNote, you can also manually edit wvdial.conf with a text editor.\n\nIf you are using PupDial for the first time, it is recommended that\nyou click the help buttons, in particular the 'Modem setup' button."
+msgstr "Puppy Linux için Barry Kauler tarafından yazılan ve\nRichard Erwin'in katkılarıyla geliştirilen PupDial'a hoş geldiniz.\n\nPupDial tarafından okunan bir yapılandırma dosyası vardır, /etc/wvdial.conf.\nYukarıdaki kutularda yaptığınız değişiklikler, 'Çıkış' ya da 'Bağlan'\ndüğmelerine tıkladığınızda wvdial.conf dosyasına kaydedilir.\nNot: wvdial.conf dosyasını bir metin düzenleyiciyle elle de düzenleyebilirsiniz.\n\nPupDial'ı ilk kez kullanıyorsanız yardım düğmelerine, özellikle de\n'Modem kurulumu' düğmesine tıklamanız önerilir."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:320
+msgid "Welcome to PupDial, written by Barry Kauler, with\ncontributions from Richard Erwin, for Puppy Linux.\n\nA MODEM WAS NOT AUTOMATICALLY DETECTED, SO YOU\nNEED TO CLICK THE 'Choose modem' BUTTON. DO THIS NOW!"
+msgstr "Puppy Linux için Barry Kauler tarafından yazılan ve\nRichard Erwin'in katkılarıyla geliştirilen PupDial'a hoş geldiniz.\n\nBİR MODEM OTOMATİK OLARAK ALGILANAMADI, BU YÜZDEN\n'Modem seç' DÜĞMESİNE TIKLAMANIZ GEREKİYOR. ŞİMDİ YAPIN!"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:410
+msgid "Choose modem"
+msgstr "Modem seç"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:415
+msgid "Carrier check"
+msgstr "Taşıyıcı denetimi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:420
+msgid "Dialtone check"
+msgstr "Çevir sesi denetimi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:425
+msgid "Busy check"
+msgstr "Meşgul denetimi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:432
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:439
+msgid "String for modem initialisation"
+msgstr "Modem başlatma dizesi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:433
+msgid "Initialisation string 2"
+msgstr "Başlatma dizesi 2"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:440
+msgid "Initialisation string 3"
+msgstr "Başlatma dizesi 3"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:448
+msgid "Max speed"
+msgstr "En yüksek hız"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:455
+msgid "SIM PIN (if required)"
+msgstr "SIM PIN (gerekiyorsa)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:467
+msgid "Modem Internet dialer"
+msgstr "Modem İnternet çeviricisi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:469
+msgid "Connect to internet with a analog dialup or digital wireless (3g) modem"
+msgstr "Analog çevirmeli ya da dijital kablosuz (3g) modemle İnternet'e bağlanın"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:470
+msgid "Modem setup"
+msgstr "Modem kurulumu"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:474
+msgid "Account 1|Account2"
+msgstr "Hesap 1|Hesap 2"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:476
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:542
+msgid "Connect to the Internet"
+msgstr "İnternet'e bağlan"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:477
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:543
+msgid "Connect"
+msgstr "Bağlan"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:486
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:488
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:552
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:554
+msgid "Enter the Phone or Access Number here"
+msgstr "Telefon veya erişim numarasını buraya girin"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:486
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:552
+msgid "Phone number"
+msgstr "Telefon numarası"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:494
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:560
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:504
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:506
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:570
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:572
+msgid "Only for 3G or cell/mobile phone connections"
+msgstr "Yalnızca 3G veya hücresel/mobil telefon bağlantıları için"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:504
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:570
+msgid "Wireless:   APN:"
+msgstr "Kablosuz:   APN:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:512
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:514
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:578
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:580
+msgid "Enter your password here"
+msgstr "Parolanızı buraya girin"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:512
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:578
+msgid "Password"
+msgstr "Parola"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:521
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:587
+msgid "Recommended to check this box if using a 3G modem"
+msgstr "3G modem kullanıyorsanız bu kutuyu işaretlemeniz önerilir"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:524
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:590
+msgid "Stupid mode"
+msgstr "Aptal kip"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:529
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:595
+msgid "Make sure this box is checked to attempt auto reconnection"
+msgstr "Otomatik yeniden bağlanmayı denemek için bu kutunun işaretli olduğundan emin olun"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:532
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:598
+msgid "Auto Reconnect"
+msgstr "Otomatik Yeniden Bağlan"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:619
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:625
+msgid "Disconnect from the internet"
+msgstr "İnternet bağlantısını kes"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:633
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:778
+msgid "To force only 2G or 3G, uncomment the Init4 line and append 0 (2G) or 2 (3G), and substitute your operator's name for MYOPS."
+msgstr "Yalnızca 2G veya 3G'yi zorlamak için Init4 satırının yorumunu kaldırın, sonuna 0 (2G) ya da 2 (3G) ekleyin ve MYOPS yerine operatörünüzün adını yazın."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:780
+msgid "Init6-Init9 lines are available for user purposes; the commented examples can be used as described:"
+msgstr "Init6-Init9 satırları kullanıcı amaçları için ayrılmıştır, yorum satırı olan örnekler anlatıldığı gibi kullanılabilir:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:781
+msgid "To force the 3G quality of service level, uncomment the Init6/Init7 line pair and set value two places each, for 384k/144k/64k, omitting the \\\"k\\\" (e.g., =1,4,64,384,64,384)."
+msgstr "3G hizmet kalitesi düzeyini zorlamak için Init6/Init7 satır çiftinin yorumunu kaldırın ve her birinde iki yere 384k/144k/64k değerini, \\\"k\\\" harfini yazmadan girin (örn. =1,4,64,384,64,384)."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:782
+msgid "To list all the APNs stored in the modem, uncomment the Init8 line; check the Connection status log for lines beginning with +CGDCONT:."
+msgstr "Modemde saklanan tüm APN'leri listelemek için Init8 satırının yorumunu kaldırın. Bağlantı durumu günlüğünde +CGDCONT: ile başlayan satırlara bakın."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:783
+msgid "To list the operator identifier stored in the modem, uncomment the Init9 line; check the Connection status log for a line beginning with +COPS:"
+msgstr "Modemde saklanan operatör tanımlayıcısını listelemek için Init9 satırının yorumunu kaldırın. Bağlantı durumu günlüğünde şu ile başlayan satıra bakın: +COPS:"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:851
+msgid "NOTICE: If the log shows a failure to connect, please click left button."
+msgstr "BİLDİRİM: Günlük bağlanma hatası gösteriyorsa lütfen sol düğmeye tıklayın."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:851
+msgid "PupDial: WvDial connection log"
+msgstr "PupDial: WvDial bağlantı günlüğü"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:851
+msgid "DISCONNECT or stop trying"
+msgstr "BAĞLANTIYI KES ya da denemeyi bırak"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/pupdial:851
+msgid "CLOSE window but stay online"
+msgstr "Pencereyi KAPAT ama çevrimiçi kal"
+

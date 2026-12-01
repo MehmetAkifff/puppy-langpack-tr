@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:78
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:91
+msgid "Auto-launch 'handler' when media plugged in"
+msgstr "Ortam takıldığında 'işleyici' otomatik başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:85
+msgid "ROX Icons"
+msgstr "ROX Simgeleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:86
+msgid "Drive icons on desktop"
+msgstr "Masaüstünde sürücü simgeleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:88
+msgid "Normally you have to click on a drive icon to run the 'handler' but this checkbox makes the 'handler' run as soon as a media is plugged in. It shows a dialog."
+msgstr "Normalde 'işleyiciyi' çalıştırmak için bir sürücü simgesine tıklamanız gerekir, ancak bu onay kutusu bir ortam takılır takılmaz 'işleyicinin' çalışmasını sağlar. Bir pencere gösterir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:98
+msgid "Linux does not support hotplug detection when a floppy disk is inserted or removed. Please run <b>pmount</b>, if /sys/block/fd0 exists, it will be in the list. However the floppy disk might not be inserted, or even the actual floppy drive might not exist.. the BIOS is to blame."
+msgstr "Linux, disket takıldığında ya da çıkarıldığında çalışırken takma algılamasını desteklemez. Lütfen <b>pmount</b> programını çalıştırın, /sys/block/fd0 varsa listede olacaktır. Ancak disket takılı olmayabilir, hatta gerçek disket sürücüsü bile bulunmayabilir.. suç BIOS'tadır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:105
+msgid "Show desktop icons for each DRIVE"
+msgstr "Her SÜRÜCÜ için masaüstü simgeleri göster"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:123
+msgid "Show desktop icons for each PARTITION"
+msgstr "Her BÖLÜM için masaüstü simgeleri göster"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:131
+msgid "Show labels for each PARTITION"
+msgstr "Her BÖLÜM için etiketleri göster"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:136
+msgid "Refresh / Realign existing icons"
+msgstr "Mevcut simgeleri yenile / yeniden hizala"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:144
+msgid "Placement: "
+msgstr "Yerleşim: "
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:156
+msgid "Start gap: "
+msgstr "Başlangıç boşluğu: "
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:163
+msgid "Edge gap: "
+msgstr "Kenar boşluğu: "
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:170
+msgid "Spacing: "
+msgstr "Aralık: "
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:196
+msgid "Puppy Event Manager"
+msgstr "Puppy Olay Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:198
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:198
+msgid "Save Session"
+msgstr "Oturumu Kaydet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:198
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:268
+msgid "Power"
+msgstr "Güç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:200
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:204
+msgid "Activate Puppy Event Manager"
+msgstr "Puppy Olay Yöneticisini Etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:201
+msgid "The 'pup_event' Puppy Event Manager runs in the background and handles hotplugging of drives, including the desktop drive icons. This also includes automatic module and firmware loading if new hardware is detected. However, turn it all off, and Puppy will revert to the same behaviour as versions prior to 4.x, in which there is no hotplug support. This reduces resource usage, so try unticking these on very old slow PCs. Pmount can still be run manually to mount and unmount partitions."
+msgstr "'pup_event' Puppy Olay Yöneticisi arka planda çalışır ve masaüstü sürücü simgeleri dahil, sürücülerin çalışırken takılmasını yönetir. Bu, yeni donanım algılandığında modüllerin ve aygıt yazılımının otomatik yüklenmesini de kapsar. Ancak hepsini kapatırsanız Puppy, çalışırken takma desteğinin bulunmadığı 4.x öncesi sürümlerdeki davranışa geri döner. Bu, kaynak kullanımını azaltır, bu nedenle çok eski ve yavaş bilgisayarlarda bu kutuların işaretini kaldırmayı deneyin. Pmount, bölümleri bağlamak ve bağlantısını kesmek için yine elle çalıştırılabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:214
+msgid "Activate desktop hotplug support"
+msgstr "Masaüstü çalışırken takma desteğini etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:223
+msgid "Periodic save from RAM"
+msgstr "RAM'den düzenli kayıt"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:225
+msgid "If a pupsave is loaded and you are booting from a usb flash drive or with the boot param pmedia=usbflash, you should be in PUPMODE 13. Currently running in PUPMODE="
+msgstr "Bir kayıt dosyası yüklüyse ve bir USB bellekten ya da pmedia=usbflash önyükleme parametresiyle açıyorsanız, PUPMODE 13 kipinde olmalısınız. Şu anda çalışan PUPMODE="
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:226
+msgid "If it is  13, then Puppy is doing everything in RAM -- this is done in the case of Flash memory to make it last longer. There should be a 'save' icon on the desktop, optionally a save can occur at shutdown. You can also specify a periodic save here."
+msgstr "13 ise Puppy her şeyi RAM'de yapıyordur. Bu, Flash belleğin ömrünü uzatmak için yapılır. Masaüstünde bir 'kaydet' simgesi bulunmalıdır, isteğe bağlı olarak kapatırken de kayıt yapılabilir. Burada düzenli bir kayıt da belirleyebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:226
+msgid "Note!"
+msgstr "Not!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:226
+msgid "PUPMODE=77 (multisession DVD) excluded, only manual save with desktop icon and at shutdown."
+msgstr "PUPMODE=77 (çok oturumlu DVD) hariçtir, yalnızca masaüstü simgesiyle ve kapatırken elle kayıt yapılabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:230
+msgid "Save interval (0=never)"
+msgstr "Kayıt aralığı (0=asla)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:236
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:279
+msgid "minutes"
+msgstr "dakika"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:245
+msgid "Ask at shutdown whether to save session or not.\n(if unticked or save interval > 0, session will be saved automatically)"
+msgstr "Kapatırken oturumun kaydedilip kaydedilmeyeceğini sor.\n(işaretli değilse ya da kayıt aralığı > 0 ise oturum otomatik kaydedilir)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:253
+msgid "Show Tray Icon"
+msgstr "Tepsi Simgesini Göster"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:256
+msgid "Save RAM to pupsave NOW"
+msgstr "RAM'i şimdi kayıt dosyasına kaydet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:270
+msgid "The system is able to power-off your computer after a period of mouse inactivity. This will occur if the mouse cursor has not been moved for the designated interval."
+msgstr "Sistem, fare belirli bir süre kullanılmadığında bilgisayarınızı kapatabilir. Bu, fare imleci belirlenen aralık boyunca hareket ettirilmediyse gerçekleşir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:273
+msgid "Inactivity interval (0=never)"
+msgstr "Etkinlik dışı kalma aralığı (0=asla)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:291
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/eventmanager:296
+msgid "Ok"
+msgstr "Tamam"
+

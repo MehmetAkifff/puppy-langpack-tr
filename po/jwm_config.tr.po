@@ -1,0 +1,1175 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:170
+msgid "Time planner"
+msgstr "Zaman planlayıcı"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:178
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_clock:9
+msgid "Set time and date"
+msgstr "Saat ve tarihi ayarla"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:186
+msgid "Clock format (tray)"
+msgstr "Saat biçimi (görev çubuğu)"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:195
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_clock:11
+msgid "Set timezone"
+msgstr "Saat dilimini ayarla"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:203
+msgid "Syncronize time with server"
+msgstr "Saati sunucuyla eşitle"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:212
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_clock:15
+msgid "Time tools"
+msgstr "Zaman araçları"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/timebar:220
+msgid "Task scheduler"
+msgstr "Görev zamanlayıcı"
+
+#: woof-code/rootfs-packages/jwm_config/usr/sbin/pnote:22
+msgid "My notes"
+msgstr "Notlarım"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_bookmarks:62
+msgid "Edit Bookmarks"
+msgstr "Yer İmlerini Düzenle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/jwm_restart:38
+msgid "The window manager reports that something is wrong with your latest settings, and will roll back to the last backup."
+msgstr "Pencere yöneticisi son ayarlarınızda bir sorun olduğunu bildiriyor ve son yedeğe geri dönecek."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:41
+msgid "Not a valid internet adress."
+msgstr "Geçerli bir internet adresi değil."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:49
+msgid "Not a directory."
+msgstr "Bir dizin değil."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:57
+msgid "Not a file."
+msgstr "Bir dosya değil."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:74
+msgid "bookmark."
+msgstr "yer imi."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:74
+msgid "This bookmark is grabbed from the filebrowsing tools. If you remove this bookmark, it will also be removed from the filebrowser."
+msgstr "Bu yer imi dosya gezinme araçlarından alınmıştır. Bu yer imini kaldırırsanız dosya gezgininden de kaldırılır."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:74
+msgid "Do you really want to remove this bookmark?"
+msgstr "Bu yer imini gerçekten kaldırmak istiyor musunuz?"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:98
+msgid "Rebuilding menus..."
+msgstr "Menüler yeniden oluşturuluyor..."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:109
+msgid "JWM menu manager"
+msgstr "JWM menü yöneticisi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:111
+msgid "Menu manager"
+msgstr "Menü yöneticisi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:111
+msgid "You can drag files and directory from the filebrowser to the bookmark fields."
+msgstr "Dosya ve dizinleri dosya gezgininden yer imi alanlarına sürükleyebilirsiniz."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:112
+msgid "Main"
+msgstr "Ana"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:112
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:144
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:264
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1299
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1303
+msgid "Bookmarks"
+msgstr "Yer İmleri"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:115
+msgid "Add/remove apps from the main menu"
+msgstr "Ana menüye uygulama ekle/kaldır"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:122
+msgid "Activate menu by mouseclick"
+msgstr "Menüyü fare tıklamasıyla etkinleştir"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:129
+msgid "Menu graphical theming"
+msgstr "Menü grafik temalandırması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:136
+msgid "Menu height (each menuitem in pixels)"
+msgstr "Menü yüksekliği (her menü öğesi için piksel)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:150
+msgid "Add internet adress"
+msgstr "İnternet adresi ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:169
+msgid "Add file"
+msgstr "Dosya ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:193
+msgid "Add directory"
+msgstr "Dizin ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:217
+msgid "Add program"
+msgstr "Program ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:265
+msgid "Do not show full path of file / directory in the Bookmarks menu"
+msgstr "Yer İmleri menüsünde dosya / dizinin tam yolunu gösterme"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:266
+msgid "Strip paths"
+msgstr "Yolları kısalt"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:274
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/corner:118
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:974
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:307
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:422
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:272
+msgid "Apply"
+msgstr "Uygula"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu:281
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:172
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/corner:123
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:628
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:9
+msgid "Home"
+msgstr "Ev"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:10
+msgid "System"
+msgstr "Sistem"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:11
+msgid "Network"
+msgstr "Ağ"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:12
+msgid "Downloads"
+msgstr "İndirilenler"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:14
+msgid "Drives"
+msgstr "Sürücüler"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:15
+msgid "Recently used"
+msgstr "Son kullanılanlar"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:17
+msgid "Web"
+msgstr "Web"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_places:18
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:905
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:908
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:616
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:15
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window_buttons:9
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:10
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:19
+msgid "You are currently NOT running the JWM window manager, and settings here will not work until JWM is active."
+msgstr "Şu anda JWM pencere yöneticisini ÇALIŞTIRMIYORSUNUZ ve JWM etkin olana kadar buradaki ayarlar çalışmaz."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:144
+msgid "JWM Theme Switcher"
+msgstr "JWM Tema Değiştirici"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:146
+msgid "JWM is the window manager, handling window borders, desktop menu and tray (taskbar) appearance. This utility colorize these."
+msgstr "JWM, pencere kenarlıklarını, masaüstü menüsünü ve görev çubuğunun görünümünü yöneten pencere yöneticisidir. Bu yardımcı program bunları renklendirir."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:155
+msgid "More themes"
+msgstr "Daha Fazla Tema"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:160
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window_buttons:110
+msgid "Global theming"
+msgstr "Genel Temalandırma"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/theme_switcher:166
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/corner:113
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:843
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:301
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:416
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:622
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/corner:56
+msgid "JWM Corner Activation"
+msgstr "JWM Köşe Etkinleştirme"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/corner:58
+msgid "Configure what happens when you move the mouse-pointer into one of the desktop corners. Edit the command for the corners you want to activate."
+msgstr "Fare imlecini masaüstü köşelerinden birine götürdüğünüzde ne olacağını yapılandırın. Etkinleştirmek istediğiniz köşelerin komutunu düzenleyin."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/corner:60
+msgid "Corner-commands"
+msgstr "Köşe komutları"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_mouseaction:9
+msgid "Activate mouse-action"
+msgstr "Fare eylemini etkinleştir"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:10
+msgid "Loading JWM Tray configuration..."
+msgstr "JWM Görev Çubuğu yapılandırması yükleniyor..."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:137
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:156
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:139
+msgid "Save tray setup"
+msgstr "Görev çubuğu kurulumunu kaydet"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:140
+msgid "Note!\nThis will save the last APPLIED tray setup."
+msgstr "Not!\nBu, en son UYGULANAN görev çubuğu kurulumunu kaydeder."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:144
+msgid "Name"
+msgstr "Ad"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:170
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:173
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:187
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:189
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:223
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:275
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:280
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:284
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:615
+msgid "JWM tray"
+msgstr "JWM görev çubuğu"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:170
+msgid "No name defined"
+msgstr "Ad tanımlanmadı"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:173
+msgid "Template already exist"
+msgstr "Şablon zaten var"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:173
+msgid "Do you want to overwrite it?"
+msgstr "Üzerine yazmak istiyor musunuz?"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:181
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:457
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:830
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1664
+msgid "Current tray preset"
+msgstr "Geçerli görev çubuğu ön ayarı"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:187
+msgid "Nothing to delete"
+msgstr "Silinecek bir şey yok"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:189
+msgid "Do you really want to delete the Tray template"
+msgstr "Görev çubuğu şablonunu gerçekten silmek istiyor musunuz"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:206
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:445
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1270
+msgid "Always visible"
+msgstr "Her zaman görünür"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:210
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:443
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1271
+msgid "Hidden when not in use"
+msgstr "Kullanılmadığında gizli"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:214
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:441
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1272
+msgid "Visible behind running apps"
+msgstr "Çalışan uygulamaların arkasında görünür"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:218
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:274
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:439
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1273
+msgid "Hybrid: Visible behind, hidden above"
+msgstr "Karma: Arkada görünür, üstte gizli"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:223
+msgid "<b>Can't set visibility</b>. You can not set visibility to Hybrid as long as the tray contains a dock area."
+msgstr "<b>Görünürlük ayarlanamıyor</b>. Görev çubuğu bir Dock alanı içerdiği sürece görünürlüğü Karma olarak ayarlayamazsınız."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:258
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:464
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1314
+msgid "Menu"
+msgstr "Menü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:261
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1298
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1302
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1591
+msgid "Applications"
+msgstr "Uygulamalar"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:267
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1300
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1304
+msgid "Places"
+msgstr "Yerler"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:275
+msgid "<b>Can't add Dock</b>. It is not possible to include a dock area as long as tray visibility is set to 'Hybrid'"
+msgstr "<b>Dock eklenemiyor</b>. Görev çubuğu görünürlüğü 'Karma' olarak ayarlıyken bir Dock alanı eklemek mümkün değildir"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:280
+msgid "<b>Can't add Dock</b>. There can only be one dock area, and it is present in another tray in current preset."
+msgstr "<b>Dock eklenemiyor</b>. Yalnızca bir Dock alanı olabilir ve o, geçerli ön ayardaki başka bir görev çubuğunda bulunuyor."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:284
+msgid "<b>Can't add Dock</b>. There can only be one dock area. Already in current tray."
+msgstr "<b>Dock eklenemiyor</b>. Yalnızca bir Dock alanı olabilir. Geçerli görev çubuğunda zaten var."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:288
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:488
+msgid "Dock"
+msgstr "Dock"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:292
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:451
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1442
+msgid "Iconify"
+msgstr "Simge durumuna küçült"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:293
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:452
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1443
+msgid "Fixed width"
+msgstr "Sabit genişlik"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:298
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:300
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:480
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1021
+msgid "Tasklist"
+msgstr "Görev listesi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:304
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:501
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1045
+msgid "Spacer"
+msgstr "Boşluk"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:308
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1539
+msgid "Clock tools"
+msgstr "Saat araçları"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:310
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1538
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:148
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:158
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:168
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:184
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:200
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:443
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:452
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:461
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:473
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:486
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:552
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:565
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:578
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:592
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:606
+msgid "Clock menu"
+msgstr "Saat menüsü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:312
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:359
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:360
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1544
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1577
+msgid "Show desktop"
+msgstr "Masaüstünü göster"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:319
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1529
+msgid "full date and time"
+msgstr "tam tarih ve saat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:323
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1527
+msgid "day"
+msgstr "gün"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:325
+msgid "date/month"
+msgstr "tarih/ay"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:329
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1527
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1528
+msgid "date"
+msgstr "tarih"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:330
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1527
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1528
+msgid "month"
+msgstr "ay"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:342
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:344
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:496
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1037
+msgid "Clock"
+msgstr "Saat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:355
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:484
+msgid "Pager"
+msgstr "Masaüstü değiştirici"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:360
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:363
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:366
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:369
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:372
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:375
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:378
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:383
+msgid "Button:"
+msgstr "Düğme:"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:362
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:363
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1578
+msgid "Lock screen"
+msgstr "Ekranı kilitle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:365
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:366
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1579
+msgid "Puppy Help"
+msgstr "Puppy Yardım"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:368
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1580
+msgid "Leave"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:369
+msgid "Leave Puppy"
+msgstr "Puppy'den Çık"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:371
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1581
+msgid "Shutdown NOW"
+msgstr "Şimdi kapat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:372
+msgid "Power OFF computer"
+msgstr "Bilgisayarı kapat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:374
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1582
+msgid "Reboot NOW"
+msgstr "Şimdi yeniden başlat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:375
+msgid "Reboot computer"
+msgstr "Bilgisayarı yeniden başlat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:377
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:378
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1583
+msgid "Edit tray"
+msgstr "Görev çubuğunu düzenle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:383
+msgid "Puppy global theme"
+msgstr "Puppy genel teması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:402
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:468
+msgid "Button"
+msgstr "Düğme"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:408
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:492
+msgid "Swallow"
+msgstr "Gömme"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:453
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1444
+msgid "Variable width"
+msgstr "Değişken genişlik"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:615
+msgid "Can't (re)move header line(s)"
+msgstr "Başlık satırları taşınamaz ya da kaldırılamaz"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:643
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:652
+msgid "Remove (mouse mid-click)"
+msgstr "Kaldır (fare orta tuşuyla tıklayın)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:666
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:675
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:901
+msgid "Open copy in text editor"
+msgstr "Kopyayı metin düzenleyicide aç"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:730
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:867
+msgid "Tray-configuration"
+msgstr "Görev çubuğu yapılandırması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:737
+msgid "Apply changes by pressing ENTER"
+msgstr "Değişiklikleri uygulamak için ENTER'a basın"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:822
+msgid "Tray presets"
+msgstr "Görev çubuğu ön ayarları"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:824
+msgid "Manage tray presets "
+msgstr "Görev çubuğu ön ayarlarını yönet "
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:825
+msgid "Presets contains configuration for one tray or a set of trays. You can save your tray setup for later use. The presets are stored in"
+msgstr "Ön ayarlar bir görev çubuğunun ya da bir görev çubuğu kümesinin yapılandırmasını içerir. Görev çubuğu kurulumunuzu daha sonra kullanmak üzere kaydedebilirsiniz. Ön ayarlar şurada saklanır:"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:849
+msgid "Delete"
+msgstr "Sil"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:856
+msgid "Load"
+msgstr "Yükle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:872
+msgid "Open preset"
+msgstr "Ön ayarı aç"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:876
+msgid "Save preset"
+msgstr "Ön ayarı kaydet"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:880
+msgid "Delete preset"
+msgstr "Ön ayarı sil"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:885
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window_buttons:121
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:267
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:888
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:891
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:892
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1134
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1136
+msgid "Delete tray"
+msgstr "Görev çubuğunu sil"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:892
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1136
+msgid "Do you want to delete this tray?"
+msgstr "Bu görev çubuğunu silmek istiyor musunuz?"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:900
+msgid "Tray color theming"
+msgstr "Görev çubuğu renk temalandırması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:902
+msgid "Tray"
+msgstr "Görev çubuğu"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:906
+msgid "JWM tray configuration"
+msgstr "JWM görev çubuğu yapılandırması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:915
+msgid "Setup Tray 1"
+msgstr "Görev Çubuğu 1'i Kur"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:929
+msgid "Setup Tray 2"
+msgstr "Görev Çubuğu 2'yi Kur"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:943
+msgid "Setup Tray 3"
+msgstr "Görev Çubuğu 3'ü Kur"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:957
+msgid "Setup Tray 4"
+msgstr "Görev Çubuğu 4'ü Kur"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:991
+msgid "Placement"
+msgstr "Yerleşim"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:999
+msgid "Menus"
+msgstr "Menüler"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1006
+msgid "Buttons"
+msgstr "Düğmeler"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1014
+msgid "Desktops"
+msgstr "Masaüstleri"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1028
+msgid "Apps"
+msgstr "Uygulamalar"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1068
+msgid "Nothing will be stored or activated until you press the <b>Apply</b> button."
+msgstr "<b>Uygula</b> düğmesine basana kadar hiçbir şey kaydedilmeyecek ya da etkinleştirilmeyecektir."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1219
+msgid "Direction of the tray"
+msgstr "Görev çubuğunun yönü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1222
+msgid "Horizontal Tray"
+msgstr "Yatay Görev Çubuğu"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1233
+msgid "Vertical Tray"
+msgstr "Dikey Görev Çubuğu"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1242
+msgid "Height (px)"
+msgstr "Yükseklik (px)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1254
+msgid "Width (px)"
+msgstr "Genişlik (px)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1266
+msgid "Visibility"
+msgstr "Görünürlük"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1292
+msgid "Add menu-button. Both icon and label are optional, but you have to include at least one of them."
+msgstr "Menü düğmesi ekle. Simge ve etiket isteğe bağlıdır, ancak en az birini eklemelisiniz."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1295
+msgid "Menu type"
+msgstr "Menü türü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1310
+msgid "Label"
+msgstr "Etiket"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1320
+msgid "Include icon"
+msgstr "Simge ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1344
+msgid "Add menu"
+msgstr "Menü ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1363
+msgid "Generally, running tray-apps place themself in the Dock area. Only one Dock area is supported."
+msgstr "Genel olarak, çalışan görev çubuğu uygulamaları kendilerini Dock alanına yerleştirir. Yalnızca tek bir Dock alanı desteklenir."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1367
+msgid "Add Dock area"
+msgstr "Dock alanı ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1376
+msgid "In addition to docked apps, you can define specific apps to appear (swallowed) in the tray. Choose from the list or edit to swallow app (few apps allow swallowing)."
+msgstr "Dock'a yerleştirilen uygulamalara ek olarak, görev çubuğunda belirli uygulamaların görünmesini (gömülmesini) tanımlayabilirsiniz. Listeden seçin ya da uygulamayı gömmek için düzenleyin (yalnızca birkaç uygulama gömülmeye izin verir)."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1381
+msgid "Command"
+msgstr "Komut"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1393
+msgid "Height (optional)"
+msgstr "Yükseklik (isteğe bağlı)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1402
+msgid "Width (optional)"
+msgstr "Genişlik (isteğe bağlı)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1413
+msgid "Swallow app"
+msgstr "Uygulamayı göm"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1434
+msgid "Show running programs in tray.\nNOTE! The tasklist makes the tray stretch horizontaly."
+msgstr "Çalışan programları görev çubuğunda göster.\nNOT! Görev listesi görev çubuğunu yatay olarak uzatır."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1438
+msgid "How programs show up in tray"
+msgstr "Programlar görev çubuğunda nasıl görünür"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1450
+msgid "Set Tasklist"
+msgstr "Görev Listesini Ayarla"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1469
+msgid "Define how many virtual desktops to show."
+msgstr "Gösterilecek sanal masaüstü sayısını tanımlayın."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1474
+msgid "Rows"
+msgstr "Satırlar"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1484
+msgid "Columns"
+msgstr "Sütunlar"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1495
+msgid "Add / update"
+msgstr "Ekle / güncelle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1514
+msgid "The clock font/color is set by the graphical theme."
+msgstr "Saat yazı tipi/rengi grafik temayla belirlenir."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1517
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_clock:10
+msgid "Clock format"
+msgstr "Saat biçimi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1535
+msgid "Press-action"
+msgstr "Basma eylemi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1553
+msgid "Add / update clock"
+msgstr "Saat ekle / güncelle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1572
+msgid "Click to add button"
+msgstr "Düğme eklemek için tıklayın"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1574
+msgid "Functions"
+msgstr "İşlevler"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1625
+msgid "Set the height/width to 0, and the spacer will fill."
+msgstr "Yüksekliği/genişliği 0 yapın, boşluk alanı dolduracaktır."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1628
+msgid "Width"
+msgstr "Genişlik"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1638
+msgid "Add empty gap"
+msgstr "Boş aralık ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1659
+msgid "Tray setup (left/top to right/bottom)"
+msgstr "Görev çubuğu kurulumu (soldan/üstten sağa/alta)"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1659
+msgid "jwmrc syntax"
+msgstr "jwmrc sözdizimi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/tray:1663
+msgid "Mouse middle-click to remove item from list     ---     Drag'n drop to move item up/down"
+msgstr "Öğeyi listeden kaldırmak için fare orta tuşuyla tıklayın     ---     Öğeyi yukarı/aşağı taşımak için sürükleyip bırakın"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window_buttons:82
+msgid "The window buttons can be themed to your liking."
+msgstr "Pencere düğmeleri beğeninize göre temalandırılabilir."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window_buttons:82
+msgid "If you want to build your own buttons, see"
+msgstr "Kendi düğmelerinizi oluşturmak istiyorsanız şuraya bakın:"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window_buttons:116
+msgid "Clear"
+msgstr "Temizle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:65
+msgid "Those characters are not allowed within <b>key</b> field: | >"
+msgstr "Şu karakterlere <b>tuş</b> alanında izin verilmez: | >"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:82
+msgid "<b>Key</b> field can not be empty!"
+msgstr "<b>Tuş</b> alanı boş olamaz!"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:94
+msgid "Shortcut already exists!"
+msgstr "Kısayol zaten var!"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:131
+msgid "Delete JWM shortcut"
+msgstr "JWM kısayolunu sil"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:131
+msgid "Are you sure you want to delete the selected shortcut?"
+msgstr "Seçili kısayolu silmek istediğinizden emin misiniz?"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:145
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:155
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:165
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:177
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:193
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:440
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:449
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:458
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:470
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:483
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:550
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:563
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:576
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:590
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:604
+msgid "Bookmarks menu"
+msgstr "Yer İmleri menüsü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:146
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:156
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:166
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:178
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:194
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:441
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:450
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:459
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:471
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:484
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:549
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:562
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:575
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:589
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:603
+msgid "Main menu"
+msgstr "Ana menü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:147
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:157
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:167
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:179
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:195
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:442
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:451
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:460
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:472
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:485
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:551
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:564
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:577
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:591
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:605
+msgid "Places menu"
+msgstr "Yerler menüsü"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:149
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:159
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:169
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:185
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:201
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:444
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:453
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:462
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:474
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:487
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:553
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:566
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:579
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:593
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:607
+msgid "Mouse-action notice"
+msgstr "Fare eylemi bildirimi"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:180
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:196
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:467
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:480
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:588
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:602
+msgid "Change desktop"
+msgstr "Masaüstünü değiştir"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:205
+msgid "Updating settings... please wait"
+msgstr "Ayarlar güncelleniyor... lütfen bekleyin"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:218
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:501
+msgid "Add new shortcut"
+msgstr "Yeni kısayol ekle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:221
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:325
+msgid "Key/Keycode"
+msgstr "Tuş/Tuş kodu"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:226
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:330
+msgid "Key:"
+msgstr "Tuş:"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:241
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:346
+msgid "Keycode:"
+msgstr "Tuş kodu:"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:253
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:359
+msgid "Mask"
+msgstr "Maske"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:290
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:404
+msgid "Action"
+msgstr "Eylem"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:322
+msgid "Edit existing shortcut"
+msgstr "Mevcut kısayolu düzenle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:493
+msgid "JWM shortcuts"
+msgstr "JWM kısayolları"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:495
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:618
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:495
+msgid "Mouse actions"
+msgstr "Fare eylemleri"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:497
+msgid "<b>You can configure your keyboard shortcuts here.</b>"
+msgstr "<b>Klavye kısayollarınızı buradan yapılandırabilirsiniz.</b>"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:497
+msgid "Note: your changes will take effect after you close this window."
+msgstr "Not: değişiklikleriniz bu pencereyi kapattıktan sonra geçerli olacaktır."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:497
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:128
+msgid "You are currently running the JWM window manager"
+msgstr "Şu anda JWM pencere yöneticisini çalıştırıyorsunuz"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:508
+msgid "Edit selected"
+msgstr "Seçileni düzenle"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:515
+msgid "Delete selected"
+msgstr "Seçileni sil"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:541
+msgid "Define <b>mouse actions</b> when clicking on the desktop."
+msgstr "Masaüstüne tıklandığında <b>fare eylemlerini</b> tanımlayın."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:544
+msgid "Mouse <b>left</b> click"
+msgstr "Fare <b>sol</b> tıklama"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:557
+msgid "Mouse <b>middle</b> click"
+msgstr "Fare <b>orta</b> tıklama"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:570
+msgid "Mouse <b>right</b> click"
+msgstr "Fare <b>sağ</b> tıklama"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:583
+msgid "Mouse scroll <b>up</b>"
+msgstr "Fare tekerleği <b>yukarı</b>"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:597
+msgid "Mouse scroll <b>down</b>"
+msgstr "Fare tekerleği <b>aşağı</b>"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/shortcuts:642
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:281
+msgid "Configuration file doesn't exist! Aborting..."
+msgstr "Yapılandırma dosyası yok! İptal ediliyor..."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_recent_docs:29
+msgid "not found"
+msgstr "bulunamadı"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:126
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:131
+msgid "Window Settings"
+msgstr "Pencere Ayarları"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:128
+msgid "<b>Window settings</b>"
+msgstr "<b>Pencere ayarları</b>"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:132
+msgid "Heigth of title bar in pixels"
+msgstr "Başlık çubuğunun piksel cinsinden yüksekliği"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:133
+msgid "Title bar height"
+msgstr "Başlık çubuğu yüksekliği"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:140
+msgid "The window border width in pixels"
+msgstr "Pencere kenarlığının piksel cinsinden genişliği"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:141
+msgid "Border width"
+msgstr "Kenarlık genişliği"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:148
+msgid "Radius of window corners in pixels"
+msgstr "Pencere köşelerinin piksel cinsinden yarıçapı"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:149
+msgid "Corner radius"
+msgstr "Köşe yarıçapı"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:161
+msgid "Snap"
+msgstr "Yaslama"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:165
+msgid "None"
+msgstr "Yok"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:170
+msgid "Screen"
+msgstr "Ekran"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:175
+msgid "Border"
+msgstr "Kenarlık"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:179
+msgid "SLOPPY FOCUS\nThe window that is under the mouse pointer is the window that has the focus. The focus is changed by pointing at another window, there is no need to click in it as well.\n\nCLICK TO FOCUS\nThe model used by Microsoft Windows. The active window is selected by mouse click."
+msgstr "GEVŞEK ODAK\nFare imlecinin altındaki pencere, odağa sahip penceredir. Odak, başka bir pencereyi göstererek değişir, ayrıca tıklamaya gerek yoktur.\n\nTIKLAYARAK ODAK\nMicrosoft Windows'un kullandığı modeldir. Etkin pencere fare tıklamasıyla seçilir."
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:184
+msgid "Focus"
+msgstr "Odak"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:188
+msgid "Click"
+msgstr "Tıklama"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:193
+msgid "Sloppy"
+msgstr "Gevşek"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:200
+msgid "How should the window be shown when moving"
+msgstr "Pencere taşınırken nasıl gösterilsin"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:201
+msgid "Move"
+msgstr "Taşıma"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:205
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:218
+msgid "Outline"
+msgstr "Ana hat"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:210
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:223
+msgid "Opaque"
+msgstr "Opak"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:213
+msgid "How should the window be shown when resizing"
+msgstr "Pencere yeniden boyutlandırılırken nasıl gösterilsin"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:214
+msgid "Resize"
+msgstr "Yeniden boyutlandırma"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:230
+msgid "Drag the window to one of the desktop borders. Atfer a delay of 1 sec, it will jump over to the neighbor desktop"
+msgstr "Pencereyi masaüstü kenarlarından birine sürükleyin. 1 saniyelik gecikmeden sonra komşu masaüstüne geçer"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:233
+msgid "Allow moving window to neighbor desktop"
+msgstr "Pencerenin komşu masaüstüne taşınmasına izin ver"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:235
+msgid "Dragging the window to the top, it will maximize, but to the sides, it will fit to half the screen. An easy way to make 2 apps fit the whole desktop"
+msgstr "Pencereyi üste sürüklerseniz ekranı kaplar, yanlara sürüklerseniz ekranın yarısına sığar. İki uygulamayı tüm masaüstüne sığdırmanın kolay yolu"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:238
+msgid "Auto-maximize when moving window to top/side of desktop"
+msgstr "Pencereyi masaüstünün üstüne/yanına taşırken otomatik büyüt"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:243
+msgid "Tile windows - place new window on empty space"
+msgstr "Pencereleri döşe - yeni pencereyi boş alana yerleştir"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:248
+msgid "Flash urgent windows in tray"
+msgstr "Acil pencereleri görev çubuğunda yanıp söndür"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:257
+msgid "Color theme"
+msgstr "Renk teması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:262
+msgid "Buttons theme"
+msgstr "Düğme teması"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/window:281
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_clock:13
+msgid "Calendar"
+msgstr "Takvim"
+
+#: woof-code/rootfs-packages/jwm_config/usr/local/jwm_config/menu_build_clock:14
+msgid "Task sheduler"
+msgstr "Görev zamanlayıcı"
+

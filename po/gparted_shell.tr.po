@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/gparted_shell:28
+msgid "internal drive"
+msgstr "dahili sürücü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/gparted_shell:29
+msgid "USB drive"
+msgstr "USB sürücü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/gparted_shell:30
+msgid "USB Flash drive"
+msgstr "USB bellek"
+
+#: woof-code/rootfs-skeleton/usr/sbin/gparted_shell:34
+msgid "ALL DRIVES. Scan all drives at startup"
+msgstr "TÜM SÜRÜCÜLER. Açılışta tüm sürücüleri tara"
+
+#: woof-code/rootfs-skeleton/usr/sbin/gparted_shell:39
+msgid "Gparted is an application to examine and modify partitions in a disk drive."
+msgstr "Gparted, bir disk sürücüsündeki bölümleri incelemek ve değiştirmek için kullanılan bir uygulamadır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/gparted_shell:46
+msgid "Select drive to work on"
+msgstr "Üzerinde çalışılacak sürücüyü seçin"
+

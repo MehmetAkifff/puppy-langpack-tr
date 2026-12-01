@@ -1,0 +1,184 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_wrapper:102
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_wrapper:114
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:293
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:304
+msgid "Internet Connection Wizard"
+msgstr "İnternet Bağlantı Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_wrapper:102
+msgid "ConnMan cannot start now because it is already active."
+msgstr "ConnMan şu anda başlatılamıyor çünkü zaten etkin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_wrapper:102
+msgid "Please use the active ConnMan session or\\nterminate it and start ConnMan again."
+msgstr "Lütfen etkin ConnMan oturumunu kullanın ya da\\nsonlandırıp ConnMan'ı yeniden başlatın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_wrapper:114
+msgid "PeasyWiFi cannot start now because it is already active."
+msgstr "PeasyWiFi şu anda başlatılamıyor çünkü zaten etkin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard_wrapper:114
+msgid "Please use the active PeasyWiFi session or\\nterminate it and start PeasyWiFi again."
+msgstr "Lütfen etkin PeasyWiFi oturumunu kullanın ya da\\nsonlandırıp PeasyWiFi'yi yeniden başlatın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:70
+msgid "Setup a firewall"
+msgstr "Güvenlik duvarı kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:73
+msgid "Firewall can be setup after connection"
+msgstr "Güvenlik duvarı bağlantıdan sonra kurulabilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:118
+msgid "No network interfaces detected"
+msgstr "Ağ arayüzü algılanmadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:119
+msgid "Available network interfaces:"
+msgstr "Kullanılabilir ağ arayüzleri:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:126
+msgid "No dialup modem detected"
+msgstr "Çevirmeli modem algılanmadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:130
+msgid "Dialup modem detected at port"
+msgstr "Çevirmeli modem algılandı, bağlantı noktası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:132
+msgid "Dialup modem at port"
+msgstr "Çevirmeli modem bağlantı noktası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:132
+msgid "not found"
+msgstr "bulunamadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:138
+msgid "GnomePPP (modem dialup)"
+msgstr "GnomePPP (modem ile çevirmeli bağlantı)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:153
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:166
+msgid "Dialup analog or wireless modem (2g/3g)"
+msgstr "Analog çevirmeli ya da kablosuz modem (2g/3g)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:157
+msgid "PupDial (modem dialup)"
+msgstr "PupDial (modem ile çevirmeli bağlantı)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:174
+msgid "Roaring Penguin (PPPoE)"
+msgstr "Roaring Penguin (PPPoE)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:183
+msgid "'Roaring Penguin' PPPOE"
+msgstr "'Roaring Penguin' PPPOE"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:192
+msgid "Pppoeconf (PPPOE)"
+msgstr "Pppoeconf (PPPOE)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:200
+msgid "'Pppoeconf' PPPOE"
+msgstr "'Pppoeconf' PPPOE"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:214
+msgid "Wireless GPRS modem"
+msgstr "Kablosuz GPRS modem"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:217
+msgid "GPRS Connect"
+msgstr "GPRS Bağlantısı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:221
+msgid "Frisbee (wireless networking)"
+msgstr "Frisbee (kablosuz ağ)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:225
+msgid "Network Wizard"
+msgstr "Ağ Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:229
+msgid "Simple Network Setup"
+msgstr "Basit Ağ Kurulumu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:233
+msgid "PeasyWiFi Connection Manager"
+msgstr "PeasyWiFi Bağlantı Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:237
+msgid "ConnMan Connection Manager"
+msgstr "ConnMan Bağlantı Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:243
+msgid "Setup a proxy server"
+msgstr "Vekil sunucu kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:257
+msgid "Wired or wireless LAN"
+msgstr "Kablolu veya kablosuz LAN"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:279
+msgid "What you choose here will start immediately next time you click either a 'connect' icon on the desktop or the 'Setup networking' option of the legacy network icon in the tray."
+msgstr "Burada seçtiğiniz seçenek, masaüstündeki bir 'bağlan' simgesine ya da sistem tepsisindeki eski ağ simgesinin 'Ağı kur' seçeneğine bir sonraki tıklayışınızda hemen başlatılır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:281
+msgid "Connect action"
+msgstr "Bağlanma eylemi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:306
+msgid "Connection"
+msgstr "Bağlantı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:306
+msgid "Desktop / Tray"
+msgstr "Masaüstü / Sistem Tepsisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:308
+msgid "Help button for more info"
+msgstr "Daha fazla bilgi için Yardım düğmesi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:311
+msgid "Connect to Internet by"
+msgstr "İnternet'e şununla bağlan"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:322
+msgid "Tools"
+msgstr "Araçlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:333
+msgid "This gives detailed network interface information"
+msgstr "Bu, ayrıntılı ağ arayüzü bilgisi verir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:334
+msgid "Network information"
+msgstr "Ağ bilgisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:340
+msgid "Type your computer name to identify in the network. Alpha-numeric without spaces. Then click button to apply the change."
+msgstr "Ağda tanınmak için bilgisayarınızın adını yazın. Boşluksuz harf ve rakam kullanın. Ardından değişikliği uygulamak için düğmeye tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:343
+msgid "Change hostname"
+msgstr "Ana bilgisayar adını değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:363
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/connectwizard:369
+msgid "Ok"
+msgstr "Tamam"
+

@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemprobe_help:8
+msgid "<b>ALSA modem driver</b>\nA driver starting with the text 'snd_' is an ALSA sound driver, but some of these also support on-board modems (port ttySL0). Thus, you cannot blacklist such a driver as that will also kill the sound.\n\n<b>/dev/modem</b>\nIf this does not exist then at bootup Puppy will assign /dev/modem to the first modem driver that is found. If two modem drivers have loaded and you want to use the second, there are various ways to do this:\n\n1. Totally manual\nManually create /dev/modem linked to the required port. You can do this in a terminal like this for example: # ln -sf ttyS0 /dev/modem You should also edit the 'Modem' entry in /etc/wvdial.conf, ex: Modem = /dev/ttyS0.\n\n2. Blacklist and erase\nYou can click the BLACKLIST button and blacklist the driver that you do not want, then click the ERASE button which will delete /dev/modem and initialize the 'Modem' entry in /etc/wvdial.conf. Then at next bootup the correct modem should get selected.\n\n<b>Hardware modems</b>\nPuppy may autodetect some hardware modems at bootup, for example USB hardware modems, but serial modems and true-hardware plugin cards (ISA or PCI bus) are not autodetected at bootup. However, the PROBE button will scan for these, and you can even fall back to the individual 'ttyS0', 'ttyS1', etc., buttons if PROBE did not work right."
+msgstr "<b>ALSA modem sürücüsü</b>\n'snd_' ile başlayan bir sürücü ALSA ses sürücüsüdür, ancak bunlardan bazıları kart üstü modemleri de (ttySL0 bağlantı noktası) destekler. Bu nedenle böyle bir sürücüyü kara listeye alamazsınız, çünkü bu sesi de devre dışı bırakır.\n\n<b>/dev/modem</b>\nBu yoksa Puppy, açılışta /dev/modem'i bulunan ilk modem sürücüsüne atar. İki modem sürücüsü yüklendiyse ve ikincisini kullanmak istiyorsanız bunu yapmanın çeşitli yolları vardır:\n\n1. Tamamen elle\n/dev/modem'i gerekli bağlantı noktasına bağlı olacak şekilde elle oluşturun. Bunu örneğin bir uçbirimde şöyle yapabilirsiniz: # ln -sf ttyS0 /dev/modem Ayrıca /etc/wvdial.conf içindeki 'Modem' girdisini de düzenlemelisiniz, örn: Modem = /dev/ttyS0.\n\n2. Kara listeye al ve sil\nKARA LİSTE düğmesine tıklayıp istemediğiniz sürücüyü kara listeye alabilir, ardından /dev/modem'i silecek ve /etc/wvdial.conf içindeki 'Modem' girdisini sıfırlayacak olan SİL düğmesine tıklayabilirsiniz. Sonraki açılışta doğru modem seçilmelidir.\n\n<b>Donanım modemleri</b>\nPuppy, açılışta bazı donanım modemlerini, örneğin USB donanım modemlerini otomatik algılayabilir, ancak seri modemler ve gerçek donanım eklenti kartları (ISA veya PCI veri yolu) açılışta otomatik algılanmaz. Ancak YOKLA düğmesi bunları tarar ve YOKLA düzgün çalışmadıysa tek tek 'ttyS0', 'ttyS1' vb. düğmelerine de başvurabilirsiniz."
+

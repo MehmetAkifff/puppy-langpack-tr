@@ -1,0 +1,411 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/copy2installdir:47
+msgid "First shutdown: confirm write"
+msgstr "İlk kapatma: yazmayı onaylayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/copy2installdir:48
+#, sh-format
+msgid "About to write the file \\Z5${installDIR}/SAVESPEC\\Zn,\nto \\Z5${installPART}\\Zn, which is an \\Zbntfs\\ZB partition,\ncontaining a \\Z5/Windows\\Zn folder."
+msgstr "\\Z5${installDIR}/SAVESPEC\\Zn dosyası,\n\\Zbntfs\\ZB bölümü olan ve içinde bir \\Z5/Windows\\Zn klasörü bulunan\n\\Z5${installPART}\\Zn bölümüne yazılmak üzere."
+
+#: woof-code/rootfs-skeleton/usr/sbin/copy2installdir:52
+msgid "May be an issue if this is a Windows \\ZbC:\\ZB drive,\nand \\ZbFast Startup\\ZB is not disabled in Windows."
+msgstr "Bu bir Windows \\ZbC:\\ZB sürücüsüyse ve Windows'ta\n\\ZbHızlı Başlatma\\ZB devre dışı bırakılmamışsa sorun olabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/copy2installdir:55
+#, sh-format
+msgid "If \\Z5${installPART}\\Zn is not a Windows \\ZbC:\\ZB drive,\nor \\ZbFast Startup\\ZB is disabled in Windows,\nclick the \\ZbYes\\ZB button to continue with the write."
+msgstr "\\Z5${installPART}\\Zn bir Windows \\ZbC:\\ZB sürücüsü değilse\nya da Windows'ta \\ZbHızlı Başlatma\\ZB devre dışıysa,\nyazmaya devam etmek için \\ZbEvet\\ZB düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/copy2installdir:59
+msgid "If you are not sure, click \\ZbNo\\ZB to avoid the write."
+msgstr "Emin değilseniz yazmayı önlemek için \\ZbHayır\\ZB düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:50
+msgid "First shutdown: save session"
+msgstr "İlk kapatma: oturumu kaydet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:51
+msgid "No suitable partitions to save to. Shutting down without saving."
+msgstr "Kaydedilecek uygun bölüm yok. Kaydetmeden kapatılıyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:52
+msgid "Continue"
+msgstr "Devam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:53
+msgid "Abort"
+msgstr "Vazgeç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:54
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:55
+msgid "DO NOT SAVE"
+msgstr "KAYDETME"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:167
+msgid "First shutdown: get ready"
+msgstr "İlk kapatma: hazırlık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:169
+#, sh-format
+msgid "You have booted off a live-CD or DVD, and you can now save your personal settings and files to a USB Flash drive or any hard drive partition.\nHowever, if you have burnt the CD/DVD as multisession (not closed), then sessions can be saved as additional tracks to the CD/DVD -- each saved session will appear on the CD/DVD as a directory with all the saved files in it, not as a single file. \\Zb\\Z1THIS IS STILL EXPERIMENTAL, AND DOES NOT WORK WITH LAPTOP OPTICAL DRIVES\\Zn\\ZB"
+msgstr "Canlı CD veya DVD'den açtınız ve kişisel ayarlarınızı ve dosyalarınızı artık bir USB belleğe ya da herhangi bir sabit disk bölümüne kaydedebilirsiniz.\nAncak CD/DVD'yi çok oturumlu (kapatılmamış) olarak yazdıysanız oturumlar CD/DVD'ye ek parçalar olarak kaydedilebilir. Kaydedilen her oturum CD/DVD'de tek bir dosya olarak değil, tüm kaydedilen dosyaları içeren bir dizin olarak görünür. \\Zb\\Z1BU HÂLÂ DENEYSELDİR VE DİZÜSTÜ BİLGİSAYAR OPTİK SÜRÜCÜLERİYLE ÇALIŞMAZ\\Zn\\ZB"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:194
+msgid "Please wait, probing partitions..."
+msgstr "Lütfen bekleyin, bölümler denetleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:240
+msgid "First shutdown: NTFS warning"
+msgstr "İlk kapatma: NTFS uyarısı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:241
+msgid "WARNING:"
+msgstr "UYARI:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:242
+#, sh-format
+msgid "The ntfs-3g driver has determined that the NTFS filesystem in partition ${ATAG} is 'dirty'."
+msgstr "ntfs-3g sürücüsü, ${ATAG} bölümündeki NTFS dosya sisteminin 'kirli' olduğunu belirledi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:243
+msgid "It will display in the next dialog box in the list of partitions to save to, but it is recommended that you do not use it."
+msgstr "Bu bölüm, bir sonraki iletişim kutusunda kaydedilecek bölümler listesinde görünecek, ancak kullanmamanız önerilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:244
+msgid "Instead, you should first run Microsoft Windows -- most often this problem is due to Windows not being shut down properly the last time it was used, leaving the filesystem in a 'dirty' state."
+msgstr "Bunun yerine önce Microsoft Windows'u çalıştırmalısınız. Bu sorun çoğunlukla Windows'un son kullanımda düzgün kapatılmaması ve dosya sistemini 'kirli' durumda bırakması yüzünden oluşur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:245
+msgid "Click button to continue..."
+msgstr "Devam etmek için düğmeye tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:257
+msgid "Size:"
+msgstr "Boyut:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:257
+msgid "Free:"
+msgstr "Boş:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:272
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:382
+msgid "*RECOMMENDED*"
+msgstr "*ÖNERİLEN*"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:274
+msgid "Filesystem:"
+msgstr "Dosya sistemi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:296
+msgid "First shutdown: choose partition"
+msgstr "İlk kapatma: bölüm seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:297
+msgid "Please choose a partition to create a pupsave on."
+msgstr "Lütfen üzerinde bir pupsave oluşturulacak bölümü seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:299
+msgid "For Windows partitions(ntfs/vfat), Puppy makes a file with a Linux filesystem image in it. The size is typically 512MB - 4GB (it can be made bigger later)."
+msgstr "Windows bölümlerinde (ntfs/vfat) Puppy, içinde Linux dosya sistemi imajı bulunan bir dosya oluşturur. Boyutu genellikle 512MB - 4GB arasındadır (daha sonra büyütülebilir)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:300
+msgid "On linux partitions(ext3 and etc.), Puppy makes a folder for pupsave. Unlike single file, the size is not predetermined but limited by the free space of the partition. A Linux partition is recommended, if available."
+msgstr "Linux bölümlerinde (ext3 vb.) Puppy, pupsave için bir klasör oluşturur. Tek dosyadan farklı olarak boyut önceden belirlenmez, bölümün boş alanıyla sınırlıdır. Varsa Linux bölümü önerilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:302
+msgid "Highlight desired choice, then click OK button..."
+msgstr "İstediğiniz seçeneği vurgulayın, ardından Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:310
+msgid "First shutdown: Not chosen"
+msgstr "İlk kapatma: Seçilmedi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:311
+msgid "Try again"
+msgstr "Yeniden dene"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:312
+msgid "\\Zb\\Z1ERROR:\\Zn\\ZB you did not choose any partition."
+msgstr "\\Zb\\Z1HATA:\\Zn\\ZB hiçbir bölüm seçmediniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:314
+#, sh-format
+msgid "Choose \\Zb${T_tryagain}\\ZB button to try again..."
+msgstr "Yeniden denemek için \\Zb${T_tryagain}\\ZB düğmesini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:315
+#, sh-format
+msgid "Or, \\Zb${T_abort}\\ZB to shutdown without saving..."
+msgstr "Ya da kaydetmeden kapatmak için \\Zb${T_abort}\\ZB düğmesini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:366
+msgid "First shutdown: size save-file"
+msgstr "İlk kapatma: kayıt dosyası boyutu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:367
+msgid "Please choose the size you would like for the personal save file."
+msgstr "Lütfen kişisel kayıt dosyası için istediğiniz boyutu seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:368
+msgid "Note, 512M is a good choice, or highest if that not available."
+msgstr "Not: 512M iyi bir seçimdir, yoksa mevcut en yüksek boyutu seçin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:369
+msgid "Select choice, then click OK button..."
+msgstr "Seçiminizi yapın, ardından Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:378
+msgid "First shutdown: choose saving style"
+msgstr "İlk kapatma: kaydetme biçimini seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:379
+msgid "You can save the session in a 'folder(directory)' because you chose a Linux partition. Unlike single file, saving in a folder is not restricted to the fixed file size but by the free space on the partition. You can save multiple profiles by different name."
+msgstr "Bir Linux bölümü seçtiğiniz için oturumu bir 'klasöre (dizine)' kaydedebilirsiniz. Tek dosyadan farklı olarak, klasöre kaydetme sabit bir dosya boyutuyla değil, bölümdeki boş alanla sınırlıdır. Farklı adlarla birden çok profil kaydedebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:381
+msgid "A \\Zbfolder\\ZB is recommended for this case, but you still have another option if you have some reason and you want it."
+msgstr "Bu durumda bir \\Zbklasör\\ZB önerilir, ancak bir nedeniniz varsa ve istiyorsanız başka bir seçeneğiniz de var."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:382
+msgid "Save in a folder."
+msgstr "Bir klasöre kaydet."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:383
+msgid "Save to the entire partition. Only one profile."
+msgstr "Bölümün tamamına kaydet. Yalnızca tek profil."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:384
+msgid "Single file, ext2/3/4 filesystem image in it."
+msgstr "Tek dosya, içinde ext2/3/4 dosya sistemi imajı bulunur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:406
+msgid "First shutdown: choose filesystem"
+msgstr "İlk kapatma: dosya sistemi seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:407
+msgid "Previously, Puppy has only used ext2, now there is a choice. Regarding power-failure, note that Puppy will do a f.s. check at next boot so ext2 can recover, however journalled filesystems can recover even without a f.s. check. If in doubt, choose ext2. After making the choice, click OK button..."
+msgstr "Daha önce Puppy yalnızca ext2 kullanıyordu, artık bir seçenek var. Elektrik kesintisi açısından, Puppy bir sonraki açılışta dosya sistemi denetimi yapacağı için ext2 kendini toparlayabilir, ancak günlüklü dosya sistemleri denetim olmadan da toparlanabilir. Emin değilseniz ext2'yi seçin. Seçimi yaptıktan sonra Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:408
+msgid "Maximum storage space, encrypted save-file must use ext2"
+msgstr "En fazla depolama alanı, şifreli kayıt dosyası ext2 kullanmalıdır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:409
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:411
+msgid "Journalled f.s., safest if power failure etc."
+msgstr "Günlüklü dosya sistemi, elektrik kesintisi vb. durumlarda en güvenlisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:425
+msgid "First shutdown: pupsave name"
+msgstr "İlk kapatma: pupsave adı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:426
+#, sh-format
+msgid "Would you like to customise the name of the '${DISTRO_FILE_PREFIX}save'?"
+msgstr "'${DISTRO_FILE_PREFIX}save' dosyasının adını özelleştirmek ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:428
+#, sh-format
+msgid "This is optional, but it is convenient to manage multiple profiles. If you have lots of '${DISTRO_FILE_PREFIX}save' and you want to choose the right one at startup."
+msgstr "Bu isteğe bağlıdır, ancak birden çok profili yönetmek için kullanışlıdır. Çok sayıda '${DISTRO_FILE_PREFIX}save' dosyanız varsa ve açılışta doğru olanı seçmek istiyorsanız yararlıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:429
+#, sh-format
+msgid "For example, if you enter 'john' here, the file will become '${DISTRO_FILE_PREFIX}save-john'."
+msgstr "Örneğin burada 'ahmet' girerseniz dosya '${DISTRO_FILE_PREFIX}save-ahmet' olur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:431
+msgid "Type any alpha-numeric characters you wish, then click OK button:"
+msgstr "İstediğiniz harf ve rakamları yazın, ardından Tamam düğmesine tıklayın:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:442
+msgid "First shutdown: encryption"
+msgstr "İlk kapatma: şifreleme"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:443
+msgid "NORMAL (no encryp.)"
+msgstr "NORMAL (şifresiz)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:444
+msgid "Encrypt with LUKS"
+msgstr "LUKS ile şifrele"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:445
+#, sh-format
+msgid "Do you want to encrypt the '${DISTRO_FILE_PREFIX}save'?"
+msgstr "'${DISTRO_FILE_PREFIX}save' dosyasını şifrelemek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:446
+#, sh-format
+msgid "If the '${DISTRO_FILE_PREFIX}save' is encrypted, then a password will have to be entered at every bootup. The reason for doing this is security, as no one else will be able to see what is inside the ${DISTRO_FILE_PREFIX}save. Encryption does slow ${DISTRO_NAME} down."
+msgstr "'${DISTRO_FILE_PREFIX}save' şifrelenirse her açılışta bir parola girilmesi gerekir. Bunun nedeni güvenliktir, çünkü başka hiç kimse ${DISTRO_FILE_PREFIX}save içindekileri göremez. Şifreleme ${DISTRO_NAME} sistemini yavaşlatır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:450
+#, sh-format
+msgid "Encrypted ${DISTRO_FILE_PREFIX}save files have another advantage, they allow multiple users. Recommended if spouse and kids are going to be using the same ${DISTRO_NAME} installation."
+msgstr "Şifreli ${DISTRO_FILE_PREFIX}save dosyalarının bir başka avantajı da birden çok kullanıcıya izin vermeleridir. Eşiniz ve çocuklarınız aynı ${DISTRO_NAME} kurulumunu kullanacaksa önerilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:452
+msgid "Unless you have a good reason to use encryption, it is recommended not to, to avoid the overhead. Recommend choose \\ZbNORMAL\\ZB button..."
+msgstr "Şifreleme kullanmak için iyi bir nedeniniz yoksa ek yükten kaçınmak için kullanmamanız önerilir. \\ZbNORMAL\\ZB düğmesini seçmenizi öneririz..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:456
+msgid "First shutdown: password"
+msgstr "İlk kapatma: parola"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:457
+msgid "Please choose a password.\nThis must be remembered and entered at every bootup."
+msgstr "Lütfen bir parola seçin.\nBu parola hatırlanmalı ve her açılışta girilmelidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:481
+msgid "First shutdown: name clash"
+msgstr "İlk kapatma: ad çakışması"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:482
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:785
+msgid "SAVE"
+msgstr "KAYDET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:483
+#, sh-format
+msgid "There already exists '${NAMEONLY}' on the partition you chose."
+msgstr "Seçtiğiniz bölümde '${NAMEONLY}' zaten var."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:485
+#, sh-format
+msgid "To create another one, with a slightly different name (such as ${MNAMEONLY}-1.${SFEXT}), select \\Zb${T_save}\\ZB button..."
+msgstr "Biraz farklı bir adla (${MNAMEONLY}-1.${SFEXT} gibi) bir tane daha oluşturmak için \\Zb${T_save}\\ZB düğmesini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:486
+#, sh-format
+msgid "To quit without saving, select \\Zb${T_no}\\ZB button..."
+msgstr "Kaydetmeden çıkmak için \\Zb${T_no}\\ZB düğmesini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:511
+msgid "First shutdown: choose folder"
+msgstr "İlk kapatma: klasör seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:512
+msgid "Edit path. / means top-level of partition.\nIf folder does not exist, it will be created. Spaces are not allowed.\nIf uncertain, just click OK button."
+msgstr "Yolu düzenleyin. / bölümün en üst düzeyi demektir.\nKlasör yoksa oluşturulur. Boşluk kullanılamaz.\nEmin değilseniz Tamam düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:531
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:639
+msgid "First shutdown: sanity check"
+msgstr "İlk kapatma: son kontrol"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:532
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:640
+msgid "YES, SAVE"
+msgstr "EVET, KAYDET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:533
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:641
+msgid "CHANGE FOLDER"
+msgstr "KLASÖRÜ DEĞİŞTİR"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:540
+#, sh-format
+msgid "\\Zb\\Z1FINAL SANITY CHECK:\\Zn\\ZB\nPartition you are saving to:      \\Zb${SAVEPART}\\ZB\nThe filesystem of ${SAVEPART} partition: \\Zb${SAVEFS}\\ZB\nName of the save file:            \\Zb${NAMEONLY}\\ZB\nPath (folder) of the save file:   \\Zb${SAVEPATH}\\ZB\nSize of save file:                \\Zb${SIZEPFILE}KB (${AAAMB}MB)\\ZB\nFilesystem inside save file:      \\Zb${SFFS}\\ZB\n\nIf they definitely look right, choose \\Zb${T_saniyes}\\ZB button...\nIf anything looks wrong, choose \\Zb${T_notsave}\\ZB..."
+msgstr "\\Zb\\Z1SON KONTROL:\\Zn\\ZB\nKaydedilecek bölüm:                \\Zb${SAVEPART}\\ZB\n${SAVEPART} bölümünün dosya sistemi: \\Zb${SAVEFS}\\ZB\nKayıt dosyasının adı:             \\Zb${NAMEONLY}\\ZB\nKayıt dosyasının yolu (klasörü):  \\Zb${SAVEPATH}\\ZB\nKayıt dosyasının boyutu:          \\Zb${SIZEPFILE}KB (${AAAMB}MB)\\ZB\nKayıt dosyasının içindeki dosya sistemi: \\Zb${SFFS}\\ZB\n\nKesinlikle doğru görünüyorsa \\Zb${T_saniyes}\\ZB düğmesini seçin...\nBir şey yanlış görünüyorsa \\Zb${T_notsave}\\ZB düğmesini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:554
+#, sh-format
+msgid "\\Zb\\Z1FINAL SANITY CHECK:\\Zn\\ZB\nPartition you are saving to:      \\Zb${SAVEPART}\\ZB\nThe filesystem of ${SAVEPART} partition: \\Zb${SAVEFS}\\ZB\nName of the save file:            \\Zb${NAMEONLY}\\ZB\nPath (folder) of the save file:   \\Zb${SAVEPATH}\\ZB\nSize of save file:                \\Zb${SIZEPFILE}KB (${AAAMB}MB)\\ZB\nFilesystem inside save file:      \\Zb${SFFS}\\ZB\n\nIf they definitely look right, choose \\Zb${T_saniyes}\\ZB button...\nLooks ok, but you want to change the folder, choose \\Zb${T_sanichange}\\ZB...\nIf anything looks wrong, choose \\Zb${T_notsave}\\ZB..."
+msgstr "\\Zb\\Z1SON KONTROL:\\Zn\\ZB\nKaydedilecek bölüm:                \\Zb${SAVEPART}\\ZB\n${SAVEPART} bölümünün dosya sistemi: \\Zb${SAVEFS}\\ZB\nKayıt dosyasının adı:             \\Zb${NAMEONLY}\\ZB\nKayıt dosyasının yolu (klasörü):  \\Zb${SAVEPATH}\\ZB\nKayıt dosyasının boyutu:          \\Zb${SIZEPFILE}KB (${AAAMB}MB)\\ZB\nKayıt dosyasının içindeki dosya sistemi: \\Zb${SFFS}\\ZB\n\nKesinlikle doğru görünüyorsa \\Zb${T_saniyes}\\ZB düğmesini seçin...\nDoğru ama klasörü değiştirmek istiyorsanız \\Zb${T_sanichange}\\ZB düğmesini seçin...\nBir şey yanlış görünüyorsa \\Zb${T_notsave}\\ZB düğmesini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:582
+msgid "First shutdown: creating save-file"
+msgstr "İlk kapatma: kayıt dosyası oluşturuluyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:583
+#, sh-format
+msgid "Creating ${NAMEONLY} in ${SAVEPART}, please wait awhile (no need to click OK button)..."
+msgstr "${SAVEPART} içinde ${NAMEONLY} oluşturuluyor, lütfen biraz bekleyin (Tamam düğmesine tıklamanız gerekmez)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:584
+#, sh-format
+msgid "Creating ${NAMEONLY} in ${SAVEPART}, please wait awhile..."
+msgstr "${SAVEPART} içinde ${NAMEONLY} oluşturuluyor, lütfen biraz bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:601
+#, sh-format
+msgid "Creating a ${SFFS} filesystem in ${NAMEONLY}..."
+msgstr "${NAMEONLY} içinde bir ${SFFS} dosya sistemi oluşturuluyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:625
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:625
+msgid "Unable to create filesystem"
+msgstr "Dosya sistemi oluşturulamadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:777
+msgid "Click close-box to cancel shutdown"
+msgstr "Kapatmayı iptal etmek için kapatma kutusuna tıklayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:778
+msgid "Shutdown in TIME seconds"
+msgstr "TIME saniye içinde kapatılacak"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:779
+msgid "SAVE TO FILE"
+msgstr "DOSYAYA KAYDET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:780
+#, sh-format
+msgid "SAVE TO ${xPDEV}"
+msgstr "${xPDEV} ÜZERİNE KAYDET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:783
+#, sh-printf-format
+msgid "(Or, wait %s seconds to shutdown without saving anything)"
+msgstr "(Ya da hiçbir şey kaydetmeden kapatmak için %s saniye bekleyin)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:786
+msgid "SAVE TO CD"
+msgstr "CD'YE KAYDET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:791
+#, sh-format
+msgid "You can save the session and all of the settings and personal data created so far.\n\nIf unsure, it is recommended that you do save the session, so all your personal settings and files will be automatically loaded at next boot."
+msgstr "Oturumu ve şimdiye kadar oluşturulan tüm ayarları ve kişisel verileri kaydedebilirsiniz.\n\nEmin değilseniz oturumu kaydetmeniz önerilir, böylece tüm kişisel ayarlarınız ve dosyalarınız bir sonraki açılışta otomatik olarak yüklenir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:795
+#, sh-format
+msgid "Click the \\Zb${T_save}\\ZB button to be provided with the available save options, or click \\Zb${T_no}\\ZB to exit immediately without saving anything."
+msgstr "Kullanılabilir kaydetme seçeneklerini görmek için \\Zb${T_save}\\ZB düğmesine tıklayın ya da hiçbir şey kaydetmeden hemen çıkmak için \\Zb${T_no}\\ZB düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:801
+msgid "Shutdown in 60 seconds."
+msgstr "60 saniye içinde kapatılacak."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:828
+#, sh-format
+msgid "Select \\Zb${T_save}\\ZB (just press ENTER key) to be provided with the available save options, or select \\Zb${T_no}\\ZB (TAB then ENTER) to exit without saving."
+msgstr "Kullanılabilir kaydetme seçeneklerini görmek için \\Zb${T_save}\\ZB seçeneğini seçin (ENTER tuşuna basmanız yeterli) ya da kaydetmeden çıkmak için \\Zb${T_no}\\ZB seçeneğini seçin (TAB, ardından ENTER)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:837
+msgid "Doing autosave"
+msgstr "Otomatik kaydediliyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/shutdownconfig:873
+msgid "Shutting down without saving..."
+msgstr "Kaydetmeden kapatılıyor..."
+

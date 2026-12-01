@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:26
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:112
+msgid "Set Hostname"
+msgstr "Ana Bilgisayar Adını Ayarla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:27
+msgid "Type your computer name to identify in the network. Alpha-numeric without spaces."
+msgstr "Ağda tanınmak için bilgisayar adınızı yazın. Boşluksuz, harf ve rakamlardan oluşmalıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:28
+msgid "Your computer has been assigned a unique name, known as the 'hostname', by which it identifies itself on a network. However, you might wish to change that to a name that is more meaningful to yourself, such as 'johnsmithpc'. The hostname can have letters and numbers, no spaces."
+msgstr "Bilgisayarınıza, ağda kendisini tanıtmak için kullandığı 'ana bilgisayar adı' (hostname) denen benzersiz bir ad atanmıştır. Ancak bunu kendiniz için daha anlamlı bir adla, örneğin 'johnsmithpc' gibi, değiştirmek isteyebilirsiniz. Ana bilgisayar adı harf ve rakam içerebilir, boşluk içeremez."
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:37
+msgid "Hostname"
+msgstr "Ana bilgisayar adı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:44
+msgid "Set hostname"
+msgstr "Ana bilgisayar adını ayarla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:49
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:78
+msgid "However, it will not take full effect until after X (the desktop) has been restarted -- see the <b>Shutdown</b> entry in the menu."
+msgstr "Ancak değişiklik, X (masaüstü) yeniden başlatılana kadar tam olarak etkili olmaz; menüdeki <b>Kapat</b> girdisine bakın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:87
+msgid "<b>NOTE:</b> There did appear to be an active network connection, that has now been disconnected. Restart of the network is required for the new hostname to take effect over the network. After restarting X, there should be an automatic reconnection -- if not, you can do it manually by clicking the <b>connect</b> icon on the desktop"
+msgstr "<b>NOT:</b> Etkin bir ağ bağlantısı varmış ve şimdi bağlantısı kesildi. Yeni ana bilgisayar adının ağ üzerinde geçerli olması için ağın yeniden başlatılması gerekir. X yeniden başlatıldıktan sonra otomatik yeniden bağlanma olmalıdır; olmazsa masaüstündeki <b>bağlan</b> simgesine tıklayarak elle bağlanabilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:99
+msgid "Set Hostname: done"
+msgstr "Ana Bilgisayar Adını Ayarla: tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:100
+msgid "New hostname"
+msgstr "Yeni ana bilgisayar adı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:101
+msgid "has been set."
+msgstr "ayarlandı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:113
+msgid "The hostname is:"
+msgstr "Ana bilgisayar adı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/hostname-set:114
+msgid "You have not changed it."
+msgstr "Değiştirmediniz."
+

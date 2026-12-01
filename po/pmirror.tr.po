@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:60
+msgid "It seems to be your first run of Pmirror.\\n Please read HELP for information."
+msgstr "Pmirror'ı ilk kez çalıştırıyor gibisiniz.\\n Bilgi için lütfen YARDIM bölümünü okuyun."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:62
+#, sh-format
+msgid "Last Mirror of listed directory was $DAYS days ago."
+msgstr "Listelenen dizinin son yansıtması $DAYS gün önce yapıldı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:65
+msgid "Pmirror - mirror/backup utility"
+msgstr "Pmirror - yansıtma/yedekleme aracı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:68
+msgid "Source dir"
+msgstr "Kaynak dizin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:76
+msgid "Mirror dir"
+msgstr "Yansı dizini"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:83
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:84
+msgid "Verbose info"
+msgstr "Ayrıntılı bilgi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:85
+msgid "Delete unknown files in mirror dir"
+msgstr "Yansı dizinindeki bilinmeyen dosyaları sil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:86
+msgid "Skip files that are newer on the mirror"
+msgstr "Yansıda daha yeni olan dosyaları atla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:88
+msgid "Exception file"
+msgstr "İstisna dosyası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:96
+msgid "info"
+msgstr "bilgi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:101
+msgid "Pmirror - HELP"
+msgstr "Pmirror - YARDIM"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:101
+#, sh-format
+msgid "Pmirror is a simple backup system to make one directory like another. First run it will copy the entire source-directory to the mirror-directory. The mirror function will then just update the mirror-directory. It will delete files on the mirror-directory if they dont exist on source-directory. Be careful, think twice and check settings again.\\n\\nThe mirror-directory should not be on the same harddisk that you stores your main data. Do NOT think your data is safe when saving mirror-files on another partition. It is still the same disk, and when it crashes, it all does.\\n\\n- $HOME/ is where your personal data is stored (e-mail, bookmarks...)\\n- Config file: $HOME/.pmirror_config. Created after first mirror.\\n- Exception file: a list of filenames (supports *)  .\\n- No warranty.\\n\\n"
+msgstr "Pmirror, bir dizini diğerinin aynısı yapan basit bir yedekleme sistemidir. İlk çalıştırmada kaynak dizinin tamamını yansı dizinine kopyalar. Ardından yansıtma işlevi yalnızca yansı dizinini günceller. Kaynak dizinde bulunmayan dosyaları yansı dizininden siler. Dikkatli olun, iki kez düşünün ve ayarları yeniden denetleyin.\\n\\nYansı dizini, ana verilerinizi sakladığınız sabit diskte olmamalıdır. Yansı dosyalarını başka bir bölüme kaydetmek verilerinizin güvende olduğu anlamına GELMEZ. Disk yine aynı disktir ve bozulduğunda hepsi gider.\\n\\n- $HOME/ kişisel verilerinizin (e-posta, yer imleri...) saklandığı yerdir.\\n- Yapılandırma dosyası: $HOME/.pmirror_config. İlk yansıtmadan sonra oluşturulur.\\n- İstisna dosyası: dosya adlarının listesi (* desteklenir)  .\\n- Garanti verilmez.\\n\\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:148
+msgid "Pmirror will now simulate the backup process.\\n If it all goes right, turn off the simulate option,\\n and make a real mirror .."
+msgstr "Pmirror şimdi yedekleme işlemini benzetim olarak çalıştıracak.\\n Her şey yolunda giderse benzetim seçeneğini kapatın\\n ve gerçek bir yansı oluşturun .."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:151
+msgid "WARNING!!!\\n\\n Pmirror may delete unknown files in the target directory (mirror directory)"
+msgstr "UYARI!!!\\n\\n Pmirror hedef dizindeki (yansı dizini) bilinmeyen dosyaları silebilir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmirror:153
+msgid "Confirm action"
+msgstr "İşlemi onayla"
+

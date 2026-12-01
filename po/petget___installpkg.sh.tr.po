@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:83
+msgid "Temporary memory full - aborting install. Consider setting up a swap file or partition."
+msgstr "Geçici bellek doldu, kurulum iptal ediliyor. Bir takas dosyası veya bölümü oluşturmayı düşünün."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:133
+msgid "This package will install files under"
+msgstr "Bu paket dosyaları şu konumun altına kuracak:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:134
+msgid "It can be dangerous to install files under '/mnt' or '/media' because it depends on the profile of installation."
+msgstr "Kurulum profiline bağlı olduğundan, '/mnt' veya '/media' altına dosya kurmak tehlikeli olabilir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:138
+msgid "You are running Puppy without 'pupsave', and '/mnt/home' does not exist. In this case, you can use the RAM for this space, but strongly recommended to shutdown now to create 'pupsave' BEFORE installing these packages."
+msgstr "Puppy'yi 'pupsave' olmadan çalıştırıyorsunuz ve '/mnt/home' yok. Bu durumda bu alan için RAM kullanılabilir, ancak bu paketleri kurmadan ÖNCE şimdi kapatıp 'pupsave' oluşturmanız önemle tavsiye edilir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:139
+msgid "NOTE: You can install this package for a tentative use, then do NOT make 'pupsave' with this package installed."
+msgstr "NOT: Bu paketi geçici kullanım için kurabilirsiniz, ancak bu paket kuruluyken 'pupsave' OLUŞTURMAYIN."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:148
+msgid "Click 'Cancel' not to install(recommended). Or click 'Install' if you like to proceed."
+msgstr "Kurmamak için 'İptal'e tıklayın (önerilir). Devam etmek isterseniz 'Kur'a tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:151
+msgid "Install"
+msgstr "Kur"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:199
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:202
+msgid "This package is already installed. Cannot install it twice:"
+msgstr "Bu paket zaten kurulu. İki kez kurulamaz:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:202
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:234
+msgid "Puppy package manager"
+msgstr "Puppy paket yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:234
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:236
+msgid "Not enough free space in the partition to install this package"
+msgstr "Bölümde bu paketi kurmak için yeterli boş alan yok"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:252
+msgid "There is not enough temporary space to install the package: "
+msgstr "Paketi kurmak için yeterli geçici alan yok: "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:253
+msgid "Recommendation: Press 'No' to abort the installation and create some swap space. ('swap file' or 'swap partition'). You can press 'Yes' but corruption could occur in the installation."
+msgstr "Öneri: Kurulumu iptal etmek için 'Hayır'a basın ve biraz takas alanı ('takas dosyası' veya 'takas bölümü') oluşturun. 'Evet'e basabilirsiniz, ancak kurulumda bozulma olabilir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:255
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:315
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:264
+msgid "Recommendation: Abort this installation and create some swap space. Continue only if you know what you are doing."
+msgstr "Öneri: Bu kurulumu iptal edin ve biraz takas alanı oluşturun. Yalnızca ne yaptığınızı biliyorsanız devam edin."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:295
+msgid "Please wait, processing..."
+msgstr "Lütfen bekleyin, işleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:315
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:317
+msgid "is named"
+msgstr "paketi şu adı taşıyor:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:315
+#: woof-code/rootfs-skeleton/usr/local/petget/installpkg.sh:317
+msgid "inside the pet file. Will not install it!"
+msgstr "(PET dosyasının içinde). Kurulmayacak!"
+

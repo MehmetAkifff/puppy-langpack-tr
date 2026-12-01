@@ -1,0 +1,365 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:119
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:331
+msgid "Screen resolution"
+msgstr "Ekran çözünürlüğü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:120
+msgid "Choose a reasonable resolution for your hardware. \nIf Xorg does not apply the requested screen resolution then your hardware does not support it or you're probably missing firmware for your graphics card.."
+msgstr "Donanımınız için makul bir çözünürlük seçin. \nXorg istenen ekran çözünürlüğünü uygulamazsa donanımınız bunu desteklemiyordur ya da grafik kartınızın bellenimi (firmware) eksiktir.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:122
+msgid "These are generic screen resolutions that will most likely work, be careful if using very ancient CRT monitors. If in doubt, choose 1024x768 or 1366x768. The settings will be stored in xorg.conf."
+msgstr "Bunlar büyük olasılıkla çalışacak genel ekran çözünürlükleridir; çok eski CRT monitörler kullanıyorsanız dikkatli olun. Emin değilseniz 1024x768 veya 1366x768 seçin. Ayarlar xorg.conf dosyasında saklanacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:245
+msgid "Xorg video driver"
+msgstr "Xorg video sürücüsü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:246
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:276
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:311
+msgid "Select"
+msgstr "Seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:246
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:276
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:311
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:408
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:586
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:247
+msgid "Automatic is recommended. Choose a generic driver or specify the driver of your preference if you know what you are doing."
+msgstr "Otomatik önerilir. Genel bir sürücü seçin ya da ne yaptığınızı biliyorsanız tercih ettiğiniz sürücüyü belirtin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:263
+msgid "Video Driver"
+msgstr "Video Sürücüsü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:263
+msgid "Enter the xorg video driver you want to use:"
+msgstr "Kullanmak istediğiniz Xorg video sürücüsünü girin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:267
+#, sh-printf-format
+msgid "Xorg Video driver set to %s"
+msgstr "Xorg video sürücüsü %s olarak ayarlandı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:275
+msgid "Color bit depth."
+msgstr "Renk bit derinliği."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:277
+msgid "You might want to skip this step. Choose \"16 bit\" if you are having problems and your video hardware is very old... or if you already know that your hardware works better with a 16 color bit depth"
+msgstr "Bu adımı atlamak isteyebilirsiniz. Sorun yaşıyorsanız ve video donanımınız çok eskiyse... ya da donanımınızın 16 renk bit derinliğiyle daha iyi çalıştığını zaten biliyorsanız \"16 bit\" seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:291
+msgid "Color bit depth UNSET"
+msgstr "Renk bit derinliği AYARLANMADI"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:293
+#, sh-printf-format
+msgid "Color bit depth set to %s"
+msgstr "Renk bit derinliği %s olarak ayarlandı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:331
+msgid "Enter the desired screen resolution:"
+msgstr "İstenen ekran çözünürlüğünü girin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:341
+#, sh-printf-format
+msgid "Screen resolution set to %s"
+msgstr "Ekran çözünürlüğü %s olarak ayarlandı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:343
+#, sh-printf-format
+msgid "%s rejected... probably not a valid screen resolution"
+msgstr "%s reddedildi... büyük olasılıkla geçerli bir ekran çözünürlüğü değil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:351
+msgid "Welcome"
+msgstr "Hoş Geldiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:352
+msgid "Do not configure anything (just continue)"
+msgstr "Hiçbir şeyi yapılandırma (sadece devam et)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:355
+msgid "Xorg Wizard"
+msgstr "Xorg Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:356
+msgid "Done"
+msgstr "Bitti"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:363
+msgid "Use alternative Xorg server"
+msgstr "Alternatif Xorg sunucusu kullan"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:364
+msgid "As a last resort you can use an alternative Xorg server version and drivers."
+msgstr "Son çare olarak alternatif bir Xorg sunucusu sürümü ve sürücüleri kullanabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:368
+msgid "Using"
+msgstr "Kullanılan:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:369
+msgid "If you are having problems with Xorg then you might want to set the options below.."
+msgstr "Xorg ile sorun yaşıyorsanız aşağıdaki seçenekleri ayarlamak isteyebilirsiniz.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:370
+msgid "New xorg.conf (reset)"
+msgstr "Yeni xorg.conf (sıfırla)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:371
+msgid "Set screen resolution..."
+msgstr "Ekran çözünürlüğünü ayarla..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:372
+msgid "Set color bith depth..."
+msgstr "Renk bit derinliğini ayarla..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:373
+msgid "Set video driver..."
+msgstr "Video sürücüsünü ayarla..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:374
+msgid "Start X Window System"
+msgstr "X Window System'i başlat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:377
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:581
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:407
+msgid "reset xorg.conf"
+msgstr "xorg.conf'u sıfırla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:408
+msgid "Confirm"
+msgstr "Onayla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:409
+msgid "All custom settings (if any) will be lost.\n\nxorgwizard-automatic will run so the new xorg.conf is usable"
+msgstr "Tüm özel ayarlar (varsa) kaybolacak.\n\nYeni xorg.conf'un kullanılabilir olması için xorgwizard-automatic çalıştırılacak"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:415
+msgid "xorg.conf has been reset. The command to start X is 'xwin'..."
+msgstr "xorg.conf sıfırlandı. X'i başlatma komutu 'xwin'..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:422
+msgid "Alternative Xorg server"
+msgstr "Alternatif Xorg sunucusu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:423
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:423
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:426
+msgid "By using this option the current Xorg server will be replaced permanently.."
+msgstr "Bu seçeneği kullanırsanız mevcut Xorg sunucusu kalıcı olarak değiştirilecektir.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:434
+#, sh-printf-format
+msgid "Now using xorg version: %s"
+msgstr "Şu Xorg sürümü kullanılıyor: %s"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:455
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:461
+msgid "Screen Resolution"
+msgstr "Ekran Çözünürlüğü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:458
+msgid "If you know what you do, you can also type a screen resolution, then click on Ok."
+msgstr "Ne yaptığınızı biliyorsanız bir ekran çözünürlüğü yazıp Tamam'a da tıklayabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:462
+msgid "This is specially for old hardware/old xorg versions.."
+msgstr "Bu, özellikle eski donanımlar/eski xorg sürümleri içindir.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:465
+msgid "Font DPI (Dots Per Inch)"
+msgstr "Yazı Tipi DPI (İnç Başına Nokta)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:466
+msgid "You can specify it manually in the Xorg configuration (recommended solution), but it may not work with buggy drivers.\n\nThis settings is stored in ~/.Xresources and is used by FontConfig"
+msgstr "Bunu Xorg yapılandırmasında elle belirtebilirsiniz (önerilen çözüm), ancak hatalı sürücülerde çalışmayabilir.\n\nBu ayar ~/.Xresources dosyasında saklanır ve FontConfig tarafından kullanılır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:484
+msgid "Launch the NVIDIA X Server Settings."
+msgstr "NVIDIA X Sunucu Ayarları'nı başlat."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:486
+msgid "nvidia-settings"
+msgstr "nvidia-settings"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:523
+msgid "Set screen resolution"
+msgstr "Ekran çözünürlüğünü ayarla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:543
+msgid "Color Bit Depth"
+msgstr "Renk Bit Derinliği"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:544
+msgid "You probably don't want to set this.."
+msgstr "Bunu büyük olasılıkla ayarlamak istemezsiniz.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:561
+msgid "Font DPI"
+msgstr "Yazı Tipi DPI"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:614
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:724
+msgid "Xorg Video Wizard"
+msgstr "Xorg Video Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:614
+msgid "For the changes to effect you must restart X... Would you like to restart X now?"
+msgstr "Değişikliklerin etkili olması için X'i yeniden başlatmanız gerekir... X'i şimdi yeniden başlatmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:624
+msgid "Xvidtune IMPORTANT HELP"
+msgstr "Xvidtune ÖNEMLİ YARDIM"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:624
+msgid "If you click the <b>Show</b> button, the adjusted settings will be what you want permanently. After hitting the <b>Quit</b> button, you will be given one last chance not to make the change permanent."
+msgstr "<b>Show</b> düğmesine tıklarsanız, ayarladığınız değerler kalıcı olarak istediğiniz değerler olur. <b>Quit</b> düğmesine bastıktan sonra, değişikliği kalıcı yapmamak için size son bir fırsat verilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:624
+msgid "Thus:"
+msgstr "Yani:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:624
+msgid "<b>Show</b> to record the settings (for later inclusion into xorg.conf)"
+msgstr "Ayarları kaydetmek için <b>Show</b> düğmesine basın (daha sonra xorg.conf dosyasına eklenmek üzere)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:624
+msgid "<b>Quit</b> to exit Xvidtune."
+msgstr "Xvidtune'dan çıkmak için <b>Quit</b> düğmesine basın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:624
+msgid "Please note that Xvidtune does not work with all video hardware, meaning that changing the settings will cause no change on the screen."
+msgstr "Xvidtune'un tüm video donanımlarıyla çalışmadığını unutmayın; bu durumda ayarları değiştirmek ekranda hiçbir değişiklik yapmaz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:629
+msgid "Xvidtune: Modeline"
+msgstr "Xvidtune: Modeline"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:629
+msgid "The new modeline is:"
+msgstr "Yeni modeline şudur:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:632
+msgid "Note, you will have to restart X for it to take effect. If it messes"
+msgstr "Not: etkili olması için X'i yeniden başlatmanız gerekir. X bozulursa,"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:633
+msgid "up X, edit from commandline 'mp /etc/X11/xorg.conf' and comment-out"
+msgstr "komut satırından 'mp /etc/X11/xorg.conf' ile dosyayı düzenleyin ve Monitor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:634
+msgid "the 'UseModes' line (do not delete it) in the Monitor section."
+msgstr "bölümündeki 'UseModes' satırını yorum satırı yapın (silmeyin)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:636
+msgid "To insert this into /etc/X11/xorg.conf, click 'Write' button..."
+msgstr "Bunu /etc/X11/xorg.conf dosyasına eklemek için 'Write' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:637
+msgid "To exit without changing xorg.conf, click 'Quit' button..."
+msgstr "xorg.conf dosyasını değiştirmeden çıkmak için 'Quit' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:658
+msgid "glxgears..."
+msgstr "glxgears..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:664
+msgid "report-video..."
+msgstr "report-video..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:692
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:696
+msgid "<b>Screensaver</b>\nConfigure screensaver.."
+msgstr "<b>Ekran koruyucu</b>\nEkran koruyucuyu yapılandır.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:703
+msgid "Wayland Video Wizard"
+msgstr "Wayland Video Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:705
+msgid "<b>Screen tuning</b> depends on the loaded video/graphics driver"
+msgstr "<b>Ekran ayarı</b>, yüklenen video/grafik sürücüsüne bağlıdır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:707
+msgid "<b>Display settings</b>\nSet resolution / color depth / refresh rate / position / rotation"
+msgstr "<b>Ekran ayarları</b>\nÇözünürlük / renk derinliği / yenileme hızı / konum / döndürme ayarla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:715
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:761
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:726
+msgid "Screen"
+msgstr "Ekran"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:726
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:728
+msgid "Screen tuning"
+msgstr "Ekran ayarı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:729
+msgid "<b>Screen tuning</b> depends on the loaded video/graphics driver, so if correct resolution is not there, check the advanced tab..."
+msgstr "<b>Ekran ayarı</b>, yüklenen video/grafik sürücüsüne bağlıdır; bu yüzden doğru çözünürlük yoksa gelişmiş sekmesine bakın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:730
+msgid "<b>Screen resolution / Color depth (xorg.conf)</b>\nGuarantees a proper X startup.."
+msgstr "<b>Ekran çözünürlüğü / Renk derinliği (xorg.conf)</b>\nDüzgün bir X başlangıcını garanti eder.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:733
+msgid "<b>Screen resolution (xrandr)</b>\nHow many vertical and horizontal pixels fits your screen.."
+msgstr "<b>Ekran çözünürlüğü (xrandr)</b>\nEkranınıza kaç dikey ve yatay piksel sığdığı.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:742
+msgid "Manage xorg.conf"
+msgstr "xorg.conf'u yönet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:743
+msgid "The behaviour of Xorg is controlled by a configuration file, /etc/X11/xorg.conf. This was generated automatically at the first boot, you may edit it manually."
+msgstr "Xorg'un davranışı, /etc/X11/xorg.conf yapılandırma dosyasıyla denetlenir. Bu dosya ilk açılışta otomatik olarak oluşturulmuştur, elle düzenleyebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:744
+msgid "You can <b>manually edit</b> /etc/X11/xorg.conf, but you will need to <b>restart X</b> (see Shutdown menu)."
+msgstr "/etc/X11/xorg.conf dosyasını <b>elle düzenleyebilirsiniz</b>, ancak <b>X'i yeniden başlatmanız</b> gerekir (Kapat menüsüne bakın)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:746
+msgid "<b>Monitor gamma calibration</b>\nAdjust monitor colors including screen brightness.."
+msgstr "<b>Monitör gama kalibrasyonu</b>\nEkran parlaklığı dahil monitör renklerini ayarlayın.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xorgwizard:749
+msgid "<b>X/Y correction</b>\nIf the screen is displaced or the width/height are wrong. This will modify xorg.conf. <b>Use with caution!</b>"
+msgstr "<b>X/Y düzeltmesi</b>\nEkran kaymışsa veya genişlik/yükseklik yanlışsa. Bu, xorg.conf dosyasını değiştirir. <b>Dikkatli kullanın!</b>"
+

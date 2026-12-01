@@ -1,0 +1,361 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:60
+msgid "Enable touchpad tapping for mouse button clicks"
+msgstr "Dokunmatik yüzey dokunuşunun fare düğmesi tıklaması olarak çalışmasını etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:68
+msgid "Mouse properties"
+msgstr "Fare özellikleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:70
+msgid "Configure your mouse"
+msgstr "Farenizi yapılandırın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:73
+msgid "Features"
+msgstr "Özellikler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:76
+msgid "Mouse has a scroll wheel"
+msgstr "Farenin kaydırma tekerleği var"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:81
+msgid "Middle button emulated on a 2-button mouse"
+msgstr "2 düğmeli farede orta düğme öykünmesi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:86
+msgid "Auto-hide mouse cursor when not moving"
+msgstr "Fare imlecini hareketsizken otomatik gizle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:91
+msgid "Left-handed mouse"
+msgstr "Solak fare"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:102
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:107
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:215
+msgid "Mouse sensitivity"
+msgstr "Fare duyarlılığı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:221
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:462
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:574
+msgid "Acceleration:"
+msgstr "Hızlanma:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:228
+msgid "The mouse will accelerate with this factor when moved more than 'threshold' pixels in a short time"
+msgstr "Fare kısa sürede 'eşik' pikselden fazla hareket ettirildiğinde bu çarpanla hızlanır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:231
+msgid "Threshold:"
+msgstr "Eşik:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:238
+msgid "Acceleration will happen when the mouse is moved this many pixels in a short time"
+msgstr "Fare kısa sürede bu kadar piksel hareket ettirildiğinde hızlanma devreye girer"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:247
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:724
+msgid "Apply"
+msgstr "Uygula"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:295
+msgid "Touchpad ON"
+msgstr "Dokunmatik yüzey AÇIK"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:309
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:375
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:376
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:527
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:555
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:556
+msgid "Flat"
+msgstr "Düz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:310
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:375
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:376
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:528
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:555
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:556
+msgid "Adaptive"
+msgstr "Uyarlamalı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:341
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:380
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:381
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:382
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:383
+msgid "None"
+msgstr "Yok"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:342
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:380
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:381
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:382
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:383
+msgid "Button areas"
+msgstr "Düğme alanları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:343
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:380
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:381
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:382
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:383
+msgid "Fingers"
+msgstr "Parmaklar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:349
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:387
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:388
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:389
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:390
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:391
+msgid "No scrolling"
+msgstr "Kaydırma yok"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:350
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:387
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:388
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:389
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:390
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:391
+msgid "2 fingers"
+msgstr "2 parmak"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:351
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:387
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:388
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:389
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:390
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:391
+msgid "Edge"
+msgstr "Kenar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:352
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:387
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:388
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:389
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:390
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:391
+msgid "On button down"
+msgstr "Düğme basılıyken"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:366
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:768
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:810
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:819
+msgid "Pointer Properties"
+msgstr "İşaretçi Özellikleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:366
+msgid "For the changes to effect you must restart X... Would you like to restart X now?"
+msgstr "Değişikliklerin etkili olması için X'i yeniden başlatmalısınız... X'i şimdi yeniden başlatmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:412
+msgid "Pointer properties"
+msgstr "İşaretçi özellikleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:417
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:758
+msgid "Touchpad"
+msgstr "Dokunmatik yüzey"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:422
+msgid "Tap to click"
+msgstr "Dokunarak tıkla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:427
+msgid "Tap and drag"
+msgstr "Dokun ve sürükle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:432
+msgid "Disable while typing"
+msgstr "Yazarken devre dışı bırak"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:438
+msgid "Clickpad method:"
+msgstr "Clickpad yöntemi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:440
+msgid "Click method for clickpads (no physical buttons)"
+msgstr "Clickpad'ler için tıklama yöntemi (fiziksel düğme yok)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:447
+msgid "Scroll method:"
+msgstr "Kaydırma yöntemi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:449
+msgid "Default is two-finger scrolling for multi-touch"
+msgstr "Varsayılan, çoklu dokunmalı dokunmatik yüzeylerde"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:450
+msgid "touchpads, or edge scrolling for single-touch."
+msgstr "iki parmakla kaydırma, tek dokunmalılarda ise kenardan kaydırmadır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:457
+msgid "Mouse &amp; Touchpad"
+msgstr "Fare &amp; Dokunmatik Yüzey"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:464
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:576
+msgid "Maximum acceleration: 1.0"
+msgstr "Maksimum hızlanma: 1.0"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:471
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:583
+msgid "Acceleration profile:"
+msgstr "Hızlanma profili:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:473
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:585
+msgid "Flat (constant) acceleration or Adaptive (varies with current mouse movement)"
+msgstr "Düz (sabit) hızlanma ya da Uyarlamalı (mevcut fare hareketine göre değişir)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:478
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:590
+msgid "Scroll indicator moves opposite direction of page contents"
+msgstr "Kaydırma göstergesi sayfa içeriğinin tersi yönde hareket eder"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:479
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:591
+msgid "Natural scrolling"
+msgstr "Doğal kaydırma"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:483
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:595
+msgid "Convert simultaneous left and right button clicks into a middle button"
+msgstr "Sol ve sağ düğme tıklamalarını aynı anda yapmayı orta düğme tıklamasına dönüştür"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:484
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:596
+msgid "Middle button emulation"
+msgstr "Orta düğme öykünmesi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:488
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:600
+msgid "Switch functions of left and right mouse buttons"
+msgstr "Sol ve sağ fare düğmelerinin işlevlerini değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:489
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:601
+msgid "Left-handed mode"
+msgstr "Solak kipi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:496
+msgid "Online libinput documentation"
+msgstr "Çevrimiçi libinput belgeleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:497
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:568
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:796
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:828
+msgid "Mouse Properties"
+msgstr "Fare Özellikleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:671
+msgid "Keyboard settings"
+msgstr "Klavye ayarları"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:675
+msgid "Volume:"
+msgstr "Ses düzeyi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:681
+msgid "Keyclick volume in percentage (0-100)"
+msgstr "Tuş tıklaması ses düzeyi, yüzde olarak (0-100)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:682
+msgid "Auto-repeat"
+msgstr "Otomatik yineleme"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:684
+msgid "Enable auto-repeat"
+msgstr "Otomatik yinelemeyi etkinleştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:694
+msgid "Delay:"
+msgstr "Gecikme:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:701
+msgid "(milliseconds)       "
+msgstr "(milisaniye)       "
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:703
+msgid "This is the delay before keys start repeating"
+msgstr "Bu, tuşların yinelenmeye başlamasından önceki gecikmedir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:706
+msgid "Rate:"
+msgstr "Hız:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:713
+msgid "(repeats per second)       "
+msgstr "(saniyedeki yineleme)       "
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:715
+msgid "This is the rate at which keys repeat"
+msgstr "Bu, tuşların yineleme hızıdır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:790
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:804
+msgid "Select touchpad manager (synaptics or libinput)"
+msgstr "Dokunmatik yüzey yöneticisini seçin (synaptics ya da libinput)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:835
+msgid "Mouse Sensitivity"
+msgstr "Fare Duyarlılığı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:845
+msgid "Input Wizard"
+msgstr "Girdi Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:847
+msgid "Configure your input devices"
+msgstr "Girdi aygıtlarınızı yapılandırın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:849
+msgid "Keyboard"
+msgstr "Klavye"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:855
+msgid "Layout for your country"
+msgstr "Ülkenize uygun düzen"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:863
+msgid "Advanced configuration"
+msgstr "Gelişmiş yapılandırma"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:871
+msgid "X Keyboard properties"
+msgstr "X Klavye özellikleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:875
+msgid "Pointer"
+msgstr "İşaretçi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/input-wizard:883
+msgid "Quit"
+msgstr "Çık"
+

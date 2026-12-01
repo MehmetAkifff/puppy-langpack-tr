@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:63
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:66
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:86
+msgid "Menu Manager"
+msgstr "Menü Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:63
+msgid "No description file is defined"
+msgstr "Tanım dosyası belirtilmemiş"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:66
+msgid "Do you want to overwrite existing file?"
+msgstr "Var olan dosyanın üzerine yazmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:88
+msgid "This controls what apps are shown in the menu on your system. Click on app to hide/show."
+msgstr "Bu, sisteminizdeki menüde hangi uygulamaların gösterileceğini belirler. Gizlemek/göstermek için uygulamaya tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:90
+msgid "Menu items"
+msgstr "Menü öğeleri"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:94
+msgid "Category"
+msgstr "Kategori"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:96
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:97
+msgid "System"
+msgstr "Sistem"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:98
+msgid "Setup"
+msgstr "Ayar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:99
+msgid "Utility"
+msgstr "Araçlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:100
+msgid "Filesystem"
+msgstr "Dosya sistemi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:101
+msgid "Graphic"
+msgstr "Grafik"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:102
+msgid "Document"
+msgstr "Belge"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:103
+msgid "Business"
+msgstr "İş"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:104
+msgid "Personal"
+msgstr "Kişisel"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:105
+msgid "Network"
+msgstr "Ağ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:106
+msgid "Internet"
+msgstr "İnternet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:107
+msgid "Multimedia"
+msgstr "Çokluortam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:108
+msgid "Fun"
+msgstr "Eğlence"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:110
+msgid "Building..."
+msgstr "Oluşturuluyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:119
+msgid "App"
+msgstr "Uygulama"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:119
+msgid "Description"
+msgstr "Açıklama"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:136
+msgid "Description file"
+msgstr "Tanım dosyası"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:142
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:157
+msgid "Edit menu item"
+msgstr "Menü öğesini düzenle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:163
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/menumanager:181
+msgid "Please wait. Updating menu..."
+msgstr "Lütfen bekleyin. Menü güncelleniyor..."
+

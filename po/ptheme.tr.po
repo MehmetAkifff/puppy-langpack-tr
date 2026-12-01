@@ -1,0 +1,280 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:47
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:66
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:73
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:106
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:51
+msgid "Template name"
+msgstr "Şablon adı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:61
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:337
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:101
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:77
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:118
+msgid "Theme already exist."
+msgstr "Tema zaten var."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:77
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:118
+msgid "Do you want to overwrite?"
+msgstr "Üzerine yazmak istiyor musunuz?"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:88
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:90
+msgid "Desktop icons"
+msgstr "Masaüstü simgeleri"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:90
+msgid "What icons should be placed on the desktop. Choose a template or save existing icons setup to a new one."
+msgstr "Masaüstüne hangi simgelerin yerleştirileceğini belirleyin. Bir şablon seçin veya mevcut simge düzenini yeni bir şablona kaydedin."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:92
+msgid "Desktop icons templates"
+msgstr "Masaüstü simge şablonları"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:94
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:290
+msgid "Themes"
+msgstr "Temalar"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:106
+msgid "Manage drive icons"
+msgstr "Sürücü simgelerini yönet"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:113
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:298
+msgid "Icons theme"
+msgstr "Simge teması"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:120
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:243
+msgid "Global theming"
+msgstr "Genel tema"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:129
+msgid "Save my icon setup"
+msgstr "Simge düzenimi kaydet"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:135
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:342
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:825
+msgid "Apply"
+msgstr "Uygula"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_roxpin:140
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:830
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:248
+msgid "theme switcher"
+msgstr "tema değiştirici"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:250
+msgid "A GTK-theme defines how widgets in programs shows up. This is buttons, lists, fields, and so on. Please apply a theme from the list."
+msgstr "Bir GTK teması, programlardaki bileşenlerin nasıl görüneceğini belirler. Bunlar düğmeler, listeler, alanlar vb. öğelerdir. Lütfen listeden bir tema uygulayın."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:251
+msgid "Preview"
+msgstr "Önizleme"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:254
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:255
+msgid "Simple item"
+msgstr "Basit öğe"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:257
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:258
+msgid "With image"
+msgstr "Görselli"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:259
+msgid "Menu"
+msgstr "Menü"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:263
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:264
+msgid "Check"
+msgstr "Onay"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:266
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:267
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:268
+msgid "Radio"
+msgstr "Radyo"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:271
+msgid "Button"
+msgstr "Düğme"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:273
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:274
+msgid "Toggle"
+msgstr "Geçiş"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:276
+msgid "Disabled"
+msgstr "Devre dışı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:281
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:282
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:283
+msgid "item"
+msgstr "öğe"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:288
+msgid "Define Theme"
+msgstr "Tema Tanımla"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:313
+msgid "Font"
+msgstr "Yazı Tipi"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme_gtk:330
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:813
+msgid "More themes"
+msgstr "Daha fazla tema"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:63
+msgid "My Puppy theme"
+msgstr "Puppy temam"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:67
+msgid "pTheme"
+msgstr "pTheme"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:67
+msgid "Nothing to save"
+msgstr "Kaydedilecek bir şey yok"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:77
+msgid "Theme name"
+msgstr "Tema adı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:87
+msgid "Icon"
+msgstr "Simge"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:88
+msgid "Theme icon"
+msgstr "Tema simgesi"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:145
+msgid "Changing theme"
+msgstr "Tema değiştiriliyor"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:334
+msgid "Theme modules aren't set, or not valid"
+msgstr "Tema modülleri ayarlanmamış veya geçerli değil"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:400
+msgid "Reading theme modules..."
+msgstr "Tema modülleri okunuyor..."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:433
+msgid "A <b>global theme</b> affects all themable modules in Puppy. Choose either a global theme or dig deeper into one of the modules."
+msgstr "Bir <b>genel tema</b>, Puppy'deki tüm temalandırılabilir modülleri etkiler. Bir genel tema seçin veya modüllerden birinin ayrıntılarına inin."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:458
+msgid "Theme modules"
+msgstr "Tema modülleri"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:465
+msgid "Wallpaper"
+msgstr "Duvar kâğıdı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:478
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:501
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:525
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:545
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:567
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:603
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:628
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:653
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:678
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:699
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:730
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:754
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:778
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:801
+msgid "More"
+msgstr "Daha fazla"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:488
+msgid "Apps decoration (gtk)"
+msgstr "Uygulama dekorasyonu (gtk)"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:512
+msgid "Colors of Window / Tray / Menu"
+msgstr "Pencere / Tepsi / Menü Renkleri"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:532
+msgid "Window buttons"
+msgstr "Pencere düğmeleri"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:553
+msgid "Tray preset"
+msgstr "Tepsi ön ayarı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:575
+msgid "Menu / Window size"
+msgstr "Menü / Pencere boyutu"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:615
+msgid "Icons theme (menu/desktop)"
+msgstr "Simge teması (menü/masaüstü)"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:640
+msgid "Icons theme (gtk-apps)"
+msgstr "Simge teması (gtk uygulamaları)"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:665
+msgid "Icons desktop arrangement (apps)"
+msgstr "Masaüstü simge düzeni (uygulamalar)"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:686
+msgid "Icons desktop arrangement (drives)"
+msgstr "Masaüstü simge düzeni (sürücüler)"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:712
+msgid "Mouse pointer"
+msgstr "Fare imleci"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:740
+msgid "Puppy top-layer"
+msgstr "Puppy üst katmanı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:755
+msgid "The Puppy top-layer controls color and size of gui-templates in /usr/lib/gtkdialog/. The config files is found in /usr/share/ptheme/gtkdialog."
+msgstr "Puppy üst katmanı, /usr/lib/gtkdialog/ içindeki arayüz şablonlarının renk ve boyutunu denetler. Yapılandırma dosyaları /usr/share/ptheme/gtkdialog içinde bulunur."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:764
+msgid "pWidgets profile"
+msgstr "pWidgets profili"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:787
+msgid "pWidgets theme"
+msgstr "pWidgets teması"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/ptheme:818
+msgid "Save global theme"
+msgstr "Genel temayı kaydet"
+

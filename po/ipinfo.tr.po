@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:34
+msgid "<b>External IP</b> (via opendns.com):"
+msgstr "<b>Harici IP</b> (opendns.com üzerinden):"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:53
+msgid "Hostname:"
+msgstr "Ana makine adı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:75
+msgid "No wireless extensions detected."
+msgstr "Kablosuz uzantı algılanmadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:106
+msgid "Show external IP  (query DNS servers at opendns.com) "
+msgstr "Harici IP'yi göster (opendns.com DNS sunucularını sorgula) "
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:136
+msgid "Network information"
+msgstr "Ağ bilgisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:138
+msgid "Interfaces"
+msgstr "Arayüzler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:138
+msgid "DNS"
+msgstr "DNS"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:138
+msgid "Routing"
+msgstr "Yönlendirme"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:138
+msgid "Wireless"
+msgstr "Kablosuz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:138
+msgid "Statistics"
+msgstr "İstatistikler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:141
+msgid "Kernel IP routing table"
+msgstr "Çekirdek IP yönlendirme tablosu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:142
+msgid "Wireless configuration:"
+msgstr "Kablosuz yapılandırma:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:143
+msgid "Network statistics:"
+msgstr "Ağ istatistikleri:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:147
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/ipinfo:176
+msgid "Please wait, probing..."
+msgstr "Lütfen bekleyin, yoklanıyor..."
+

@@ -1,0 +1,165 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:174
+msgid "N/A"
+msgstr "Yok"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:183
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:245
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:283
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:285
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:304
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:563
+msgid "Puppy Drive Mounter"
+msgstr "Puppy Sürücü Bağlayıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:185
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:555
+msgid "Edit label"
+msgstr "Etiketi düzenle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:194
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:756
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:199
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:760
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:245
+msgid "Unable to mount"
+msgstr "Bağlanamadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:283
+msgid "FAILURE! In the case of removable media, the most common reason is the media is not currently inserted. If so, please remedy."
+msgstr "BAŞARISIZ! Çıkarılabilir ortamlarda en sık rastlanan neden, ortamın o anda takılı olmamasıdır. Öyleyse lütfen giderin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:285
+msgid "KILL"
+msgstr "SONLANDIR"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:285
+msgid "EXIT"
+msgstr "ÇIK"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:285
+msgid "FAILURE!"
+msgstr "BAŞARISIZ!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:286
+msgid "One or more processes (programs) are currently\nusing the partition. Here they are:"
+msgstr "Bir veya daha fazla süreç (program) bölümü şu anda\nkullanıyor. İşte bu süreçler:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:290
+msgid "If you press the 'KILL' button, Puppy will attempt to\nkill the offending programs for you. Only do this as a\nlast resort."
+msgstr "'SONLANDIR' düğmesine basarsanız Puppy, sorun çıkaran programları\nsizin için\nsonlandırmayı deneyecektir. Bunu yalnızca son çare olarak yapın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:293
+msgid "Firstly you should try to close the programs\nmanually, so do not press 'KILL'."
+msgstr "Önce programları elle kapatmayı denemelisiniz,\nbu yüzden 'SONLANDIR'a basmayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:295
+msgid "PLEASE PRESS THE 'EXIT' BUTTON!"
+msgstr "LÜTFEN 'ÇIK' DÜĞMESİNE BASIN!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:304
+msgid "Remove media, then press <b>Ok</b>"
+msgstr "Ortamı çıkarın, sonra <b>Tamam</b>'a basın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:358
+msgid "Please wait, probing hardware..."
+msgstr "Lütfen bekleyin, donanım yoklanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:418
+msgid "DO NOT REMOVE MOUNTED MEDIA"
+msgstr "BAĞLI ORTAMI ÇIKARMAYIN"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:544
+msgid "Show location"
+msgstr "Konumu göster"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:560
+msgid "Check filesystem"
+msgstr "Dosya sistemini denetle"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:566
+msgid "Mount partition at boot"
+msgstr "Bölümü açılışta bağla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:577
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:598
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:614
+msgid "(un) Mount"
+msgstr "Bağla / bağlantıyı kes"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:593
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:606
+msgid "Play"
+msgstr "Oynat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:595
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:608
+msgid "Eject disc"
+msgstr "Diski çıkar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:604
+msgid "Disc information"
+msgstr "Disk bilgisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:616
+msgid "Swap off"
+msgstr "Takası kapat"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:619
+msgid "Swap on"
+msgstr "Takası aç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:664
+msgid "drive"
+msgstr "sürücü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:665
+msgid "usbdrv"
+msgstr "usbdrv"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:666
+msgid "optical"
+msgstr "optik"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:667
+msgid "card"
+msgstr "kart"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:668
+msgid "floppy"
+msgstr "disket"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:693
+msgid "Refresh"
+msgstr "Yenile"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:743
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:745
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:746
+msgid "If you don't have many drives or partitions, you may find it more convenient to see everything in one window. Untick the box if you want the default tabbed interface, or tick for a single window."
+msgstr "Çok sayıda sürücünüz veya bölümünüz yoksa, her şeyi tek pencerede görmek daha kullanışlı olabilir. Varsayılan sekmeli arayüzü istiyorsanız kutunun işaretini kaldırın, tek pencere için işaretleyin."
+
+#: woof-code/rootfs-skeleton/usr/sbin/pmount:748
+msgid "Tick box for single window"
+msgstr "Tek pencere için kutuyu işaretleyin"
+

@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:19
+msgid "Puppy Desktop"
+msgstr "Puppy Masaüstü"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:21
+msgid "Please choose from the options below which aspect of the desktop you would like to change."
+msgstr "Lütfen masaüstünün hangi yönünü değiştirmek istediğinizi aşağıdaki seçeneklerden seçin."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:26
+msgid "Tray"
+msgstr "Görev Çubuğu"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:31
+msgid "Windows"
+msgstr "Pencereler"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:36
+msgid "Menu"
+msgstr "Menü"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:40
+msgid "Define key combinations and mouse-clicks for actions"
+msgstr "Eylemler için tuş bileşimlerini ve fare tıklamalarını tanımlayın"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:41
+msgid "Shortcuts"
+msgstr "Kısayollar"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:49
+msgid "Wallpaper"
+msgstr "Duvar Kâğıdı"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:55
+msgid "Theming"
+msgstr "Temalandırma"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:60
+msgid "Font"
+msgstr "Yazı Tipi"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:66
+msgid "Corner action"
+msgstr "Köşe eylemi"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:74
+msgid "Desktop Icons"
+msgstr "Masaüstü Simgeleri"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:79
+msgid "Transparent widgets on the desktop"
+msgstr "Masaüstünde saydam gereçler"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:80
+msgid "Widgets"
+msgstr "Gereçler"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:90
+msgid "Desktop icons"
+msgstr "Masaüstü simgeleri"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:92
+msgid "Drag an application icon to the desktop to add it there"
+msgstr "Masaüstüne eklemek için bir uygulama simgesini masaüstüne sürükleyin"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:93
+msgid "Add app"
+msgstr "Uygulama ekle"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:97
+msgid "Manage which drive icons will appear on the desktop and in what position"
+msgstr "Hangi sürücü simgelerinin masaüstünde ve hangi konumda görüneceğini yönetin"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:98
+msgid "Drives"
+msgstr "Sürücüler"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:102
+msgid "Choose how many application icons will be on the desktop"
+msgstr "Masaüstünde kaç uygulama simgesi bulunacağını seçin"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:103
+msgid "Arrangement"
+msgstr "Düzen"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:110
+msgid "Choose theme for the desktop icons"
+msgstr "Masaüstü simgeleri için tema seçin"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:111
+msgid "Theme"
+msgstr "Tema"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:123
+msgid "Stick applets to your desktop"
+msgstr "Küçük uygulamaları masaüstüne sabitleyin"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:126
+msgid "Click to start applet. Move it to position with mouse <b>while pressing Alt-button</b>. The applets will show up at given position at next boot."
+msgstr "Küçük uygulamayı başlatmak için tıklayın. Fareyle <b>Alt tuşuna basarak</b> istediğiniz konuma taşıyın. Küçük uygulamalar bir sonraki açılışta belirtilen konumda görünür."
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:128
+msgid "Calendar with notetaking features"
+msgstr "Not alma özellikli takvim"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:130
+msgid "Calendar"
+msgstr "Takvim"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:133
+msgid "Analog clock"
+msgstr "Analog saat"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:134
+msgid "Clock"
+msgstr "Saat"
+
+#: woof-code/rootfs-packages/ptheme/usr/sbin/pdesktop:146
+msgid "Quit"
+msgstr "Çık"
+

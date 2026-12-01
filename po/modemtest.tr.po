@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:26
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:27
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:43
+msgid "Okay, the modem was probed and it responded, confirming that it does exist."
+msgstr "Tamam, modem yoklandı ve yanıt verdi; bu da modemin var olduğunu doğruluyor."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:43
+msgid "Now the probe can be done to determine a suitable initialization string."
+msgstr "Şimdi uygun bir başlatma dizgisini belirlemek için yoklama yapılabilir."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:43
+msgid "Click the 'Yes' button to do this (recommended), or 'No' if you already have a suitable initialization string for this modem in /etc/wvdial.conf (the configuration file for PupDial) ...That would probably be the case if you had used this modem the last time that you ran PupDial."
+msgstr "Bunu yapmak için 'Evet' düğmesine tıklayın (önerilir). Bu modem için /etc/wvdial.conf dosyasında (PupDial'ın yapılandırma dosyası) zaten uygun bir başlatma dizgisi varsa 'Hayır'a tıklayın... Bu modemi PupDial'ı en son çalıştırdığınızda kullandıysanız büyük olasılıkla durum budur."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:43
+msgid "Note: For some modern modems, the default 'ATZ' initialization string is sufficient and you do not have to do this probe; however it does not do any harm to do so (and gives further confirmation the modem works)."
+msgstr "Not: Bazı modern modemler için varsayılan 'ATZ' başlatma dizgisi yeterlidir ve bu yoklamayı yapmanız gerekmez; ancak yapmanın bir zararı yoktur (ayrıca modemin çalıştığını bir kez daha doğrular)."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:45
+#, sh-format
+msgid "Success! The modem responds as $DEVM. (The modem is there; getting it to dial out is another matter.)"
+msgstr "Başarılı! Modem $DEVM olarak yanıt veriyor. (Modem orada; ama numara çevirmesini sağlamak ayrı bir konu.)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:45
+#, sh-format
+msgid "Click the 'yes' button if you would like /dev/modem to be a link to ${DEVM} and Wvdial configuration file /etc/wvdial.conf to be set with entry 'Modem = /dev/${DEVM}'."
+msgstr "/dev/modem'in ${DEVM} aygıtına bir bağlantı olmasını ve Wvdial yapılandırma dosyası /etc/wvdial.conf içinde 'Modem = /dev/${DEVM}' girdisinin ayarlanmasını istiyorsanız 'Evet' düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:45
+msgid "An attempt will also be made to determine appropriate modem initialization strings."
+msgstr "Uygun modem başlatma dizgilerini belirlemek için de bir deneme yapılacaktır."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:83
+msgid "Verifying modem is present..."
+msgstr "Modemin varlığı doğrulanıyor..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:92
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:94
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:135
+msgid "PupDial: modem test"
+msgstr "PupDial: modem sınaması"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:92
+#, sh-format
+msgid "Success! The modem responds as $DEVM."
+msgstr "Başarılı! Modem $DEVM olarak yanıt veriyor."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:92
+msgid "(The modem is there; getting it to dial out is another matter!)"
+msgstr "(Modem orada; ama numara çevirmesini sağlamak ayrı bir konu!)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:96
+msgid "Please wait, updating settings..."
+msgstr "Lütfen bekleyin, ayarlar güncelleniyor..."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:115
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:123
+msgid "PupDial: Initialization string"
+msgstr "PupDial: Başlatma dizgisi"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:115
+msgid "There is a problem -- probing did not generate an initialization string."
+msgstr "Bir sorun var: yoklama bir başlatma dizgisi üretmedi."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:115
+msgid "You could try unplugging the modem, reboot Puppy then plug in the modem and try again with PupDial."
+msgstr "Modemi çıkarıp Puppy'yi yeniden başlatabilir, ardından modemi takıp PupDial ile yeniden deneyebilirsiniz."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:115
+msgid "Alternatively, in the PupDial main GUI window, try one of these strings in the second initialization-string entry box (write them down!)"
+msgstr "Alternatif olarak, PupDial ana pencerede ikinci başlatma dizgisi giriş kutusuna şu dizgilerden birini deneyin (not edin!)"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:123
+msgid "The PupDial configuration file /etc/wvdial.conf has initialization strings in it from previous usage of PupDial."
+msgstr "PupDial yapılandırma dosyası /etc/wvdial.conf, PupDial'ın önceki kullanımından kalma başlatma dizgileri içeriyor."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:123
+msgid "Would you like to reset them to the default ('ATZ' only)?"
+msgstr "Bunları varsayılana ('ATZ' yalnızca) sıfırlamak ister misiniz?"
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:123
+msgid "Note, you might want to do this if you have changed modems and you know that the defaults are sufficient. If in doubt, click 'No'."
+msgstr "Not: Modem değiştirdiyseniz ve varsayılanların yeterli olduğunu biliyorsanız bunu yapmak isteyebilirsiniz. Emin değilseniz 'Hayır'a tıklayın."
+
+#: woof-code/rootfs-packages/pupdial/usr/local/pupdial/modemtest:135
+msgid "Sorry, the modem was not detected as"
+msgstr "Üzgünüz, modem şu olarak algılanmadı:"
+

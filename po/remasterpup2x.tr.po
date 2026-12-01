@@ -1,0 +1,406 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:41
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:42
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:43
+msgid "Puppy simple CD remaster"
+msgstr "Puppy basit CD yeniden oluşturma"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:44
+msgid "ERROR"
+msgstr "HATA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:45
+msgid "currently mounted"
+msgstr "şu anda bağlı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:46
+msgid "not mounted"
+msgstr "bağlı değil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:47
+msgid "Filesystem"
+msgstr "Dosya sistemi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:48
+msgid "Size"
+msgstr "Boyut"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:49
+msgid "Free"
+msgstr "Boş"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:56
+msgid "NO CD/DVD drives found."
+msgstr "CD/DVD sürücüsü bulunamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:76
+msgid "Puppy live-CD or virtual CD was not found."
+msgstr "Puppy canlı CD'si veya sanal CD bulunamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:82
+msgid "Choose the CD/DVD drive..."
+msgstr "CD/DVD sürücüsünü seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:107
+#, sh-format
+msgid "This program requires a ${PUPPYSFS} file mounted on /initrd${PUP_LAYER}."
+msgstr "Bu program, /initrd${PUP_LAYER} konumuna bağlı bir ${PUPPYSFS} dosyası gerektirir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:108
+msgid "Which is not the case here, probably because this is a full hard drive installation?"
+msgstr "Burada durum böyle değil, muhtemelen bu bir tam sabit disk kurulumu olduğu için?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:109
+msgid "Whatever, boot Puppy from live-CD and then you will be able to use this script."
+msgstr "Neyse, Puppy'yi canlı CD'den açın, ardından bu betiği kullanabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:111
+#, sh-format
+msgid "Note, I have not tried it, but if you setup the situation of ${PUPPYSFS} mounted on directory /initrd${PUP_LAYER}, that will be acceptable for this program."
+msgstr "Not: Denemedim, ancak ${PUPPYSFS} dosyasını /initrd${PUP_LAYER} dizinine bağlı olacak şekilde hazırlarsanız bu program için yeterli olacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:112
+msgid "You will also need a current live-CD, as the program gets files off it."
+msgstr "Program dosyaları ondan aldığı için güncel bir canlı CD'ye de ihtiyacınız olacak."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:113
+msgid "Anyone want to try it?"
+msgstr "Deneyen olur mu?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:115
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:839
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:896
+msgid "Click 'Ok' button to quit..."
+msgstr "Çıkmak için 'Tamam' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:124
+msgid "Welcome! This little program takes a snapshot of your current system and create a ISO file."
+msgstr "Hoş geldiniz! Bu küçük program, mevcut sisteminizin anlık görüntüsünü alır ve bir ISO dosyası oluşturur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:126
+#, sh-format
+msgid "A Puppy live-CD has 4 main files: vmlinuz, isolinux.cfg, initrd.gz and ${PUPPYSFS}. Note, in some builds of Puppy there may also be a 5th file, ${ZDRVSFS}."
+msgstr "Bir Puppy canlı CD'sinde 4 ana dosya bulunur: vmlinuz, isolinux.cfg, initrd.gz ve ${PUPPYSFS}. Not: Puppy'nin bazı yapılarında 5. bir dosya, ${ZDRVSFS} da bulunabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:128
+#, sh-format
+msgid "It is ${PUPPYSFS} that mainly interests us here: it has the entire Puppy filesystem, everything from '/' down. What this script does is rebuild this file ${PUPPYSFS}, with everything currently under '/' -- that is, all user-installed packages, all mounted .sfs extension files, everything, gets combined into one file, ${PUPPYSFS}."
+msgstr "Burada bizi asıl ilgilendiren ${PUPPYSFS} dosyasıdır: Puppy'nin '/' dizininden itibaren tüm dosya sistemini içerir. Bu betiğin yaptığı, bu ${PUPPYSFS} dosyasını şu anda '/' altındaki her şeyle yeniden oluşturmaktır. Yani kullanıcının kurduğu tüm paketler, bağlı tüm .sfs uzantılı dosyalar, her şey tek bir dosyada, ${PUPPYSFS} içinde birleştirilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:130
+msgid "Click OK button to continue (or close window to quit)..."
+msgstr "Devam etmek için Tamam düğmesine tıklayın (veya çıkmak için pencereyi kapatın)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:136
+msgid "Calculating needed working space."
+msgstr "Gereken çalışma alanı hesaplanıyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:137
+msgid "Please wait, this may take awhile..."
+msgstr "Lütfen bekleyin, bu biraz zaman alabilir..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:207
+msgid "Note 2: you can use the tmpfs ramdisk, which is in RAM, if it has enough space."
+msgstr "Not 2: Yeterli alanı varsa, RAM'de bulunan tmpfs ramdisk'i kullanabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:214
+msgid "A working area is required in which to create the new live-CD iso file."
+msgstr "Yeni canlı CD iso dosyasını oluşturmak için bir çalışma alanı gereklidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:215
+#, sh-format
+msgid "Here are the available partitions. You must choose one that has at least ${SIZENEEDEDM}M free space on it."
+msgstr "Kullanılabilir bölümler burada. En az ${SIZENEEDEDM}M boş alanı olan bir bölüm seçmelisiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:215
+msgid "You will need an extra 100 - 300MB space (whatever the size of ISO file is going to be)."
+msgstr "Ek olarak 100 - 300MB alana ihtiyacınız olacak (ISO dosyasının boyutu ne olacaksa)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:217
+#, sh-format
+msgid "If the partition that you would like to use has less than ${SIZENEEDEDM}M free space on it, you will need to quit this script and delete some files."
+msgstr "Kullanmak istediğiniz bölümde ${SIZENEEDEDM}M'den az boş alan varsa bu betikten çıkıp bazı dosyaları silmeniz gerekir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:219
+msgid "Note 1: you can use a usb drive, but it needs to have been plugged in before running this script, so that it will get detected."
+msgstr "Not 1: USB sürücü kullanabilirsiniz, ancak algılanması için bu betiği çalıştırmadan önce takılmış olması gerekir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:221
+msgid "Highlight desired choice then click OK button..."
+msgstr "İstediğiniz seçeneği vurgulayın, ardından Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:257
+#, sh-format
+msgid "${SFSPATH} found."
+msgstr "${SFSPATH} bulundu."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:258
+msgid "Do you want to reuse it without any change?"
+msgstr "Hiçbir değişiklik yapmadan yeniden kullanmak istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:259
+msgid "If uncertain, click the 'No' button"
+msgstr "Emin değilseniz 'Hayır' düğmesine tıklayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:271
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:295
+#, sh-format
+msgid "Directory ${WKGMNTPT}/puppylivecdbuild already exists."
+msgstr "${WKGMNTPT}/puppylivecdbuild dizini zaten var."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:273
+msgid "Normally, this would be created fresh, empty. However, it exists from a previous execution of 'remasterpup2' script (this program), with files in it. You may choose to leave these files in-place, for the current remaster. If uncertain, click the 'Erase' button."
+msgstr "Normalde bu dizin boş olarak yeniden oluşturulur. Ancak 'remasterpup2' betiğinin (bu program) önceki bir çalıştırmasından kalmıştır ve içinde dosyalar vardır. Bu dosyaları mevcut yeniden oluşturma için yerinde bırakmayı seçebilirsiniz. Emin değilseniz 'Sil' düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:275
+msgid "Note, if you choose to retain the files: The next operation is this script will will read files from a CD, however they will not over-write existing files. Therefore, any customised files will be retained."
+msgstr "Not: Dosyaları korumayı seçerseniz, bu betiğin sonraki işlemi bir CD'den dosya okuyacaktır, ancak mevcut dosyaların üzerine yazmayacaktır. Bu nedenle özelleştirilmiş dosyalar korunur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:277
+msgid "WARNING: If the files in 'puppylivecdbuild' are for a different version of Puppy, click the 'Erase' button."
+msgstr "UYARI: 'puppylivecdbuild' içindeki dosyalar Puppy'nin farklı bir sürümüne aitse 'Sil' düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:278
+msgid "Again, warning, if at all uncertain, click the 'Erase' button."
+msgstr "Yine uyarıyorum, en ufak bir kuşkunuz varsa 'Sil' düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:280
+msgid "Click 'Keep' button to retain the files..."
+msgstr "Dosyaları korumak için 'Koru' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:281
+msgid "Click 'Erase' button to delete the files..."
+msgstr "Dosyaları silmek için 'Sil' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:282
+msgid "Keep"
+msgstr "Koru"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:283
+msgid "Erase"
+msgstr "Sil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:294
+msgid "NOTICE:"
+msgstr "BİLDİRİM:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:296
+msgid "If you want to re-use the files in it, and not re-read files from the CD (or virtual-CD), just click the window close-box to bypass this operation."
+msgstr "İçindeki dosyaları yeniden kullanmak ve CD'den (veya sanal CD'den) yeniden dosya okumamak istiyorsanız, bu işlemi atlamak için pencere kapatma düğmesine tıklamanız yeterlidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:297
+msgid "(You may view the directory contents with a file-manager to satisfy yourself whether these files should be re-used)"
+msgstr "(Bu dosyaların yeniden kullanılıp kullanılmayacağına karar vermek için dizin içeriğini bir dosya yöneticisiyle görüntüleyebilirsiniz)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:299
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:322
+msgid "This remaster program needs to read some files off the current live-CD."
+msgstr "Bu yeniden oluşturma programının mevcut canlı CD'den bazı dosyaları okuması gerekir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:301
+msgid "However, if a CD-image file (which has filename extension .iso) is mounted, the files may be read from that. We refer to this as a 'virtual CD'. To mount a virtual CD, just click on a .iso file."
+msgstr "Ancak uzantısı .iso olan bir CD imaj dosyası bağlıysa, dosyalar ondan okunabilir. Buna 'sanal CD' diyoruz. Sanal CD bağlamak için bir .iso dosyasına tıklamanız yeterlidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:303
+#, sh-format
+msgid "WARNING: Be sure that the live-CD or .iso file is the correct one for the currently running Puppy, which is '${DISTRO_NAME}', version ${DISTRO_VERSION}. As a check, it must have in it the file '${DISTRO_PUPPYSFS}'"
+msgstr "UYARI: Canlı CD'nin veya .iso dosyasının, şu anda çalışan Puppy'ye, yani '${DISTRO_NAME}' sürüm ${DISTRO_VERSION} için doğru olduğundan emin olun. Kontrol için içinde '${DISTRO_PUPPYSFS}' dosyası bulunmalıdır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:305
+msgid "If you want to read the files off a .iso file rather than a CD/DVD, please click on the .iso file right now (before clicking the 'OK' button below)"
+msgstr "Dosyaları bir CD/DVD yerine bir .iso dosyasından okumak istiyorsanız, lütfen şimdi (aşağıdaki 'Tamam' düğmesine tıklamadan önce) .iso dosyasına tıklayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:306
+msgid "Alternatively, if you want to read the files off a Puppy live-CD, insert it in drive, then click 'OK' button."
+msgstr "Dosyaları bir Puppy canlı CD'sinden okumak istiyorsanız, onu sürücüye takın, ardından 'Tamam' düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:323
+msgid "You can also use a .iso file if it is already mounted as a virtual CD (you would need to have previously clicked on a .iso file to mount it)."
+msgstr "Zaten sanal CD olarak bağlıysa bir .iso dosyasını da kullanabilirsiniz (daha önce bir .iso dosyasına tıklayarak bağlamış olmanız gerekir)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:337
+msgid "Mounted CD, get rid of it before running this program!"
+msgstr "CD bağlı, bu programı çalıştırmadan önce bağlantısını kesin!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:346
+#, sh-format
+msgid "Please insert the current Puppy live-CD into drive ${BURNERDRV}."
+msgstr "Lütfen mevcut Puppy canlı CD'sini ${BURNERDRV} sürücüsüne takın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:347
+msgid "Then click OK..."
+msgstr "Ardından Tamam düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:367
+#, sh-format
+msgid "Copying files from CD to ${WKGMNTPT}/puppylivecdbuild/, please wait..."
+msgstr "Dosyalar CD'den ${WKGMNTPT}/puppylivecdbuild/ konumuna kopyalanıyor, lütfen bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:387
+#, sh-format
+msgid "Do you like to make ${ZDRVSFS}, the separate driver file?"
+msgstr "Ayrı sürücü dosyası olan ${ZDRVSFS} dosyasını oluşturmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:395
+msgid "You can use xz or gzip compression. Choose one..."
+msgstr "xz veya gzip sıkıştırması kullanabilirsiniz. Birini seçin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:404
+#, sh-format
+msgid "Creating the ${PUPPYSFS} file in ${WKGMNTPT}/puppylivecdbuild/."
+msgstr "${PUPPYSFS} dosyası ${WKGMNTPT}/puppylivecdbuild/ içinde oluşturuluyor."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:405
+msgid "This can take quite a long time, so please wait.... and wait..."
+msgstr "Bu oldukça uzun sürebilir, lütfen bekleyin.... ve bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:406
+#, sh-format
+msgid "This window will disappear when ${PUPPYSFS} is finally created."
+msgstr "${PUPPYSFS} sonunda oluşturulduğunda bu pencere kapanacaktır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:407
+msgid "Please wait..."
+msgstr "Lütfen bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:608
+#, sh-format
+msgid "This program has created folder /tmp/root, which has everything that is now going to be added as /root in the ${PUPPYSFS} file."
+msgstr "Bu program /tmp/root klasörünü oluşturdu. Şu anda ${PUPPYSFS} dosyasına /root olarak eklenecek her şey bu klasördedir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:609
+msgid "This is mostly 'pristine', as obviously you do not want all your cache files, temp files, email files, and other working/temporary files to be the ISO. However, if you are familiar with the workings of Puppy, you might like to take a look at /tmp/root right now, and possibly add anything that you want from /root (or remove something!)"
+msgstr "Bu klasör çoğunlukla 'temiz' durumdadır, çünkü önbellek dosyalarınızın, geçici dosyalarınızın, e-posta dosyalarınızın ve diğer çalışma/geçici dosyalarınızın ISO içinde olmasını elbette istemezsiniz. Ancak Puppy'nin işleyişine aşinaysanız şimdi /tmp/root klasörüne göz atmak ve belki /root içinden istediğiniz bir şeyi eklemek (veya bir şeyi kaldırmak!) isteyebilirsiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:610
+msgid "(if you think that this program has missed out something important, please let us know.."
+msgstr "(bu programın önemli bir şeyi atladığını düşünüyorsanız, lütfen bize bildirin.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:612
+#, sh-format
+msgid "After examining /tmp/root, click 'Ok' to add /root in ${PUPPYSFS} file..."
+msgstr "/tmp/root klasörünü inceledikten sonra, /root dizinini ${PUPPYSFS} dosyasına eklemek için 'Tamam'a tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:659
+msgid "Hardware customisation was not chosen."
+msgstr "Donanım özelleştirmesi seçilmedi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:661
+#, sh-format
+msgid "Have created the /etc directory for the new ${PUPPYSFS} file."
+msgstr "Yeni ${PUPPYSFS} dosyası için /etc dizini oluşturuldu."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:662
+msgid "It is in a 'pristine' state, but you can choose to customise it."
+msgstr "Bu dizin 'temiz' durumdadır, ancak özelleştirmeyi seçebilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:663
+msgid "Do you want to add customisations for your hardware? Examples are mouse, keyboard, video. But, if you answer 'Yes' here, the live-CD will be preconfigured for your PC only. Therefore, it is best to answer 'No' if you want to boot the new live-CD on different PCs."
+msgstr "Donanımınız için özelleştirmeler eklemek istiyor musunuz? Örnekler: fare, klavye, ekran kartı. Ancak burada 'Evet' yanıtını verirseniz canlı CD yalnızca sizin bilgisayarınız için önceden yapılandırılır. Bu nedenle yeni canlı CD'yi farklı bilgisayarlarda açmayı düşünüyorsanız 'Hayır' yanıtını vermek en iyisidir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:665
+msgid "Click 'Yes' button to customise /etc..."
+msgstr "/etc dizinini özelleştirmek için 'Evet' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:666
+msgid "Click 'No' button not to customise (recommended)..."
+msgstr "Özelleştirmemek için 'Hayır' düğmesine tıklayın (önerilir)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:689
+msgid "These files were customised in /etc:"
+msgstr "/etc içinde şu dosyalar özelleştirildi:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:691
+msgid "Also these directories:"
+msgstr "Ayrıca şu dizinler:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:704
+msgid "If you know what you are doing, you can now modify any files in /tmp/etc folder. This is just about to be added to /etc in the .sfs file."
+msgstr "Ne yaptığınızı biliyorsanız artık /tmp/etc klasöründeki herhangi bir dosyayı değiştirebilirsiniz. Bu klasör az sonra .sfs dosyasındaki /etc dizinine eklenecek."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:705
+msgid "Do anything you want before clicking 'Ok'."
+msgstr "'Tamam'a tıklamadan önce istediğiniz her şeyi yapın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:706
+msgid "(If this program has missed something important, let me know -- Barry Kauler)"
+msgstr "(Bu program önemli bir şeyi atladıysa bana bildirin, Barry Kauler)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:708
+#, sh-format
+msgid "Click 'Ok' to add /etc in ${PUPPYSFS} file..."
+msgstr "/etc dizinini ${PUPPYSFS} dosyasına eklemek için 'Tamam'a tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:767
+msgid "Almost ready to create the new ISO file!"
+msgstr "Yeni ISO dosyasını oluşturmaya neredeyse hazır!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:769
+msgid "If you want to add any more files, say extra SFS files, or to edit or modify the files in any way, do it now. Note, if you add an extra SFS file, say 'devx.sfs' then it will be available for use when you boot the new live-CD."
+msgstr "Daha fazla dosya eklemek, örneğin ek SFS dosyaları eklemek veya dosyaları herhangi bir şekilde düzenlemek istiyorsanız şimdi yapın. Not: 'devx.sfs' gibi ek bir SFS dosyası eklerseniz, yeni canlı CD'yi açtığınızda kullanılabilir olur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:771
+#, sh-format
+msgid "If you want to make any changes, use ROX-Filer to open ${WKGMNTPT}/puppylivecdbuild/ and do so now, before clicking the 'OK' button."
+msgstr "Herhangi bir değişiklik yapmak istiyorsanız, ROX-Filer ile ${WKGMNTPT}/puppylivecdbuild/ dizinini açın ve 'Tamam' düğmesine tıklamadan önce şimdi yapın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:779
+msgid "No boot loaders found. You need isolinux.bin or grldr to make bootable CD."
+msgstr "Önyükleyici bulunamadı. Önyüklenebilir CD yapmak için isolinux.bin veya grldr gerekir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:780
+msgid "Click 'OK' to quit."
+msgstr "Çıkmak için 'Tamam'a tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:781
+#, sh-format
+msgid "(leaving ${WKGMNTPT}/puppylivecdbuild/ files in existence)"
+msgstr "(${WKGMNTPT}/puppylivecdbuild/ dosyaları bırakılıyor)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:836
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:892
+#, sh-format
+msgid "${WKGMNTPT}/custom-puppy${UEFI}.iso created."
+msgstr "${WKGMNTPT}/custom-puppy${UEFI}.iso oluşturuldu."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:838
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:895
+#, sh-format
+msgid "${WKGMNTPT}/puppylivecdbuild/ files left in existence."
+msgstr "${WKGMNTPT}/puppylivecdbuild/ dosyaları bırakıldı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:856
+msgid "ISO file not created."
+msgstr "ISO dosyası oluşturulmadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:857
+#, sh-format
+msgid "Click 'Yes' button to create a 'custom-puppy.iso' in ${WKGMNTPT}/ (assuming that there is 100MB-300MB free space)..."
+msgstr "${WKGMNTPT}/ içinde 'custom-puppy.iso' oluşturmak için 'Evet' düğmesine tıklayın (100MB-300MB boş alan olduğu varsayılır)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:858
+#, sh-format
+msgid "Click 'No' button (or close-box on window) to quit program at this point (leaving  ${WKGMNTPT}/puppylivecdbuild/ files in existence)..."
+msgstr "Bu noktada programdan çıkmak için 'Hayır' düğmesine tıklayın (veya pencerenin kapatma düğmesine) (${WKGMNTPT}/puppylivecdbuild/ dosyaları yerinde bırakılarak)..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remasterpup2:862
+msgid "You can add the CD volume ID."
+msgstr "CD birim kimliğini ekleyebilirsiniz."
+

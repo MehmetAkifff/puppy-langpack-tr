@@ -1,0 +1,133 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:56
+msgid "NOTE:"
+msgstr "NOT:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:57
+msgid "It may be that the local package database needs to be updated. In some cases, the packages in the online package repository change, so you may be trying to download a package that no longer exists. One way to check this is to go to the URL with your web browser:"
+msgstr "Yerel paket veritabanının güncellenmesi gerekiyor olabilir. Bazı durumlarda çevrimiçi paket deposundaki paketler değişir, bu yüzden artık var olmayan bir paketi indirmeye çalışıyor olabilirsiniz. Bunu denetlemenin bir yolu, URL'ye web tarayıcınızla gitmektir:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:59
+msgid "If the URL is working and the repository has a later package, cancel the current operation. In the Puppy Package Manager main window, click the 'Configure' button, then the 'Update now' button -- this will update the local database. Be warned though, for some large repositories this process may take awhile."
+msgstr "URL çalışıyorsa ve depoda daha yeni bir paket varsa, geçerli işlemi iptal edin. Puppy Paket Yöneticisi ana penceresinde 'Yapılandır' düğmesine, ardından 'Şimdi güncelle' düğmesine tıklayın. Bu, yerel veritabanını güncelleyecektir. Ancak bazı büyük depolarda bu işlemin biraz uzun sürebileceğini unutmayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:66
+msgid "Testing file exists:"
+msgstr "Dosyanın varlığı sınanıyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:71
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:104
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:153
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:183
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:193
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:205
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:231
+msgid "Puppy File Downloader"
+msgstr "Puppy Dosya İndirici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:71
+msgid "TEST AGAIN"
+msgstr "TEKRAR SINA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:71
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:231
+msgid "GIVE UP"
+msgstr "VAZGEÇ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:71
+msgid "Tested if remote file exists, but failed, see log top-left of screen.\nDo you want to test again, or give up?"
+msgstr "Uzak dosyanın varlığı sınandı ancak başarısız oldu, ekranın sol üstündeki günlüğe bakın.\nYeniden sınamak mı, yoksa vazgeçmek mi istiyorsunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:105
+msgid "Oh dear, something seems to be wrong with the URL:"
+msgstr "Eyvah, URL ile ilgili bir sorun var gibi görünüyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:107
+msgid "A probe of the remote file could not retrieve correct information\non it."
+msgstr "Uzak dosyanın yoklanması, dosya hakkında doğru bilgi\nalamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:110
+msgid "Click button to abort download..."
+msgstr "İndirmeyi iptal etmek için düğmeye tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:138
+msgid "You need to shutdown and create a save-file, then you will have more space.\nSee menu Shutdown -> Reboot"
+msgstr "Bilgisayarı kapatıp bir kayıt dosyası oluşturmanız gerekiyor, böylece daha fazla alanınız olur.\nBkz. Kapat -> Yeniden Başlat menüsü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:142
+msgid "The partition is full, you will have to delete something."
+msgstr "Bölüm dolu, bir şeyleri silmeniz gerekecek."
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:145
+msgid "Do not have enough space in the RAM. Maybe you need a swap file\nor swap partition (or it needs to be bigger)"
+msgstr "RAM'de yeterli alan yok. Belki bir takas dosyasına\nveya takas bölümüne ihtiyacınız var (ya da daha büyük olması gerekiyor)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:149
+msgid "You need to increase the size of the save-file.\nSee menu Utility -> Resize personal storage file"
+msgstr "Kayıt dosyasının boyutunu artırmanız gerekiyor.\nBkz. Yardımcı Programlar -> Kişisel depolama dosyasını yeniden boyutlandır menüsü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:154
+#, sh-format
+msgid "Sorry, but there is not enough free space to download to.\nAttempted download directory: ${PWD}\nThe online file is ${SIZEK_ONLINE}KB, but your free space is ${FREEK}KB.\n\n${MSGs}\n\nClick button to abort download..."
+msgstr "Üzgünüz, indirmek için yeterli boş alan yok.\nİndirme denenen dizin: ${PWD}\nÇevrimiçi dosya ${SIZEK_ONLINE}KB, ancak boş alanınız ${FREEK}KB.\n\n${MSGs}\n\nİndirmeyi iptal etmek için düğmeye tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:165
+msgid "already "
+msgstr "zaten "
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:183
+msgid "CONTINUE"
+msgstr "DEVAM ET"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:183
+msgid "START AGAIN"
+msgstr "BAŞTAN BAŞLA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:183
+#, sh-format
+msgid "File '${FILENAME}' is ${INSERT1}partly downloaded (although there is\nno guarantee it is uncorrupted), do you want to continue downloading it,\nor erase it and download entire file again?"
+msgstr "'${FILENAME}' dosyası ${INSERT1}kısmen indirilmiş (bozuk olmadığının\ngaranti edilmemesine rağmen). İndirmeye devam etmek mi, yoksa silip\ndosyanın tamamını yeniden indirmek mi istiyorsunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:193
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:205
+msgid "DOWNLOAD AGAIN"
+msgstr "YENİDEN İNDİR"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:193
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:205
+msgid "NO"
+msgstr "HAYIR"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:193
+#, sh-format
+msgid "File '${FILENAME}' is ${INSERT1}downloaded but is larger\nthan the online file. Hmmm... this probably means that the online\nfile is a more recent version, so it is recommended that you erase\nthe local file and download it again...\nDo you want to erase it and download entire file again?"
+msgstr "'${FILENAME}' dosyası ${INSERT1}indirilmiş ancak çevrimiçi dosyadan\ndaha büyük. Hmm... bu muhtemelen çevrimiçi dosyanın daha yeni bir\nsürüm olduğu anlamına gelir, bu yüzden yerel dosyayı silip yeniden\nindirmeniz önerilir...\nDosyayı silip tamamını yeniden indirmek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:205
+#, sh-format
+msgid "File '${FILENAME}' is ${INSERT1}fully downloaded (although there is\nno guarantee it is uncorrupted), do you want to erase it and download\nentire file again?"
+msgstr "'${FILENAME}' dosyası ${INSERT1}tamamen indirilmiş (bozuk olmadığının\ngaranti edilmemesine rağmen). Silip dosyanın tamamını yeniden\nindirmek istiyor musunuz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:222
+msgid "Downloading file:"
+msgstr "Dosya indiriliyor:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:231
+msgid "TRY AGAIN"
+msgstr "TEKRAR DENE"
+
+#: woof-code/rootfs-skeleton/usr/sbin/download_file:231
+msgid "Download failed, see log top-left of screen.\nDo you want to try again, or give up?"
+msgstr "İndirme başarısız oldu, ekranın sol üstündeki günlüğe bakın.\nYeniden denemek mi, yoksa vazgeçmek mi istiyorsunuz?"
+

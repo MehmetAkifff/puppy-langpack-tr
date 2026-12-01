@@ -1,0 +1,138 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:87
+msgid "Puppy package manager"
+msgstr "Puppy paket yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:87
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:90
+msgid "Sorry, failed to download"
+msgstr "Üzgünüz, indirme başarısız oldu"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:170
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:224
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:287
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:170
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:173
+msgid "Do you want to install this package:"
+msgstr "Bu paketi kurmak istiyor musunuz:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:224
+msgid "failed to install"
+msgstr "kurulamadı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:227
+msgid " failed to install"
+msgstr " kurulamadı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:234
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:235
+msgid "System"
+msgstr "Sistem"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:236
+msgid "Setup"
+msgstr "Ayarlar"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:237
+msgid "Utility"
+msgstr "Yardımcı Programlar"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:238
+msgid "Filesystem"
+msgstr "Dosya Sistemi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:239
+msgid "Graphic"
+msgstr "Grafik"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:240
+msgid "Document"
+msgstr "Belge"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:241
+msgid "Business"
+msgstr "İş"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:242
+msgid "Personal"
+msgstr "Kişisel"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:243
+msgid "Network"
+msgstr "Ağ"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:244
+msgid "Internet"
+msgstr "İnternet"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:245
+msgid "Multimedia"
+msgstr "Çoklu Ortam"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:246
+msgid "Fun"
+msgstr "Eğlence"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:247
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:248
+msgid "none"
+msgstr "yok"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:266
+msgid "CATEGORY:"
+msgstr "KATEGORİ:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:267
+msgid "PACKAGE:"
+msgstr "PAKET:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:275
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:282
+msgid "...note, this package does not have a menu entry."
+msgstr "...not: bu paketin menü girdisi yok."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:277
+msgid "...look in"
+msgstr "...uygulamayı çalıştırmak için menüde (ekranın sol altı)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:277
+msgid "in the menu (bottom-left of screen) to run the application."
+msgstr "kategorisine bakın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:287
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:289
+msgid "The following package has been successfully installed:"
+msgstr "Şu paket başarıyla kuruldu:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:292
+msgid "Please wait, updating help page and menu..."
+msgstr "Lütfen bekleyin, yardım sayfası ve menü güncelleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:293
+msgid "Please wait, updating help page..."
+msgstr "Lütfen bekleyin, yardım sayfası güncelleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/petget:298
+msgid "Done. Updating menus and help pages"
+msgstr "Tamam. Menüler ve yardım sayfaları güncelleniyor"
+

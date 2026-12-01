@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:27
+msgid "x11vnc Remote Desktop Server"
+msgstr "x11vnc Uzak Masaüstü Sunucusu"
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:40
+msgid "Stop Server"
+msgstr "Sunucuyu Durdur"
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:40
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:41
+msgid "x11vnc is running. Would you like to stop the server?"
+msgstr "x11vnc çalışıyor. Sunucuyu durdurmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:51
+msgid "Please choose from the following:"
+msgstr "Lütfen aşağıdakilerden birini seçin:"
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:52
+msgid "Start the x11vnc server this one time."
+msgstr "x11vnc sunucusunu yalnızca bu seferlik başlat."
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:53
+msgid "Start the x11vnc server now and at every boot."
+msgstr "x11vnc sunucusunu şimdi başlat ve her açılışta başlat."
+
+#: woof-code/rootfs-skeleton/usr/bin/x11vnc-gui:55
+msgid "Enter password to connect to this server"
+msgstr "Bu sunucuya bağlanmak için parola girin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsaequal.sh:14
+msgid "Alsa Equaliser"
+msgstr "Alsa Ekolayzer"
+
+#: woof-code/rootfs-skeleton/usr/sbin/alsaequal.sh:21
+#, sh-format
+msgid "$APPNAME turned off, it must be turned on for this to work."
+msgstr "$APPNAME kapalı, bunun çalışması için açık olması gerekir."
+

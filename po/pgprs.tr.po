@@ -1,0 +1,350 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:22
+msgid "Usage: pgprs [option]"
+msgstr "Kullanım: pgprs [seçenek]"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:24
+msgid "Manage 3G/GPRS network connections"
+msgstr "3G/GPRS ağ bağlantılarını yönetin"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:26
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:27
+msgid "Configure a GPRS connection (default)"
+msgstr "Bir GPRS bağlantısını yapılandır (varsayılan)"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:28
+msgid "Connect to a GPRS network"
+msgstr "Bir GPRS ağına bağlan"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:29
+msgid "Disconnect from active GPRS network"
+msgstr "Etkin GPRS ağıyla bağlantıyı kes"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:30
+msgid "Display pgprs version"
+msgstr "Pgprs sürümünü göster"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:31
+msgid "Display this help and exit"
+msgstr "Bu yardımı göster ve çık"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:55
+#, sh-format
+msgid "Modem device $CONNECTED_DEVICE disconnected"
+msgstr "$CONNECTED_DEVICE modem aygıtının bağlantısı kesildi"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:64
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:105
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:107
+msgid "Pgprs GPRS Setup"
+msgstr "Pgprs GPRS Kurulumu"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:64
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:105
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:107
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:267
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:107
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:64
+msgid "PGPRS cannot start now because it is already active."
+msgstr "PGPRS şu anda başlatılamaz, çünkü zaten etkin."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs:64
+msgid "Please use the active PGPRS session."
+msgstr "Lütfen etkin PGPRS oturumunu kullanın."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:23
+msgid "None detected"
+msgstr "Hiçbiri algılanmadı"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:105
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:107
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:103
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:107
+msgid "Retry"
+msgstr "Yeniden Dene"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:105
+msgid "Changes cannot be saved now because the Connection window is already active."
+msgstr "Bağlantı penceresi zaten etkin olduğundan değişiklikler şu anda kaydedilemez."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:105
+msgid "If you terminate the connection, you can retry saving the changes."
+msgstr "Bağlantıyı sonlandırırsanız değişiklikleri yeniden kaydetmeyi deneyebilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:105
+msgid "Otherwise, please go to the active GPRS Connection Log window."
+msgstr "Aksi halde lütfen etkin GPRS Bağlantı Günlüğü penceresine gidin."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:107
+msgid "Changes cannot be saved now because Frisbee Mobile wireless (GPRS) is active."
+msgstr "Frisbee mobil kablosuz (GPRS) etkin olduğundan değişiklikler şu anda kaydedilemez."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:107
+msgid "If you terminate Frisbee's Mobile connection, you can retry saving the changes."
+msgstr "Frisbee'nin mobil bağlantısını sonlandırırsanız değişiklikleri yeniden kaydetmeyi deneyebilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:126
+#, sh-format
+msgid "Pgprs $VERSION - GPRS Configure"
+msgstr "Pgprs $VERSION - GPRS Yapılandırması"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:128
+msgid "GPRS Connection Settings"
+msgstr "GPRS Bağlantı Ayarları"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:131
+msgid "If your modem needs a device file not found automatically, you can add it to GPRS_OTHER_DEVICES in file /etc/gprs.conf."
+msgstr "Modeminiz otomatik olarak bulunamayan bir aygıt dosyası gerektiriyorsa, bunu /etc/gprs.conf dosyasındaki GPRS_OTHER_DEVICES değişkenine ekleyebilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:132
+msgid "Modem Device File:"
+msgstr "Modem Aygıt Dosyası:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:142
+msgid "If you plug in or remove a modem, use 'Refresh' to re-probe for available devices."
+msgstr "Bir modem takarsanız veya çıkarırsanız, kullanılabilir aygıtları yeniden taramak için 'Yenile'yi kullanın."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:143
+msgid "After modem change:"
+msgstr "Modem değişikliğinden sonra:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:147
+msgid "Refresh"
+msgstr "Yenile"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:152
+msgid "Required"
+msgstr "Gerekli"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:153
+msgid "APN:"
+msgstr "APN:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:163
+msgid "Access number:"
+msgstr "Erişim numarası:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:174
+msgid "Some ISPs require a PIN, even if your device does not."
+msgstr "Bazı internet servis sağlayıcıları, aygıtınız gerektirmese bile PIN ister."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:175
+msgid "Phone PIN:"
+msgstr "Telefon PIN'i:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:184
+msgid "Authentication (optional)"
+msgstr "Kimlik Doğrulama (isteğe bağlı)"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:186
+msgid "If your GPRS or 3G ISP does not require a username/password, leave those fields empty."
+msgstr "GPRS veya 3G servis sağlayıcınız kullanıcı adı/parola gerektirmiyorsa, bu alanları boş bırakın."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:187
+msgid "Username:"
+msgstr "Kullanıcı adı:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:197
+msgid "Password:"
+msgstr "Parola:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:206
+msgid "If internet service provider requires PAP authenticatiion, check this box."
+msgstr "İnternet servis sağlayıcısı PAP kimlik doğrulaması gerektiriyorsa bu kutuyu işaretleyin."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:209
+msgid "Use only PAP authorization"
+msgstr "Yalnızca PAP yetkilendirmesini kullan"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:216
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:221
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:226
+msgid "Connect"
+msgstr "Bağlan"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:232
+msgid "You can also connect to the Internet using 'PGPRS Connect' in the 'Network' menu."
+msgstr "Ağ menüsündeki 'PGPRS Connect' ile de internete bağlanabilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:232
+msgid "If a connection is active, 'Connect' will display its log and a 'disconnect' button."
+msgstr "Bağlantı etkinse 'Bağlan', günlüğünü ve bir 'bağlantıyı kes' düğmesini gösterir."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:248
+msgid "Modem device file"
+msgstr "Modem aygıt dosyası"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:256
+msgid "Telephone"
+msgstr "Telefon"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:260
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:264
+msgid "Password"
+msgstr "Parola"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:267
+msgid "Pgprs GPRS Configure"
+msgstr "Pgprs GPRS Yapılandırması"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-setup:267
+msgid "The following must not be left blank:"
+msgstr "Aşağıdakiler boş bırakılmamalıdır:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:26
+#, sh-format
+msgid "Attempting connection through $GPRSDEV to APN $GPRSAPN..."
+msgstr "$GPRSDEV üzerinden $GPRSAPN APN'sine bağlantı deneniyor..."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:43
+#, sh-format
+msgid "Starting PPP daemon for $GPRSDEV"
+msgstr "$GPRSDEV için PPP arka plan hizmeti başlatılıyor"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:54
+#, sh-format
+msgid "Exit status is $STATUS"
+msgstr "Çıkış durumu: $STATUS"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:55
+#, sh-format
+msgid "pppd exit status for $GPRSDEV is $STATUS"
+msgstr "$GPRSDEV için pppd çıkış durumu: $STATUS"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:58
+msgid "CONNECTED"
+msgstr "BAĞLI"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:61
+msgid "NOT CONNECTED"
+msgstr "BAĞLI DEĞİL"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:77
+#, sh-format
+msgid "Attempting connection to APN $GPRSAPN."
+msgstr "$GPRSAPN APN'sine bağlantı deneniyor."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:77
+msgid "Please wait."
+msgstr "Lütfen bekleyin."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:84
+#, sh-format
+msgid "Pgprs $VERSION - GPRS Connection Log"
+msgstr "Pgprs $VERSION - GPRS Bağlantı Günlüğü"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:84
+msgid "NOTICE: If log shows a failure to connect, click DISCONNECT to exit."
+msgstr "BİLDİRİM: Günlük bağlantı hatası gösteriyorsa çıkmak için BAĞLANTIYI KES'e tıklayın."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:84
+msgid "DISCONNECT or stop trying"
+msgstr "BAĞLANTIYI KES veya denemeyi bırak"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:84
+msgid "CLOSE window but stay online"
+msgstr "Pencereyi KAPAT ama çevrimiçi kal"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:92
+#, sh-format
+msgid "Mobile device $GPRSDEV disconnected"
+msgstr "$GPRSDEV mobil aygıtının bağlantısı kesildi"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:97
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:103
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:107
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:158
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:162
+msgid "Pgprs GPRS Connect"
+msgstr "Pgprs GPRS Bağlantısı"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:97
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:97
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:97
+msgid "Not connected."
+msgstr "Bağlı değil."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:97
+msgid "Return to configuration setup window?"
+msgstr "Yapılandırma ayarları penceresine dönülsün mü?"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:103
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:158
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:162
+msgid "Configure"
+msgstr "Yapılandır"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:103
+msgid "PGPRS cannot start now because a Pgprs Connection window is already active."
+msgstr "Pgprs Bağlantı penceresi zaten etkin olduğundan PGPRS şu anda başlatılamaz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:103
+msgid "If you terminate the connection, you can Retry connecting."
+msgstr "Bağlantıyı sonlandırırsanız yeniden bağlanmayı deneyebilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:103
+msgid "Otherwise, you can go to Setup or use 'X' to exit."
+msgstr "Aksi halde Kurulum'a gidebilir veya çıkmak için 'X'i kullanabilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:107
+msgid "PGPRS cannot start now because Frisbee mobile wireless (GPRS) is active."
+msgstr "Frisbee mobil kablosuz (GPRS) etkin olduğundan PGPRS şu anda başlatılamaz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:107
+msgid "If you terminate the Frisbee connection, you can Retry connecting."
+msgstr "Frisbee bağlantısını sonlandırırsanız yeniden bağlanmayı deneyebilirsiniz."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:158
+msgid "The attempt to connect was unsuccessful:"
+msgstr "Bağlanma girişimi başarısız oldu:"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:158
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:162
+msgid "Close"
+msgstr "Kapat"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:162
+msgid "Cannot connect."
+msgstr "Bağlanılamıyor."
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:162
+#, sh-format
+msgid "Modem device '$GPRSDEV' is not accessable"
+msgstr "'$GPRSDEV' modem aygıtına erişilemiyor"
+
+#: woof-code/rootfs-packages/pgprs/usr/local/pgprs/pgprs-connect:162
+msgid "It might not be plugged in."
+msgstr "Takılı olmayabilir."
+

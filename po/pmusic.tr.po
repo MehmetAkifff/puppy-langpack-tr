@@ -1,0 +1,3084 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:9
+#: woof-code/rootfs-packages/pmusic_podcast/usr/local/pmusic/frontends/.Podcast:9
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:71
+msgid "Search"
+msgstr "Ara"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:10
+msgid "Radio streamer"
+msgstr "Radyo yayın oynatıcı"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:70
+msgid "Browse radio stations by country"
+msgstr "Radyo istasyonlarına ülkeye göre göz atın"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:71
+msgid "Country"
+msgstr "Ülke"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:75
+msgid "Browse radio stations by genre"
+msgstr "Radyo istasyonlarına türe göre göz atın"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:76
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:151
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_smartadd:70
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:219
+msgid "Genre"
+msgstr "Tür"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:80
+msgid "Add playing radio station to favorites"
+msgstr "Çalan radyo istasyonunu sık kullanılanlara ekle"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:86
+msgid "Show favorite stations"
+msgstr "Sık kullanılan istasyonları göster"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:89
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:134
+msgid "F A V O R I T E S"
+msgstr "S I K   K U L L A N I L A N L A R"
+
+#: woof-code/rootfs-packages/pmusic_radio/usr/local/pmusic/frontends/.Radio:114
+msgid "Record radio stream into seperated tracks"
+msgstr "Radyo yayınını ayrı parçalar olarak kaydet"
+
+#: woof-code/rootfs-packages/pmusic_podcast/usr/local/pmusic/frontends/.Podcast:10
+msgid "Podcast manager"
+msgstr "Podcast yöneticisi"
+
+#: woof-code/rootfs-packages/pmusic_podcast/usr/local/pmusic/frontends/.Podcast:57
+msgid "Add timestamp to podcast to keep track of it for next time"
+msgstr "Bir dahaki sefere kaldığınız yeri bilmek için podcast'e zaman damgası ekle"
+
+#: woof-code/rootfs-packages/pmusic_podcast/usr/local/pmusic/frontends/.Podcast:59
+msgid "Timestamp"
+msgstr "Zaman damgası"
+
+#: woof-code/rootfs-packages/pmusic_podcast/usr/local/pmusic/frontends/.Podcast:65
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:66
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:96
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:108
+msgid "Browse"
+msgstr "Göz At"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:190
+msgid "Command"
+msgstr "Komut"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:387
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Artist / Filename"
+msgstr "Sanatçı / Dosya adı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:387
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:87
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:362
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:899
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:58
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:174
+msgid "Title"
+msgstr "Başlık"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:387
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:102
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:395
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:419
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:899
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:56
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:181
+msgid "Album"
+msgstr "Albüm"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Nr"
+msgstr "No"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:395
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:161
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:189
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:182
+msgid "Year"
+msgstr "Yıl"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:167
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:212
+msgid "Comment"
+msgstr "Yorum"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Rate"
+msgstr "Örnekleme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Format"
+msgstr "Biçim"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Kb/s"
+msgstr "Kb/sn"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:362
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:378
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:389
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1119
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Length"
+msgstr "Süre"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_smartadd:46
+msgid "Tempo (bpm)"
+msgstr "Tempo (bpm)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:362
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:372
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Path"
+msgstr "Yol"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:17
+msgid "Icon"
+msgstr "Simge"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+msgid "Disc-ID"
+msgstr "Disk kimliği"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+msgid "Artist-ID"
+msgstr "Sanatçı kimliği"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+msgid "Lyrics source"
+msgstr "Şarkı sözü kaynağı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+msgid "Album-art source"
+msgstr "Albüm kapağı kaynağı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:14
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:28
+msgid "Not in use"
+msgstr "Kullanılmıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:11
+msgid "Timestamps"
+msgstr "Zaman damgaları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:51
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:55
+msgid "Backup database"
+msgstr "Veritabanını yedekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:54
+msgid "Backup file"
+msgstr "Yedek dosyası"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:68
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:262
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:854
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1023
+msgid "Save"
+msgstr "Kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:84
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:870
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:527
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:52
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1049
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1214
+msgid "Warning"
+msgstr "Uyarı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:85
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:53
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:857
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1050
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1215
+msgid "already exist"
+msgstr "zaten var"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:86
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:70
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:872
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:527
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:54
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1051
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1216
+msgid "Do you want to overwrite existing file?"
+msgstr "Mevcut dosyanın üzerine yazılsın mı?"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:106
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:300
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:992
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:529
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:547
+msgid "Delete"
+msgstr "Sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:106
+msgid "Delete database item?"
+msgstr "Veritabanı öğesi silinsin mi?"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:203
+msgid "My music Database"
+msgstr "Müzik Veritabanım"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:206
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:690
+msgid "My Music Database"
+msgstr "Müzik Veritabanım"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:212
+msgid "My Music"
+msgstr "Müziğim"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:212
+msgid "is a database of music on your system"
+msgstr "sisteminizdeki müziklerin bir veritabanıdır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:216
+msgid "Backup database (text file)"
+msgstr "Veritabanını yedekle (metin dosyası)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:233
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:696
+msgid "Indexer"
+msgstr "Dizinleyici"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:233
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:693
+msgid "Editor"
+msgstr "Düzenleyici"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:237
+msgid "During use, pMusic stores info of tracks like ID3-tags, lyrics, albumart, ... If you want more info in place at once, you can scan your collection right now. See help."
+msgstr "Kullanım sırasında pMusic, ID3 etiketleri, şarkı sözleri, albüm kapakları gibi parça bilgilerini saklar. Daha fazla bilginin hemen hazır olmasını istiyorsanız koleksiyonunuzu şimdi tarayabilirsiniz. Yardım bölümüne bakın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:241
+msgid "Where to look for your music"
+msgstr "Müziğinizin aranacağı yer"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:269
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:271
+msgid "Add meta-info to database"
+msgstr "Üst bilgileri veritabanına ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:278
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:500
+msgid "Full scan"
+msgstr "Tam tarama"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:296
+msgid "Download Lyrics"
+msgstr "Şarkı Sözlerini İndir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:302
+msgid "Download Album artwork"
+msgstr "Albüm Kapaklarını İndir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:307
+msgid "Build Album list"
+msgstr "Albüm Listesi Oluştur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:316
+msgid "Update sources in Album/Favorites lists"
+msgstr "Albüm/Sık Kullanılanlar listelerindeki kaynakları güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:321
+msgid "Remove entries in database pointing to non-existing files"
+msgstr "Veritabanında var olmayan dosyalara işaret eden kayıtları kaldır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:326
+msgid "Deeper scan - slow options"
+msgstr "Daha derin tarama (yavaş seçenekler)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:333
+msgid "Tracks"
+msgstr "Parçalar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:335
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:83
+msgid "Collections"
+msgstr "Koleksiyonlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:346
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:152
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:214
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:353
+msgid "Start indexing"
+msgstr "Dizinlemeyi başlat"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:367
+msgid "Show database"
+msgstr "Veritabanını göster"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:376
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:381
+msgid "Search database"
+msgstr "Veritabanında ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:400
+msgid "Delete database item"
+msgstr "Veritabanı öğesini sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:406
+msgid "Save changes"
+msgstr "Değişiklikleri kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:453
+msgid "Index music directory"
+msgstr "Müzik dizinini dizinle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:468
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:482
+msgid "Indexing files"
+msgstr "Dosyalar dizinleniyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:513
+msgid "Improving syntax"
+msgstr "Yazım düzeni iyileştiriliyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:522
+msgid "Checking for non-existing files"
+msgstr "Var olmayan dosyalar denetleniyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:611
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:617
+msgid "Update Album lists"
+msgstr "Albüm listelerini güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:623
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:629
+msgid "Update Favorites lists"
+msgstr "Sık Kullanılanlar listelerini güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:692
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:228
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:502
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:13
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:100
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1661
+msgid "info"
+msgstr "bilgi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:694
+msgid "Note that editing items in the database will NOT affect your audio files (ie. ID3-tags)"
+msgstr "Veritabanındaki öğeleri düzenlemenin ses dosyalarınızı (örn. ID3 etiketlerini) ETKİLEMEYECEĞİNİ unutmayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_index:697
+msgid "if the switch <i>Add meta-info</i> is activated, the indexer checks the file itself for extended info like tags (ID3) and stream-info (samplerate, format...). \n\nA <i>full scan</i> searches for related info on the web and your local system. This is a <u>much slower</u> process. In addition, it also tries to detect the tempo (bpm) of the song. The <i>full scan</i> corresponds to what you see in the <i>Track info</i> window, and scans for all possible info.\n\nThe database file is found at:"
+msgstr "<i>Üst bilgileri ekle</i> anahtarı etkinse dizinleyici, dosyanın kendisinde etiketler (ID3) ve yayın bilgileri (örnekleme hızı, biçim...) gibi genişletilmiş bilgileri arar. \n\n<i>Tam tarama</i> ise web'de ve yerel sisteminizde ilgili bilgileri arar. Bu işlem <u>çok daha yavaştır</u>. Ayrıca şarkının temposunu (bpm) da bulmaya çalışır. <i>Tam tarama</i>, <i>Parça bilgisi</i> penceresinde gördüğünüzle aynıdır ve mümkün olan tüm bilgileri tarar.\n\nVeritabanı dosyası şurada bulunur:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:9
+msgid "Downloading podcast index"
+msgstr "Podcast dizini indiriliyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:19
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:56
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:187
+msgid "No connection to server"
+msgstr "Sunucuyla bağlantı yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:37
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:154
+msgid "Podcast channels"
+msgstr "Podcast kanalları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:51
+msgid "Delete podcast"
+msgstr "Podcast'i sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:51
+msgid "Do you want to delete the podcast?"
+msgstr "Podcast silinsin mi?"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:61
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:147
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:43
+msgid "Info"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:62
+msgid "Podcats Grabber"
+msgstr "Podcast Yakalayıcı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:63
+msgid "<b>Add indexed channel to <i>My Podcasts</i></b>\nSelect relevant channel in the main window, and add it from the right-click menu.\n\n<b>Store played time if not heard through whole podcast</b>\n<i>Add timestamp</i> from the <i>Playback</i> menu. It will then show up in the <i>Favorites</i>. Double-click start playing at given time.\n\n<b>Download Podcast</b>\nEvery podcast in the playqueue will be downloaded during <i>Export</i>. See <i>Playqueue</i> menu"
+msgstr "<b>Dizinlenmiş kanalı <i>Podcast'lerim</i> listesine ekle</b>\nAna pencerede ilgili kanalı seçin ve sağ tıklama menüsünden ekleyin.\n\n<b>Podcast'in tamamı dinlenmediyse dinlenen süreyi sakla</b>\n<i>Çalma</i> menüsünden <i>Zaman damgası ekle</i> seçeneğini kullanın. Damga <i>Sık Kullanılanlar</i> altında görünür. Çift tıklayınca podcast belirtilen süreden çalmaya başlar.\n\n<b>Podcast indir</b>\nÇalma kuyruğundaki her podcast <i>Dışa Aktar</i> sırasında indirilir. <i>Çalma kuyruğu</i> menüsüne bakın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:83
+msgid "M Y   P O D C A S T S"
+msgstr "P O D C A S T ' L E R İ M"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:158
+msgid "Downloading podcast data"
+msgstr "Podcast verileri indiriliyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:166
+msgid "T I M E S T A M P S"
+msgstr "Z A M A N   D A M G A L A R I"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:173
+msgid "Add timestamp to podcast"
+msgstr "Podcast'e zaman damgası ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:174
+msgid "from the Playback menu"
+msgstr "Çalma menüsünden"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:179
+msgid "M Y   C H A N N E L S"
+msgstr "K A N A L L A R I M"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:181
+msgid "C A T E G O R I E S"
+msgstr "K A T E G O R İ L E R"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:183
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:92
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:694
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1471
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1483
+msgid "Missing index"
+msgstr "Dizin eksik"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:183
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:694
+msgid "Doubleclick here to setup"
+msgstr "Ayarlamak için buraya çift tıklayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:186
+msgid "L A N G U A G E S"
+msgstr "D İ L L E R"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:200
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:265
+msgid "Searching podcasts"
+msgstr "Podcast'ler aranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:262
+msgid "Not able to connect to podcast channel"
+msgstr "Podcast kanalına bağlanılamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:288
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:373
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_radiohits:48
+msgid "Delete preset"
+msgstr "Hazır ayarı sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:290
+msgid "Do you want to delete the preset"
+msgstr "Şu hazır ayar silinsin mi:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:292
+msgid "Delete already downloaded podcasts"
+msgstr "Önceden indirilmiş podcast'leri sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:325
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:327
+msgid "Podcast Manager"
+msgstr "Podcast Yöneticisi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:334
+msgid "Keep track of your favorite podcast channels"
+msgstr "Sık kullandığınız podcast kanallarını takip edin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:350
+msgid "My Podcasts"
+msgstr "Podcast'lerim"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:350
+msgid "Index"
+msgstr "Dizin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:355
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:359
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:157
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:977
+msgid "Name"
+msgstr "Ad"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:363
+msgid "URL"
+msgstr "URL"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:372
+msgid "Delete Podcast preset"
+msgstr "Podcast hazır ayarını sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:378
+msgid "Add new Podcast to list"
+msgstr "Listeye yeni Podcast ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:379
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:204
+msgid "Save preset"
+msgstr "Hazır ayarı kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:402
+msgid "This is a one-click download and install of the podcast index.\n\nThe index file will be 16Mb+ when installed, and give you access to thousands of podcast channels in many languages and categories."
+msgstr "Bu, podcast dizininin tek tıkla indirilip kurulmasıdır.\n\nKurulduğunda dizin dosyası 16Mb+ boyutunda olur ve birçok dilde ve kategoride binlerce podcast kanalına erişim sağlar."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:410
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:120
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:135
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:143
+msgid "Install"
+msgstr "Kur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:421
+msgid "Optional, you can build a fresh podcast index based on the very recent info at digitalpodcast.com. Be aware that this task will last for hours..."
+msgstr "İsteğe bağlı olarak digitalpodcast.com üzerindeki en güncel bilgilere dayanan yeni bir podcast dizini oluşturabilirsiniz. Bu işlemin saatler süreceğini unutmayın..."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:424
+msgid "Build Podcast index"
+msgstr "Podcast dizini oluştur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:437
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:129
+msgid "Last indexing"
+msgstr "Son dizinleme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_podcast:439
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:392
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:277
+msgid "Channels"
+msgstr "Kanallar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:69
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:22
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:75
+msgid "Define which sources to search"
+msgstr "Aranacak kaynakları belirleyin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:78
+msgid "My Tracks"
+msgstr "Parçalarım"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:91
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:76
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:86
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:131
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:337
+msgid "Radio stations"
+msgstr "Radyo istasyonları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_open:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Genre "
+msgstr "Tür "
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:19
+msgid "The icon shows status of auto tag-search (found or searching)"
+msgstr "Simge, otomatik etiket aramasının durumunu gösterir (bulundu veya aranıyor)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:54
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:55
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:272
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:306
+msgid "Clear tags"
+msgstr "Etiketleri temizle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:61
+msgid "After saving new meta-info, you need to click the Refresh button to update info in the other tabs - Lyrics, albumart"
+msgstr "Yeni üst bilgileri kaydettikten sonra diğer sekmelerdeki (Şarkı sözleri, albüm kapağı) bilgileri güncellemek için Yenile düğmesine tıklamalısınız"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:62
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:279
+msgid "Save tags"
+msgstr "Etiketleri kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:84
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:419
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:899
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:55
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:167
+msgid "Artist"
+msgstr "Sanatçı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:90
+msgid "Search for alternative meta information based on ARTIST and TITLE. The search-string does not require complete Artist/Title information, but you MUST use complete words."
+msgstr "SANATÇI ve BAŞLIĞA göre alternatif üst bilgi arayın. Arama dizesinin tam Sanatçı/Başlık bilgisi içermesi gerekmez, ancak tam sözcükler KULLANMALISINIZ."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:108
+msgid "Pick correct album"
+msgstr "Doğru albümü seçin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:127
+msgid "Choose album from discography"
+msgstr "Diskografiden albüm seçin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:143
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "Date"
+msgstr "Tarih"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:147
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:197
+msgid "Track nr"
+msgstr "Parça no"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:201
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:343
+msgid "Edit local file"
+msgstr "Yerel dosyayı düzenle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:206
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:272
+msgid "Manually override default search order."
+msgstr "Varsayılan arama sırasını elle değiştirin."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:211
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:277
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:356
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:840
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:665
+msgid "Local storage"
+msgstr "Yerel depolama"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:220
+msgid "lyrics.wikia.com"
+msgstr "lyrics.wikia.com"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:228
+msgid "elyrics.net"
+msgstr "elyrics.net"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:267
+msgid "Delete embedded albumart"
+msgstr "Gömülü albüm kapağını sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:285
+msgid "Manually update albumart archive."
+msgstr "Albüm kapağı arşivini elle güncelleyin."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:286
+msgid "Manual"
+msgstr "Elle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:291
+msgid "Use builtin albumart-grabber to find albumart on the web."
+msgstr "Web'de albüm kapağı bulmak için yerleşik albüm kapağı yakalayıcıyı kullanın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:292
+msgid "www Auto"
+msgstr "www Otomatik"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:297
+msgid "Local file"
+msgstr "Yerel dosya"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:302
+msgid "Check if audio file has an embedded image"
+msgstr "Ses dosyasında gömülü görsel olup olmadığını denetleyin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:303
+msgid "Embedded"
+msgstr "Gömülü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:316
+msgid "To let the albumart interact with pMusic db, you should save the image to"
+msgstr "Albüm kapağının pMusic veritabanıyla çalışabilmesi için görseli şuraya kaydetmelisiniz:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:324
+msgid "Click for full size"
+msgstr "Tam boyut için tıklayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:348
+msgid "Clear album list and make a new search"
+msgstr "Albüm listesini temizle ve yeni arama yap"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:381
+msgid "doubleclick to browse"
+msgstr "göz atmak için çift tıklayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:382
+msgid "Webpage"
+msgstr "Web sayfası"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:391
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:95
+msgid "Discography"
+msgstr "Diskografi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:419
+msgid "Tags"
+msgstr "Etiketler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:419
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:685
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:129
+msgid "Lyrics"
+msgstr "Şarkı Sözleri"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:419
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:115
+msgid "Album art"
+msgstr "Albüm kapağı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_trackinfo:419
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:370
+msgid "Stream"
+msgstr "Yayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:77
+msgid "Playback error: Device troubles with samplerate - Set sound card manually in the preferences"
+msgstr "Çalma hatası: Aygıt, örnekleme hızıyla ilgili sorun yaşıyor. Tercihlerden ses kartını elle ayarlayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:84
+msgid "yt-dlp: Missing/old interpreter - Python"
+msgstr "yt-dlp: Python yorumlayıcısı eksik/eski"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:87
+msgid "yt-dlp error: Install the latest version - https://yt-dlp.org"
+msgstr "yt-dlp hatası: En son sürümü kurun - https://yt-dlp.org"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:90
+msgid "No connection to Youtube... Missing dependency: yt-dlp"
+msgstr "Youtube bağlantısı yok... Eksik bağımlılık: yt-dlp"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:94
+msgid "No connection"
+msgstr "Bağlantı yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:121
+msgid "Corrupted file"
+msgstr "Bozuk dosya"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:126
+msgid "Unknown format"
+msgstr "Bilinmeyen biçim"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:134
+msgid "Connecting..."
+msgstr "Bağlanılıyor..."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:135
+msgid "Reading CD..."
+msgstr "CD okunuyor..."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:137
+msgid "Source not detected - Searching db for alternative..."
+msgstr "Kaynak algılanamadı - Veritabanında alternatif aranıyor..."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_progressbar:165
+msgid "Playback error"
+msgstr "Çalma hatası"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:9
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:18
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:64
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:170
+msgid "Volume"
+msgstr "Ses düzeyi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:10
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:19
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:35
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:66
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:62
+msgid "Speaker channel"
+msgstr "Hoparlör kanalı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:34
+msgid "Balance"
+msgstr "Denge"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:45
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:56
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:59
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:232
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:217
+msgid "Sound processing"
+msgstr "Ses işleme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:51
+msgid "Mute audio"
+msgstr "Sesi kapat"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:66
+msgid "L"
+msgstr "L"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:74
+msgid "R"
+msgstr "R"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:101
+msgid "Unify volume of all tracks.\n\nThis is handy when your tracks comes from different sources, since the recording level is not the same."
+msgstr "Tüm parçaların ses düzeyini eşitleyin.\n\nParçalarınız farklı kaynaklardan geliyorsa bu kullanışlıdır, çünkü kayıt düzeyleri aynı değildir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:104
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:37
+msgid "Normalize"
+msgstr "Normalleştir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:115
+msgid "Fade in (sec)"
+msgstr "Yavaş açılma (sn)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:125
+msgid "Treble"
+msgstr "Tiz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:138
+msgid "Bass"
+msgstr "Bas"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:152
+msgid "Pitch"
+msgstr "Perde"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_mixer:162
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:406
+msgid "Tempo"
+msgstr "Tempo"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:21
+msgid "Updating database"
+msgstr "Veritabanı güncelleniyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:37
+msgid "No preset is defined"
+msgstr "Hazır ayar tanımlanmamış"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:57
+msgid "Missing info. Name, URL and download directory must all be defined before saving"
+msgstr "Eksik bilgi. Kaydetmeden önce ad, URL ve indirme dizini tanımlanmalıdır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:63
+msgid "Download directory is missing. Do you want to create it?"
+msgstr "İndirme dizini yok. Oluşturulsun mu?"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:70
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:871
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:527
+msgid "already exists"
+msgstr "zaten var"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:101
+msgid "Radio Grabber is a tool to split up radio-streams to music tracks - based on meta-information. This means you will get one mp3/ogg file, with correct naming, for each of the songs the radio station plays.\n\nGrab a top-40 station over-night once a week, and you will always have the latest hits available. Or choose a radio station playing your preferred genre and let it grab a week or so. - You will then have the most popular songs on your harddrive.\n\nBe aware that this will require a lot of free space on your harddisk.\n\nCorrect splitting and naming depends on the meta-information. Not all radio-stations provide useful meta-info. You might need to test some of your favorite stations to build a local hit-db without too much manual work. Both 1.FM and 181.fm (USA) provides a variety of good-quality-channels for many genres.\n\nIf a track starts badly or contains a piece of commercials, you can just delete the file and wait for next play. Or, you can edit the track manually in programs like MhWaveEdit or Audacity... The fader effect is very useful to fade in/out the song."
+msgstr "Radyo Yakalayıcı, radyo yayınlarını üst bilgilere göre müzik parçalarına bölen bir araçtır. Böylece radyo istasyonunun çaldığı her şarkı için doğru adlandırılmış bir mp3/ogg dosyası elde edersiniz.\n\nHaftada bir kez gece boyunca bir top-40 istasyonunu yakalayın, en yeni hitler hep elinizin altında olsun. Ya da sevdiğiniz türü çalan bir radyo istasyonu seçin ve bir hafta kadar yakalamasına izin verin. Böylece sabit diskinizde en popüler şarkılar olur.\n\nBunun sabit diskinizde çok fazla boş alan gerektireceğini unutmayın.\n\nDoğru bölme ve adlandırma üst bilgilere bağlıdır. Tüm radyo istasyonları işe yarar üst bilgi sağlamaz. Fazla elle uğraşmadan yerel bir hit veritabanı oluşturmak için sevdiğiniz istasyonlardan bazılarını denemeniz gerekebilir. Hem 1.FM hem de 181.fm (ABD), birçok tür için çeşitli iyi kaliteli kanallar sunar.\n\nBir parça kötü başlıyorsa ya da reklamdan bir parça içeriyorsa dosyayı silip bir sonraki çalınışı bekleyebilirsiniz. Ya da parçayı MhWaveEdit veya Audacity gibi programlarda elle düzenleyebilirsiniz... Şarkıyı yavaşça açıp kapatmak için geçiş efekti çok kullanışlıdır."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:116
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:147
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:707
+msgid "Radio Grabber"
+msgstr "Radyo Yakalayıcı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:119
+msgid "Radio Hits"
+msgstr "Radyo Hitleri"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:126
+msgid "Split up radio-streams to mp3/ogg files...\n...with correct naming."
+msgstr "Radyo yayınlarını mp3/ogg dosyalarına bölün...\n...doğru adlandırmayla."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:155
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:222
+msgid "Preset"
+msgstr "Hazır ayar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:168
+msgid "Fetch playing stream"
+msgstr "Çalan yayını al"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:178
+msgid "Download to"
+msgstr "İndirme konumu"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:184
+msgid "Here you can define advanced options to the executing streamripper command"
+msgstr "Burada streamripper komutuna gelişmiş seçenekler tanımlayabilirsiniz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:185
+msgid "Extra options"
+msgstr "Ek seçenekler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:187
+msgid "Show available Streamripper options in texteditor"
+msgstr "Kullanılabilir Streamripper seçeneklerini metin düzenleyicide göster"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:199
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:135
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:202
+msgid "Save preset to add it to the grabbing list."
+msgstr "Yakalama listesine eklemek için hazır ayarı kaydedin."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:237
+msgid "Quit and Update db"
+msgstr "Çık ve Veritabanını Güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:242
+msgid "Add new tracks to database, and make them searchable"
+msgstr "Yeni parçaları veritabanına ekle ve aranabilir yap"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:243
+msgid "Update db"
+msgstr "Veritabanını güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radiohits:253
+msgid "Start grabbing tracks"
+msgstr "Parça yakalamayı başlat"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:67
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:70
+msgid "Sound card"
+msgstr "Ses kartı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:89
+msgid "Output"
+msgstr "Çıkış"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:89
+msgid "Input"
+msgstr "Giriş"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:117
+msgid "Speaker channel is mono, so balance will not work. Select another speaker channel in the preferences."
+msgstr "Hoparlör kanalı mono olduğundan denge çalışmaz. Tercihlerden başka bir hoparlör kanalı seçin."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:118
+msgid "Speaker channel:"
+msgstr "Hoparlör kanalı:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:226
+msgid "Sound Processing"
+msgstr "Ses İşleme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_mixer:229
+msgid "The <b>Output sound processing</b> is done after the stream has left the pMusic play-engine. So, it will only affect the Linux sound driver (alsa). This is a very smooth processing, and most often the recommended choice. The downside is that it will affect the sound output of all other apps using alsa.\n\t\nThe <b>Input processing</b> is tweaking the stream going into pMusic, so this gives more options to manipulate the stream (ie. tempo and fading). The downside is that it has to reload the stream setup, and it will give a tick/pause when changing the values.\n\nBe aware that the input processing stays active also when exporting the tracks. This gives the abilities to convert the stream more radically than just changing the format.\n\nIncreasing the input <b>volume</b> should be used by caution. It will often give distortion to the sound. To optimize the input volume level, use the Normalizer. The output volume will not distort.\n\n<b>Normalize</b> will unify volume of all tracks.\nThis is handy when your tracks comes from different sources, since the recording level is not the same. Depending on your system, the volume calculation will give a small gap before playing"
+msgstr "<b>Çıkış ses işleme</b>, yayın pMusic çalma motorundan çıktıktan sonra yapılır. Bu nedenle yalnızca Linux ses sürücüsünü (alsa) etkiler. Bu çok yumuşak bir işlemdir ve çoğunlukla önerilen seçimdir. Dezavantajı, alsa kullanan diğer tüm uygulamaların ses çıkışını da etkilemesidir.\n\t\n<b>Giriş işleme</b>, pMusic'e giren yayını ayarlar, bu yüzden yayını değiştirmek için daha fazla seçenek sunar (örn. tempo ve yavaş açılma/kapanma). Dezavantajı, yayın kurulumunu yeniden yüklemesi ve değerleri değiştirirken bir tıkırtı/duraklama yapmasıdır.\n\nGiriş işlemenin parçalar dışa aktarılırken de etkin kaldığını unutmayın. Bu, yayını yalnızca biçimi değiştirmekten daha köklü biçimde dönüştürme olanağı verir.\n\nGiriş <b>ses düzeyini</b> artırırken dikkatli olunmalıdır. Çoğunlukla sesin bozulmasına yol açar. Giriş ses düzeyini en iyi hale getirmek için Normalleştirici'yi kullanın. Çıkış ses düzeyi bozulmaya yol açmaz.\n\n<b>Normalleştir</b>, tüm parçaların ses düzeyini eşitler.\nParçalarınız farklı kaynaklardan geliyorsa bu kullanışlıdır, çünkü kayıt düzeyleri aynı değildir. Sisteminize bağlı olarak ses düzeyi hesaplaması, çalmadan önce kısa bir boşluğa neden olur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:15
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:839
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1155
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:16
+msgid "Play CD-audio"
+msgstr "CD sesini çal"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:21
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:110
+msgid "Export tracks"
+msgstr "Parçaları dışa aktar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:23
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:480
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:482
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:500
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:522
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:524
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:25
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:71
+msgid "Eject CD"
+msgstr "CD'yi çıkar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:30
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:35
+msgid "Quit and save gui/geometry"
+msgstr "Çık ve arayüz/geometriyi kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:60
+msgid "Music sources"
+msgstr "Müzik kaynakları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:63
+msgid "Files"
+msgstr "Dosyalar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:64
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:77
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:94
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:104
+msgid "Setup"
+msgstr "Ayarlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:72
+msgid "Advanced file search"
+msgstr "Gelişmiş dosya araması"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:79
+msgid "Browse genre"
+msgstr "Türe göre göz at"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:84
+msgid "Browse country"
+msgstr "Ülkeye göre göz at"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:90
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:256
+msgid "Radio grabber"
+msgstr "Radyo yakalayıcı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:93
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:452
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:122
+msgid "Podcast"
+msgstr "Podcast"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:116
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:30
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:68
+msgid "Probing disc"
+msgstr "Disk inceleniyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:15
+msgid "Favorites"
+msgstr "Sık Kullanılanlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:128
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:81
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:99
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:119
+msgid "Most played"
+msgstr "En çok çalınanlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:129
+msgid "Played history"
+msgstr "Çalma geçmişi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:134
+msgid "Source history"
+msgstr "Kaynak geçmişi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:151
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:158
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:135
+msgid "PlayQueue"
+msgstr "Çalma Kuyruğu"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:152
+msgid "Clear"
+msgstr "Temizle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:160
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:964
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:971
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1147
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1153
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1156
+msgid "Save playlist"
+msgstr "Çalma listesini kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:161
+msgid "Export tracks in queue"
+msgstr "Kuyruktaki parçaları dışa aktar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:162
+msgid "Burn Audio-CD of queue"
+msgstr "Kuyruğu ses CD'sine yaz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:169
+msgid "Sort"
+msgstr "Sırala"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:170
+msgid "By name"
+msgstr "Ada göre"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:174
+msgid "By length"
+msgstr "Süreye göre"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:179
+msgid "Shuffle"
+msgstr "Karıştır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:187
+msgid "Go back in queue history"
+msgstr "Kuyruk geçmişinde geri git"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:191
+msgid "Go forward in queue history"
+msgstr "Kuyruk geçmişinde ileri git"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:198
+msgid "Multiple PlayQueues"
+msgstr "Birden çok Çalma Kuyruğu"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:221
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:344
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:395
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:452
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:562
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:46
+msgid "Playback"
+msgstr "Çalma"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:222
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:85
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:562
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:300
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:60
+msgid "Track info"
+msgstr "Parça bilgisi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:224
+msgid "Play / Pause"
+msgstr "Çal / Duraklat"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:225
+msgid "Stop"
+msgstr "Durdur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:226
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_navigation:23
+msgid "Next track"
+msgstr "Sonraki parça"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:227
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_navigation:9
+msgid "Previous track"
+msgstr "Önceki parça"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:229
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:651
+msgid "Jump to time"
+msgstr "Zamana atla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:230
+msgid "Add timestamp to favorites"
+msgstr "Sık kullanılanlara zaman damgası ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:238
+msgid "Tools"
+msgstr "Araçlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:239
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:564
+msgid "Plugins"
+msgstr "Eklentiler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:240
+msgid "Plugin manager"
+msgstr "Eklenti yöneticisi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:241
+msgid "Download plugins"
+msgstr "Eklentileri indir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:255
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:11
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:95
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:98
+msgid "Mass tagger"
+msgstr "Toplu etiketleyici"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:262
+msgid "View"
+msgstr "Görünüm"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:263
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:45
+msgid "Now playing"
+msgstr "Şimdi çalıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:267
+msgid "Docks"
+msgstr "Paneller"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:268
+msgid "Show/hide Search options"
+msgstr "Arama seçeneklerini göster/gizle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:271
+msgid "Show/hide Smart Add"
+msgstr "Akıllı Ekle'yi göster/gizle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:275
+msgid "Frontends"
+msgstr "Ön yüzler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:276
+msgid "Get frontends"
+msgstr "Ön yüzleri al"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:289
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:707
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:76
+msgid "Visualization"
+msgstr "Görselleştirme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:292
+msgid "Activate Visualization"
+msgstr "Görselleştirmeyi etkinleştir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:297
+msgid "None"
+msgstr "Yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:314
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:327
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:329
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:328
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_about:14
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_about:15
+msgid "About"
+msgstr "Hakkında"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:331
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:98
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:111
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:114
+msgid "Dependency check"
+msgstr "Bağımlılık denetimi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:333
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_menu:353
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1659
+msgid "I want music"
+msgstr "Müzik istiyorum"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:61
+msgid "Add Album to playqueue"
+msgstr "Albümü çalma kuyruğuna ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:63
+msgid "Add to playqueue"
+msgstr "Çalma kuyruğuna ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:64
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:246
+msgid "Add as next playing track(s)"
+msgstr "Sıradaki parça(lar) olarak ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:65
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:247
+msgid "Play track (middle-button)"
+msgstr "Parçayı çal (orta düğme)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:66
+msgid "(Re)set track source"
+msgstr "Parça kaynağını (yeniden) ayarla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:68
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:268
+msgid "Add youtube-search to playqueue"
+msgstr "Youtube aramasını çalma kuyruğuna ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:69
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:269
+msgid "Search locally for track"
+msgstr "Parçayı yerel olarak ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:71
+msgid "Send all info to masstagger"
+msgstr "Tüm bilgileri toplu etiketleyiciye gönder"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:72
+msgid "Edit album list in text-editor"
+msgstr "Albüm listesini metin düzenleyicide düzenle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_trackinfo_albumlist:153
+msgid "Album tracklist is not editable"
+msgstr "Albüm parça listesi düzenlenemez"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:51
+msgid "Can't show trackinfo"
+msgstr "Parça bilgisi gösterilemiyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:52
+msgid "No active track"
+msgstr "Etkin parça yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:91
+msgid "Extended track info is turned OFF."
+msgstr "Genişletilmiş parça bilgisi KAPALI."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:91
+msgid "See Preferences in File menu."
+msgstr "Dosya menüsündeki Tercihler'e bakın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:92
+msgid "Update all trackinfo based on the latest saved information"
+msgstr "Tüm parça bilgilerini en son kaydedilen bilgilere göre güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:93
+msgid "Refresh"
+msgstr "Yenile"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:132
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:133
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:528
+msgid "Trying to fetch info from internet"
+msgstr "Bilgiler internetten alınmaya çalışılıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:169
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:505
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:506
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:712
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:381
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:191
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:652
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:61
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:128
+msgid "CD audio"
+msgstr "CD sesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:259
+msgid "Missing meta info"
+msgstr "Üst bilgi eksik"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:268
+msgid "Note that lyrics-search uses the Meta-info\nfor Artist and Title as search-string.\n\nIn addition to the local storage (if set), \npMusic will search for lyrics in"
+msgstr "Şarkı sözü aramasının arama dizesi olarak Sanatçı ve Başlık\nüst bilgilerini kullandığını unutmayın.\n\nYerel depolamaya (ayarlıysa) ek olarak \npMusic şarkı sözlerini şurada arar:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:275
+msgid "No lyrics found"
+msgstr "Şarkı sözü bulunamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:371
+msgid "Filename"
+msgstr "Dosya adı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:376
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:387
+msgid "Size"
+msgstr "Boyut"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:379
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:392
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1121
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:239
+msgid "Audio format"
+msgstr "Ses biçimi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:392
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1122
+msgid "Samplerate"
+msgstr "Örnekleme hızı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:392
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1124
+msgid "Bitrate"
+msgstr "Bit hızı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:400
+msgid "Normalize is deactivated (see preferences)"
+msgstr "Normalleştirme devre dışı (tercihlere bakın)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:402
+msgid "Gain"
+msgstr "Kazanç"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:405
+msgid "Not able to detect bpm (missing dependency?)"
+msgstr "bpm algılanamadı (eksik bağımlılık olabilir mi?)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:413
+msgid "Times played"
+msgstr "Çalınma sayısı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:414
+msgid "Last played"
+msgstr "Son çalınan"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:432
+msgid "Searching for artwork"
+msgstr "Kapak görseli aranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:438
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:591
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:880
+msgid "Embedded in audio file"
+msgstr "Ses dosyasına gömülü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:528
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_splash:23
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_splash:36
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:127
+msgid "Please wait"
+msgstr "Lütfen bekleyin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:529
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:682
+msgid "Trying to fetch info"
+msgstr "Bilgiler alınmaya çalışılıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:587
+msgid "Album art is blacklisted for this track"
+msgstr "Bu parça için albüm kapağı kara listede"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:678
+msgid "No album found"
+msgstr "Albüm bulunamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:824
+msgid "Save albumart"
+msgstr "Albüm kapağını kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:828
+msgid "Embed albumart into audio file"
+msgstr "Albüm kapağını ses dosyasına göm"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:834
+msgid "Save albumart to image file"
+msgstr "Albüm kapağını görsel dosyasına kaydet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:889
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:31
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:604
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:17
+msgid "Not able to connect to internet"
+msgstr "İnternete bağlanılamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:895
+msgid "Alternative tag information"
+msgstr "Alternatif etiket bilgisi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:897
+msgid "No info available? musicbrainz.org may miss the info, but most likely the syntax differs from the db. The trick is to crop a complex Artist/Title tag (remaining words must be complete). This will give a wider search."
+msgstr "Bilgi yok mu? musicbrainz.org bu bilgiyi bulundurmuyor olabilir, ancak büyük olasılıkla yazım biçimi veritabanındakinden farklıdır. İpucu: karmaşık bir Sanatçı/Başlık etiketini kısaltın (kalan sözcükler tam olmalıdır). Bu, daha geniş bir arama sağlar."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:907
+msgid "Save new info and close window"
+msgstr "Yeni bilgiyi kaydet ve pencereyi kapat"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:969
+msgid "Delete albumart"
+msgstr "Albüm kapağını sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:975
+msgid "Delete embedded albumart in audio file"
+msgstr "Ses dosyasındaki gömülü albüm kapağını sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:980
+msgid "Delete albumart file from local storage"
+msgstr "Albüm kapağı dosyasını yerel depolamadan sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:986
+msgid "Do not show/search albumart for this track"
+msgstr "Bu parça için albüm kapağını gösterme/arama"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1038
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1048
+msgid "Can not save tags for this track format"
+msgstr "Bu parça biçimi için etiketler kaydedilemiyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1072
+msgid "Searching for lyrics"
+msgstr "Şarkı sözleri aranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1129
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1131
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1136
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1137
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1138
+msgid "Deactivated"
+msgstr "Devre dışı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1189
+msgid "Missing meta information"
+msgstr "Üst bilgi eksik"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_trackinfo:1193
+msgid "N O T E  !\nPlease add Artist and Title, and then choose Save. pMusic will try to fetch the rest."
+msgstr "N O T  !\nLütfen Sanatçı ve Başlık ekleyin, ardından Kaydet'i seçin. pMusic gerisini almaya çalışacaktır."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_playlist:102
+msgid "<b>Play mode</b>\nWhich track should be next"
+msgstr "<b>Çalma modu</b>\nSıradaki parça hangisi olsun"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_playlist:112
+msgid "Go <b>back</b> in playQueue history"
+msgstr "Çalma kuyruğu geçmişinde <b>geri</b> git"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_playlist:119
+msgid "Go <b>forward</b> in playQueue history"
+msgstr "Çalma kuyruğu geçmişinde <b>ileri</b> git"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_playlist:126
+msgid "Clear playQueue"
+msgstr "Çalma kuyruğunu temizle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:36
+msgid "Depending of how you set up pMusic, it may require some disk space. Please point Data storage to a suitable location."
+msgstr "pMusic'i nasıl ayarladığınıza bağlı olarak biraz disk alanı gerekebilir. Lütfen Veri depolamayı uygun bir konuma yönlendirin."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:37
+msgid "Master volume most often is a mono channel, and does not support different level for left and right speaker. You must specify correct channel for your system to get mixer volume to work as a balance controller."
+msgstr "Ana ses düzeyi çoğunlukla mono bir kanaldır ve sol ile sağ hoparlör için farklı düzeyleri desteklemez. Mikser ses düzeyinin denge denetleyicisi olarak çalışması için sisteminize uygun kanalı belirtmelisiniz."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:38
+msgid "Auto is the recommended choice , but there are 3\nreasons for setting your soundcard:\n1. If there is installed more than 1 card you might\nwant to define which one to use.\n2. If you struggles with bad sound quality, defining\nyour card could improve playback.\n3. If you NOT want to send audio signal through the equalizer (Bypass).\n\n! You must restart preferences window to rebuild speaker list\nfor your chosen soundcard.\n\n! By setting the souncard you also bound the alsa driver to\npMusic. This means other programs will not play audio as long\nas pMusic is active. On the other hand, pMusic will not\nplay if sound driver is in use by other program.\n\n! The equalizer requires soundcard set to Auto."
+msgstr "Otomatik önerilen seçimdir, ancak ses kartınızı ayarlamak için 3\nneden vardır:\n1. Birden fazla kart kuruluysa hangisinin kullanılacağını\nbelirlemek isteyebilirsiniz.\n2. Kötü ses kalitesiyle uğraşıyorsanız kartınızı\nbelirlemek çalmayı iyileştirebilir.\n3. Ses sinyalinin ekolayzırdan geçmesini İSTEMİYORSANIZ (Atla).\n\n! Seçtiğiniz ses kartı için hoparlör listesini yeniden oluşturmak\niçin tercihler penceresini yeniden başlatmalısınız.\n\n! Ses kartını ayarladığınızda alsa sürücüsünü pMusic'e de\nbağlamış olursunuz. Bu, pMusic etkin olduğu sürece diğer programların\nses çalamayacağı anlamına gelir. Öte yandan ses sürücüsü başka bir\nprogram tarafından kullanılıyorsa pMusic çalamaz.\n\n! Ekolayzır, ses kartının Otomatik olarak ayarlanmasını gerektirir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:78
+msgid "CD device"
+msgstr "CD aygıtı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:90
+msgid "Give pMusic higher CPU-priority (to avoid stutter)"
+msgstr "pMusic'e daha yüksek CPU önceliği ver (takılmayı önlemek için)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:103
+msgid "Gap between tracks (in seconds)"
+msgstr "Parçalar arası boşluk (saniye)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:113
+msgid "Grab online Artist/Title info if exist"
+msgstr "Varsa çevrimiçi Sanatçı/Başlık bilgisini al"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:118
+msgid "If your CD is not registrated in the worldwide cddb database, it would probably use info for another random album. If so, please deactivate this option."
+msgstr "CD'niz dünya çapındaki cddb veritabanında kayıtlı değilse büyük olasılıkla rastgele başka bir albümün bilgileri kullanılır. Böyle bir durumda lütfen bu seçeneği devre dışı bırakın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:314
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:316
+msgid "CD Preferences"
+msgstr "CD Tercihleri"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:344
+msgid "Trackinfo"
+msgstr "Parça bilgisi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:365
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:367
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:422
+msgid "Radio Preferences"
+msgstr "Radyo Tercihleri"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:395
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:108
+msgid "Radio"
+msgstr "Radyo"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:400
+msgid "Setup Radio stations"
+msgstr "Radyo istasyonlarını ayarla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:424
+msgid "Podcast Preferences"
+msgstr "Podcast Tercihleri"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:457
+msgid "Setup Podcast channels"
+msgstr "Podcast kanallarını ayarla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:503
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:736
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:737
+msgid "Data storage"
+msgstr "Veri depolama"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:506
+msgid "Playback speaker"
+msgstr "Çalma hoparlörü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:509
+msgid "Playback sound card"
+msgstr "Çalma ses kartı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:531
+msgid "To manually edit any of the weird settings,\npress the edit button to the right."
+msgstr "Tuhaf ayarlardan herhangi birini elle düzenlemek için\nsağdaki düzenle düğmesine basın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:536
+msgid "Edit rc file"
+msgstr "rc dosyasını düzenle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:562
+msgid "Misc"
+msgstr "Çeşitli"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:565
+msgid "General"
+msgstr "Genel"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:565
+msgid "External progams"
+msgstr "Harici programlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:569
+msgid "Default file-browser path"
+msgstr "Varsayılan dosya gezgini yolu"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:581
+msgid "Language"
+msgstr "Dil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:594
+msgid "Theme"
+msgstr "Tema"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:606
+msgid "Frontend (window preset)"
+msgstr "Ön yüz (pencere hazır ayarı)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:618
+msgid "Show tooltips"
+msgstr "İpuçlarını göster"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:626
+msgid "Web browser"
+msgstr "Web tarayıcı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:630
+msgid "Audio editor"
+msgstr "Ses düzenleyici"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:634
+msgid "Text editor"
+msgstr "Metin düzenleyici"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:638
+msgid "Image editor"
+msgstr "Görsel düzenleyici"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:652
+msgid "Audio files"
+msgstr "Ses dosyaları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:655
+msgid "Extended track info   (Resource hungry for low powered systems)"
+msgstr "Genişletilmiş parça bilgisi   (Düşük güçlü sistemlerde kaynak tüketir)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:659
+msgid "Album art in main window"
+msgstr "Ana pencerede albüm kapağı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:660
+msgid "Update info for playing track"
+msgstr "Çalan parçanın bilgisini güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:661
+msgid "Fetch trackinfo to db for later use"
+msgstr "Parça bilgisini daha sonra kullanmak üzere veritabanına al"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:662
+msgid "Name of playing track for radio streams"
+msgstr "Radyo yayınları için çalan parçanın adı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:665
+msgid "Save track info on harddrive for later use."
+msgstr "Parça bilgisini daha sonra kullanmak üzere sabit diske kaydet."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:669
+msgid "pMusic will prefer track-info stored locally over grabbing from internet. This is faster and not depending on connection to the website.\n\npMusic detects most of the track-info, but depends on meta-tags for at least artist and track-title. Check out the mass-tagger tool in the Tools menu.\n\nAlbum list checks if you got tracks of the matching album, and builds a *.pmu file for later use. This adds new features, but is also the most cpu-consuming option."
+msgstr "pMusic, yerel olarak saklanan parça bilgisini internetten almaya tercih eder. Bu daha hızlıdır ve web sitesine bağlantıya bağlı değildir.\n\npMusic parça bilgilerinin çoğunu algılar, ancak en azından sanatçı ve parça başlığı için üst etiketlere bağlıdır. Araçlar menüsündeki toplu etiketleme aracına göz atın.\n\nAlbüm listesi, eşleşen albümden parçalarınız olup olmadığını denetler ve daha sonra kullanmak üzere bir *.pmu dosyası oluşturur. Bu yeni özellikler ekler, ancak en çok CPU tüketen seçenektir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:676
+msgid "More info"
+msgstr "Daha fazla bilgi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:690
+msgid "Album artwork"
+msgstr "Albüm kapağı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:695
+msgid "Album list"
+msgstr "Albüm listesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:714
+msgid "Activate Visualization engine"
+msgstr "Görselleştirme motorunu etkinleştir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:716
+msgid "The engine (video server) will be (de)activated for <b>next</b> track. Be aware that this requires some cpu-usage, so please avoid on low-powered systems."
+msgstr "Motor (video sunucusu) <b>sonraki</b> parça için etkinleştirilir/devre dışı bırakılır. Bunun biraz CPU kullanımı gerektirdiğini unutmayın, bu yüzden düşük güçlü sistemlerde kullanmayın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_config:724
+msgid "Delete tracks smaller than 1Mb (adverts?)"
+msgstr "1Mb'tan küçük parçaları sil (reklam olabilir mi?)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:29
+msgid "Smart add"
+msgstr "Akıllı ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:36
+msgid "Go back in source history"
+msgstr "Kaynak geçmişinde geri git"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:45
+msgid "Go forward in source history"
+msgstr "Kaynak geçmişinde ileri git"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:53
+msgid "<b>Free-search</b>\n  <i>'nig tnt'</i> finds 'TNT - Desperate night'\n  <i>'nig -tnt'</i> does NOT find any TNT files \n<b>Add files and URLs</b> to playqueue\n<b>Browse paths</b>"
+msgstr "<b>Serbest arama</b>\n  <i>'nig tnt'</i> 'TNT - Desperate night' sonucunu bulur\n  <i>'nig -tnt'</i> hiçbir TNT dosyasını bulmaz \n<b>Dosya ve URL'leri</b> çalma kuyruğuna ekle\n<b>Yollara göz at</b>"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:67
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:172
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:241
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:108
+msgid "Search for music"
+msgstr "Müzik ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:84
+msgid "file"
+msgstr "dosya"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:89
+msgid "Track"
+msgstr "Parça"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:89
+msgid "Search local files inside the pMusic database"
+msgstr "pMusic veritabanı içindeki yerel dosyalarda ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:95
+msgid "Searching artists at musicbrainz.com requires internet connection"
+msgstr "musicbrainz.com üzerinde sanatçı aramak internet bağlantısı gerektirir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:102
+msgid "Playlist"
+msgstr "Çalma listesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:102
+msgid "This includes both user-saved playlist files and album-list generated by pMusic"
+msgstr "Buna hem kullanıcının kaydettiği çalma listesi dosyaları hem de pMusic'in oluşturduğu albüm listeleri dahildir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:108
+msgid "Search radio stations"
+msgstr "Radyo istasyonlarında ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:115
+msgid "Search downloaded image files in the album-art storage (activate in the preferences)"
+msgstr "Albüm kapağı deposundaki indirilmiş görsel dosyalarında ara (tercihlerden etkinleştirin)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:122
+msgid "Search podcast channels"
+msgstr "Podcast kanallarında ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:129
+msgid "Search inside the downloaded lyrics files. Note that this does not support a free search. If searching several words, they have to match perfectly in the lyrics."
+msgstr "İndirilen şarkı sözü dosyalarının içinde ara. Bunun serbest aramayı desteklemediğini unutmayın. Birkaç sözcük aranıyorsa şarkı sözünde tam olarak eşleşmeleri gerekir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:133
+msgid "Searching youtube.com requires internet connection"
+msgstr "youtube.com'da aramak internet bağlantısı gerektirir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:140
+msgid "Search local files without looking in the pMusic database - convensional search"
+msgstr "Yerel dosyalarda pMusic veritabanına bakmadan ara (geleneksel arama)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:154
+msgid "Searching jamendo.com requires internet connection"
+msgstr "jamendo.com'da aramak internet bağlantısı gerektirir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:165
+msgid "Add tracks based on request"
+msgstr "İstediğiniz ölçütlere göre parça ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:166
+msgid "Activate Smart Add"
+msgstr "Akıllı Ekle'yi etkinleştir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:182
+msgid "Sort order"
+msgstr "Sıralama düzeni"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:187
+msgid "Random"
+msgstr "Rastgele"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:190
+msgid "How many tracks should be added to playqueue"
+msgstr "Çalma kuyruğuna kaç parça eklensin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:194
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:308
+msgid "All"
+msgstr "Tümü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:198
+msgid "Source"
+msgstr "Kaynak"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:202
+msgid "List below"
+msgstr "Aşağıdaki liste"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:202
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:248
+msgid "My music (DB)"
+msgstr "Müziğim (VT)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:206
+msgid "Filters"
+msgstr "Süzgeçler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:207
+msgid "How many times should the selected tracks have been played before"
+msgstr "Seçilen parçalar daha önce kaç kez çalınmış olmalı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:216
+msgid "How many beats per minute should the selected tracks have"
+msgstr "Seçilen parçalar dakikada kaç vuruş olmalı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:225
+msgid "What genre should the selected tracks be"
+msgstr "Seçilen parçalar hangi türde olmalı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_add:327
+msgid "bpm"
+msgstr "bpm"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue_tabs:57
+msgid "Delete Queue"
+msgstr "Kuyruğu Sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue_tabs:75
+msgid "Can't delete the last queue"
+msgstr "Son kuyruk silinemez"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_navigation:15
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:242
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:57
+msgid "Play"
+msgstr "Çal"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_navigation:15
+msgid "Pause"
+msgstr "Duraklat"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_radiohits:45
+msgid "Browse downloads (in main window)"
+msgstr "İndirilenlere göz at (ana pencerede)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_radiohits:46
+msgid "Add download directory to Favorites"
+msgstr "İndirme dizinini Sık Kullanılanlara ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_radiohits:74
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:28
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:121
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:132
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:168
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:478
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:66
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:77
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:181
+msgid "Add to Favorites"
+msgstr "Sık Kullanılanlara ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:30
+msgid "Searching more info"
+msgstr "Daha fazla bilgi aranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:114
+msgid "First run - initialising"
+msgstr "İlk çalıştırma, başlatılıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:139
+msgid "My PlayQueue"
+msgstr "Çalma Kuyruğum"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:153
+msgid "Home directory"
+msgstr "Ana dizin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:319
+msgid "connection to www"
+msgstr "www bağlantısı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:321
+msgid "Play/download youtube"
+msgstr "Youtube çal/indir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:333
+msgid "play/rip audio-CD"
+msgstr "ses CD'si çal/kopyala"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:335
+msgid "extended radio-rip/play"
+msgstr "gelişmiş radyo kaydı/çalma"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:337
+msgid "bpm support"
+msgstr "bpm desteği"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:339
+msgid "play midi"
+msgstr "midi çal"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:341
+msgid "improved CD detection"
+msgstr "gelişmiş CD algılama"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:343
+msgid "burning audio-CD"
+msgstr "ses CD'si yazma"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:345
+msgid "File-search engine"
+msgstr "Dosya arama motoru"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:447
+msgid "Data Storage not found. Either not existing, or not mounted. Set Data Storage in the preferences."
+msgstr "Veri depolama bulunamadı. Ya yok ya da bağlı değil. Tercihlerden Veri depolamayı ayarlayın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:508
+msgid "failed to run the pMusic frontend"
+msgstr "pMusic ön yüzü çalıştırılamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/pmusic:509
+msgid "Please execute 'pmusic -D' to check all dependencies."
+msgstr "Tüm bağımlılıkları denetlemek için lütfen 'pmusic -D' komutunu çalıştırın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:67
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:88
+msgid "Searching"
+msgstr "Aranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:121
+msgid "Find most played music"
+msgstr "En çok çalınan müziği bul"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:122
+msgid "Quick find"
+msgstr "Hızlı bul"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:126
+msgid "Last week"
+msgstr "Geçen hafta"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:131
+msgid "Last month"
+msgstr "Geçen ay"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:136
+msgid "Last year"
+msgstr "Geçen yıl"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:143
+msgid "From date to date"
+msgstr "Tarihten tarihe"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:150
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:171
+msgid "From"
+msgstr "Başlangıç"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:153
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:174
+msgid "Day"
+msgstr "Gün"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:157
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:178
+msgid "Month"
+msgstr "Ay"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:166
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:194
+msgid "To"
+msgstr "Bitiş"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_rating:177
+msgid "Find"
+msgstr "Bul"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:78
+msgid "No valid audio-CD inserted"
+msgstr "Geçerli bir ses CD'si takılı değil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:88
+msgid "No disc inserted"
+msgstr "Takılı disk yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_cd:126
+msgid "No tracks detected"
+msgstr "Parça algılanmadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:13
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:20
+msgid "Can't save timestamp"
+msgstr "Zaman damgası kaydedilemiyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:14
+msgid "Saving the given time requires a playing track."
+msgstr "Verilen zamanı kaydetmek için çalan bir parça gerekir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:21
+msgid "A live stream can not hold a timestamp."
+msgstr "Canlı yayına zaman damgası eklenemez."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:116
+msgid "M O S T   P L A Y E D"
+msgstr "E N   Ç O K   Ç A L I N A N L A R"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:116
+msgid "last month"
+msgstr "geçen ay"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_favorites:121
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1399
+msgid "more"
+msgstr "daha fazla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:33
+msgid "Music medium quality"
+msgstr "Müzik orta kalite"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:34
+msgid "Music loseless quality"
+msgstr "Müzik kayıpsız kalite"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:35
+msgid "Audio-book compressed"
+msgstr "Sesli kitap sıkıştırılmış"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:36
+msgid "CD-audio"
+msgstr "CD sesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:42
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:113
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:392
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:440
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:61
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:156
+msgid "Export"
+msgstr "Dışa Aktar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:45
+msgid "The Export operation will save all supported files/streams in the list. If chosen, the output file can be converted to another format/quality.\n\nMiddle-click on file to remove it from the list.\n\n<b>Grab radio-stream</b>\nIf the stream contains meta-data (most do), each song (file) is named with the recieved Artist - Title information.\nA more comprehensive grabber is found in the Tools menu.\n\n<b>Rip CD-audio</b>\npMusic will try to grab CD-disc information from the internet. You can decide which part of the info to use for naming of the copied tracks."
+msgstr "Dışa aktarma işlemi listedeki desteklenen tüm dosya/yayınları kaydeder. İsterseniz çıkış dosyası başka bir biçime/kaliteye dönüştürülebilir.\n\nDosyayı listeden kaldırmak için üzerine orta tıklayın.\n\n<b>Radyo yayınını yakala</b>\nYayında üst veriler varsa (çoğunda vardır) her şarkı (dosya), alınan Sanatçı - Başlık bilgisiyle adlandırılır.\nDaha kapsamlı bir yakalayıcıyı Araçlar menüsünde bulabilirsiniz.\n\n<b>CD sesini kopyala</b>\npMusic, CD bilgilerini internetten almaya çalışır. Kopyalanan parçaların adlandırılmasında bilginin hangi bölümünün kullanılacağına siz karar verebilirsiniz."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:57
+msgid "Track-number"
+msgstr "Parça numarası"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:63
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:63
+msgid "Add file(s) to list"
+msgstr "Listeye dosya ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:68
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:68
+msgid "Add recursively (also add files from sub-directories)"
+msgstr "Alt dizinlerle birlikte ekle (alt dizinlerdeki dosyalar da eklenir)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:93
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:47
+msgid "Define albumart sourcefile"
+msgstr "Albüm kapağı kaynak dosyasını belirle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:101
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:55
+msgid "No valid image file"
+msgstr "Geçerli görsel dosyası yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:121
+msgid "All files in the left pane will be copied or\nconverted to target directory."
+msgstr "Sol bölmedeki tüm dosyalar hedef dizine\nkopyalanacak veya dönüştürülecek."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:156
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:133
+msgid "Fetch tracks from Playqueue"
+msgstr "Parçaları Çalma Kuyruğundan al"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:162
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:139
+msgid "Fetch tracks from Sourcelist"
+msgstr "Parçaları Kaynak Listesinden al"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:164
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:141
+msgid "Sourcelist"
+msgstr "Kaynak Listesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:168
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:145
+msgid "Clear list.\nTo remove <b>one</b> item from list, use mouse middle-click."
+msgstr "Listeyi temizle.\n<b>Bir</b> öğeyi listeden kaldırmak için fare orta tuşuna tıklayın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:193
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:145
+msgid "Target directory"
+msgstr "Hedef dizin"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:204
+msgid "Converting is required for internet streams, - like tracks from jamendo.com or similar."
+msgstr "İnternet yayınları için dönüştürme gerekir (jamendo.com veya benzerlerindeki parçalar gibi)."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:207
+msgid "NOTE! Radio-streams can not be converted. They will be recorded in their original format (mp3/ogg). Converting has to be done in a second stage."
+msgstr "NOT! Radyo yayınları dönüştürülemez. Özgün biçimlerinde (mp3/ogg) kaydedilirler. Dönüştürme ikinci aşamada yapılmalıdır."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:209
+msgid "Convert exported tracks"
+msgstr "Dışa aktarılan parçaları dönüştür"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:217
+msgid "Quality"
+msgstr "Kalite"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:263
+msgid "Bitrate (bits/sec)"
+msgstr "Bit hızı (bit/sn)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:270
+msgid "Samplerate (hz)"
+msgstr "Örnekleme hızı (hz)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:292
+msgid "Bypass (keep original sound)"
+msgstr "Atla (özgün sesi koru)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:307
+msgid "Add numbering to keep sort order (not radio)"
+msgstr "Sıralamayı korumak için numaralandırma ekle (radyoda değil)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:308
+msgid "Add numbering"
+msgstr "Numaralandırma ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:315
+msgid "First number"
+msgstr "İlk numara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:326
+msgid "Name of exported CD tracks"
+msgstr "Dışa aktarılan CD parçalarının adı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:331
+msgid "See help for info"
+msgstr "Bilgi için yardıma bakın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:340
+msgid "Albumart to target directory"
+msgstr "Albüm kapağını hedef dizine"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:351
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:237
+msgid "Another image"
+msgstr "Başka bir görsel"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:367
+msgid "Filename will be based on the meta information recieved together with the downloaded stream."
+msgstr "Dosya adı, indirilen yayınla birlikte alınan üst bilgilere göre belirlenir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:368
+msgid "A more comprehensive grabber is found in the Tools menu."
+msgstr "Daha kapsamlı bir yakalayıcıyı Araçlar menüsünde bulabilirsiniz."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:369
+msgid "Split radio-stream into tracks"
+msgstr "Radyo yayınını parçalara böl"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:387
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:269
+msgid "files added to list"
+msgstr "dosya listeye eklendi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_export:413
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:300
+msgid "No files is defined. Nothing to do."
+msgstr "Hiçbir dosya belirtilmedi. Yapılacak bir şey yok."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_smartadd:29
+msgid "Rating"
+msgstr "Derecelendirme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_smartadd:31
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_smartadd:48
+msgid "min"
+msgstr "en az"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_smartadd:54
+msgid "max"
+msgstr "en çok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_chooser:23
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_input:24
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_ok:48
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1188
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:65
+msgid "Add album to playqueue"
+msgstr "Albümü çalma kuyruğuna ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:66
+msgid "Search content (left-click)"
+msgstr "İçerikte ara (sol tık)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:67
+msgid "View album-art (middle-click)"
+msgstr "Albüm kapağını görüntüle (orta tık)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:68
+msgid "Edit in image-editor"
+msgstr "Görsel düzenleyicide düzenle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:69
+msgid "Delete source-file"
+msgstr "Kaynak dosyayı sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:75
+msgid "Larger thumbs"
+msgstr "Daha büyük önizlemeler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:76
+msgid "Smaller thumbs"
+msgstr "Daha küçük önizlemeler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:77
+msgid "Update sizing"
+msgstr "Boyutlandırmayı güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_albumart_search:123
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:323
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:119
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:905
+msgid "Delete source file"
+msgstr "Kaynak dosyayı sil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playmode:46
+msgid "Follow playque"
+msgstr "Çalma kuyruğunu izle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playmode:47
+msgid "Repeat list after last track"
+msgstr "Son parçadan sonra listeyi tekrarla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playmode:48
+msgid "Play a random track"
+msgstr "Rastgele bir parça çal"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playmode:49
+msgid "Stop after this track"
+msgstr "Bu parçadan sonra durdur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:75
+msgid "Importing tracks from directory"
+msgstr "Parçalar dizinden içe aktarılıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:111
+msgid "No list - add as mark"
+msgstr "Liste yok, işaret olarak ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:115
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:47
+msgid "My favorite list"
+msgstr "Sık kullanılan listem"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:141
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:86
+msgid "What favorite list should the item be added to?\nAn empty field adds a favorite Mark"
+msgstr "Öğe hangi sık kullanılan listeye eklensin?\nBoş bırakırsanız bir Sık Kullanılan İşareti eklenir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:174
+msgid "My favorite group"
+msgstr "Sık kullanılan grubum"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:180
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:191
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:493
+msgid "Move favorite list to group"
+msgstr "Sık kullanılan listeyi gruba taşı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:202
+msgid "Remove text in field"
+msgstr "Alandaki metni kaldır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:226
+msgid "Expand Favorite list"
+msgstr "Sık Kullanılan listesini genişlet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:230
+msgid "Ungroup"
+msgstr "Grubu çöz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:233
+msgid "Remove from Favorites"
+msgstr "Sık Kullanılanlardan kaldır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:234
+msgid "Edit Marks"
+msgstr "İşaretleri Düzenle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:245
+msgid "Add to play queue"
+msgstr "Çalma kuyruğuna ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:251
+msgid "Add recursively to play queue"
+msgstr "Alt dizinlerle birlikte çalma kuyruğuna ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:252
+msgid "Add recursively as next track(s)"
+msgstr "Alt dizinlerle birlikte sıradaki parça(lar) olarak ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:262
+msgid "Remove track from album / list"
+msgstr "Parçayı albümden / listeden kaldır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:267
+msgid "(Re)set source of track"
+msgstr "Parça kaynağını (yeniden) ayarla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:280
+msgid "Expand album / list"
+msgstr "Albümü / listeyi genişlet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:283
+msgid "Open in text editor"
+msgstr "Metin düzenleyicide aç"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:285
+msgid "Research non-existing tracks"
+msgstr "Var olmayan parçaları yeniden ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:285
+msgid "This will not touch already defined tracks in list"
+msgstr "Bu, listede önceden tanımlanmış parçalara dokunmaz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:289
+msgid "Rebuild complete album"
+msgstr "Albümün tamamını yeniden oluştur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:289
+msgid "This will delete list and build a new based on internet information"
+msgstr "Bu, listeyi siler ve internet bilgilerine göre yenisini oluşturur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:303
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:114
+msgid "Send to export"
+msgstr "Dışa aktarmaya gönder"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:304
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:115
+msgid "Send to masstagger"
+msgstr "Toplu etiketleyiciye gönder"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:314
+msgid "Add channel to My Podcasts"
+msgstr "Kanalı Podcast'lerime ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:322
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:118
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:891
+msgid "Copy source file"
+msgstr "Kaynak dosyayı kopyala"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:328
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:112
+msgid "Show location"
+msgstr "Konumu göster"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:329
+msgid "Rename source file/directory"
+msgstr "Kaynak dosyayı/dizini yeniden adlandır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:333
+msgid "Fix corrupted file in database"
+msgstr "Veritabanındaki bozuk dosyayı onar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:339
+msgid "Edit database entry"
+msgstr "Veritabanı kaydını düzenle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:502
+msgid "No group is defined"
+msgstr "Hiçbir grup tanımlanmamış"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:510
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:593
+msgid "F A V O R I T E   L I S T S"
+msgstr "S I K   K U L L A N I L A N   L İ S T E L E R"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:530
+msgid "Do you really want to delete the complete Favorite list"
+msgstr "Sık Kullanılan listenin tamamını gerçekten silmek istiyor musunuz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:548
+msgid "Do you really want to delete the complete Favorite group"
+msgstr "Sık Kullanılan grubun tamamını gerçekten silmek istiyor musunuz"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:616
+msgid "Missing album ID"
+msgstr "Albüm kimliği eksik"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:621
+msgid "Rebuilding album."
+msgstr "Albüm yeniden oluşturuluyor."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_sourcelist:653
+msgid "Fix album."
+msgstr "Albüm onarılıyor."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:58
+msgid "Remove from playQueue (middle-button)"
+msgstr "Çalma kuyruğundan kaldır (orta düğme)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:113
+msgid "Edit audio-stream (and keep meta-info)"
+msgstr "Ses yayınını düzenle (üst bilgileri koru)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:117
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:844
+msgid "Rename source file"
+msgstr "Kaynak dosyayı yeniden adlandır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:125
+msgid "Playqueue width (px)"
+msgstr "Çalma kuyruğu genişliği (px)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/menu_playqueue:126
+msgid "Adjust width of the playqueue field"
+msgstr "Çalma kuyruğu alanının genişliğini ayarla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:14
+msgid "Connecting"
+msgstr "Bağlanılıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:24
+msgid "Downloading package"
+msgstr "Paket indiriliyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:29
+msgid "Building database"
+msgstr "Veritabanı oluşturuluyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:38
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:74
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:704
+msgid "Radio Country"
+msgstr "Radyo Ülkesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:39
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:75
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:701
+msgid "Radio Genre"
+msgstr "Radyo Türü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:46
+msgid "Downloading radio index"
+msgstr "Radyo dizini indiriliyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:84
+msgid "Radio stations setup"
+msgstr "Radyo istasyonları ayarları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:87
+msgid "Build database"
+msgstr "Veritabanı oluştur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:87
+msgid "Download prebuild"
+msgstr "Hazır olanı indir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:90
+msgid "Build a radio-station index based on the very recent info at radio-browser.info.\n\nThis index file is static, which means user can not edit it manually. To include new URLs, you should add it to pMusic Favorites or add it to the database at www.radio-browser.info. Choose streams in mp3/ogg format to ensure playback."
+msgstr "radio-browser.info üzerindeki en güncel bilgilere dayanan bir radyo istasyonu dizini oluşturun.\n\nBu dizin dosyası statiktir, yani kullanıcı onu elle düzenleyemez. Yeni URL'ler eklemek için bunları pMusic Sık Kullanılanlarına ekleyin ya da www.radio-browser.info adresindeki veritabanına ekleyin. Çalmanın sorunsuz olması için mp3/ogg biçimli yayınları seçin."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:97
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:154
+msgid "Build index"
+msgstr "Dizin oluştur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_radio:112
+msgid "This is a one-click download and install of a prebuilt radio-station index.\n\nThe index file will be 3Mb+ when installed, and give you access to thousands of radio stations. Be aware that this index may not be up to date."
+msgstr "Bu, hazır bir radyo istasyonu dizininin tek tıkla indirilip kurulmasıdır.\n\nKurulduğunda dizin dosyası 3Mb+ boyutunda olur ve binlerce radyo istasyonuna erişim sağlar. Bu dizinin güncel olmayabileceğini unutmayın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:57
+msgid "File found in database does not exist"
+msgstr "Veritabanında bulunan dosya mevcut değil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:61
+msgid "What occurred?"
+msgstr "Ne oldu?"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:94
+msgid "File has been moved to"
+msgstr "Dosya şuraya taşındı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:102
+msgid "Complete directory has been moved to"
+msgstr "Dizinin tamamı şuraya taşındı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:110
+msgid "File has been deleted"
+msgstr "Dosya silindi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:124
+msgid "Update the entire pMusic database"
+msgstr "Tüm pMusic veritabanını güncelle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:134
+msgid "Fix it"
+msgstr "Onar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:162
+msgid "File does not exist"
+msgstr "Dosya mevcut değil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:172
+msgid "Nope, this can't be the correct directory, No such files found."
+msgstr "Hayır, bu doğru dizin olamaz. Böyle dosyalar bulunamadı."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:177
+msgid "Redefining database"
+msgstr "Veritabanı yeniden tanımlanıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:202
+msgid "Directory does not exist"
+msgstr "Dizin mevcut değil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:240
+msgid "Add more"
+msgstr "Daha fazla ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:250
+msgid "Search rated tracks in DB"
+msgstr "Veritabanında derecelendirilmiş parçaları ara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:299
+msgid "No files to add"
+msgstr "Eklenecek dosya yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:300
+msgid "Is filtering set too strict?"
+msgstr "Süzme çok katı mı ayarlandı?"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:396
+msgid "Searching last month"
+msgstr "Geçen ay aranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_add:524
+msgid "Importing playlist"
+msgstr "Çalma listesi içe aktarılıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:15
+msgid "No connection to jamendo.com"
+msgstr "jamendo.com bağlantısı yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:92
+msgid "See Setup in"
+msgstr "Şuradaki Ayarlar'a bakın:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:92
+msgid "Music sources menu"
+msgstr "Müzik kaynakları menüsü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:105
+msgid "Jamendo browse artist"
+msgstr "Jamendo sanatçılara göz at"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:112
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:126
+msgid "Jamendo browse album"
+msgstr "Jamendo albümlere göz at"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:121
+msgid "Jamendo browse tracks"
+msgstr "Jamendo parçalara göz at"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:132
+msgid "Jamendo setup"
+msgstr "Jamendo ayarları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:137
+msgid "The Jamendo index is a file containing the information of all music at jamendo.com. pMusic will play Jamendo tracks without this index file, but it will benefit of it when it comes to browsing and advanced searching.\n\nThe index file will be 30Mb+ when installed, and contains info about 400000+ music tracks."
+msgstr "Jamendo dizini, jamendo.com üzerindeki tüm müziğin bilgilerini içeren bir dosyadır. pMusic, Jamendo parçalarını bu dizin dosyası olmadan da çalar, ancak göz atma ve gelişmiş aramada dizinden yararlanır.\n\nKurulduğunda dizin dosyası 30Mb+ boyutunda olur ve 400000+ müzik parçası hakkında bilgi içerir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:149
+msgid "The installable index may not hold the latest tracks at jamendo.com. You can build the index file yourself of the very recent info.\n\nDepending on your system this process will take from minutes to hours."
+msgstr "Kurulabilir dizin, jamendo.com üzerindeki en yeni parçaları içermeyebilir. Dizin dosyasını en güncel bilgilerle kendiniz oluşturabilirsiniz.\n\nSisteminize bağlı olarak bu işlem dakikalardan saatlere kadar sürer."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:161
+msgid "Date of index"
+msgstr "Dizin tarihi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:163
+msgid "Jamendo Tracks"
+msgstr "Jamendo Parçaları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_jamendo:177
+msgid "Downloading Jamendo index."
+msgstr "Jamendo dizini indiriliyor."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:14
+msgid "This will edit the meta information of ALL supported tracks in the chosen list. Untouched tags will NOT be removed. This means you can add one of the tags to all your files without removing the others.\n\nMiddle-click on file to remove it from the list.\n\nFor advanced tagging you can use shell commands instead of static text in the fields. This is very useful to track-titles which almost never will be equal to another one.\nSome examples:\n\nFilename is 'artist - title.mp3'.\nCommand to grab title will be:"
+msgstr "Bu, seçilen listedeki desteklenen TÜM parçaların üst bilgilerini düzenler. Dokunulmayan etiketler KALDIRILMAZ. Yani diğerlerini silmeden tüm dosyalarınıza etiketlerden birini ekleyebilirsiniz.\n\nDosyayı listeden kaldırmak için üzerine orta tıklayın.\n\nGelişmiş etiketleme için alanlarda sabit metin yerine kabuk komutları kullanabilirsiniz. Bu, başka bir parçayla neredeyse hiç aynı olmayan parça başlıkları için çok yararlıdır.\nBazı örnekler:\n\nDosya adı 'sanatçı - başlık.mp3' ise.\nBaşlığı almak için komut şöyle olur:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:25
+msgid "Album might be the name of the directory:"
+msgstr "Albüm, dizinin adı olabilir:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:28
+msgid "Track-title in an e-book could be named like this:"
+msgstr "Bir e-kitaptaki parça başlığı şöyle adlandırılmış olabilir:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:31
+msgid "To clear a chosen tag, use the builtin command:"
+msgstr "Seçilen bir etiketi temizlemek için yerleşik komutu kullanın:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:34
+msgid "And then the rules:\n- Line must start with exe:\n- Builtin variables are FILENAME, DIRNAME and COUNT\n- Builtin command is CLEAR\n- Never use \"\n- Place a \\ in front of $"
+msgstr "Kurallar da şöyle:\n- Satır exe: ile başlamalıdır\n- Yerleşik değişkenler FILENAME, DIRNAME ve COUNT'tur\n- Yerleşik komut CLEAR'dır\n- Asla \" kullanmayın\n- $ işaretinin önüne \\ koyun"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:106
+msgid "Tag all files in the list in one operation."
+msgstr "Listedeki tüm dosyaları tek işlemde etiketle."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:107
+msgid "Check info."
+msgstr "Bilgiyi denetle."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:246
+msgid "Embed image to ALL files"
+msgstr "Görseli TÜM dosyalara göm"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:307
+msgid "Do you really want to clear the tags for ALL files in the list?\nBe aware that this also removes any embedded albumart."
+msgstr "Listedeki TÜM dosyaların etiketlerini gerçekten temizlemek istiyor musunuz?\nBunun gömülü albüm kapaklarını da kaldıracağını unutmayın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func_id3tagger:314
+msgid "Tagging files..."
+msgstr "Dosyalar etiketleniyor..."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_about:15
+msgid "License"
+msgstr "Lisans"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_about:15
+msgid "Credits"
+msgstr "Katkıda Bulunanlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_about:15
+msgid "Disclaimer"
+msgstr "Sorumluluk Reddi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_ok:7
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_ok:12
+msgid "Online Help"
+msgstr "Çevrimiçi Yardım"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_yesno:22
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/box_yesno:27
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:94
+msgid "File not found in database"
+msgstr "Dosya veritabanında bulunamadı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:96
+msgid "Don't show this message"
+msgstr "Bu iletiyi gösterme"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:104
+msgid "Scan"
+msgstr "Tara"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:126
+msgid "Scanning for local music"
+msgstr "Yerel müzik taranıyor"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:133
+msgid " Playing a youtube stream\n functionality is limited"
+msgstr " Youtube yayını çalınıyor\n işlevler sınırlı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/gui_misc:143
+msgid "Download"
+msgstr "İndir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:101
+msgid "pMusic uses only the binary <b>cdda2wav</b> of the <b>Cdrtools</b> pack - For both playback and ripping audio-CD.\n\nNote!\npMusic will work just fine even if missing all recommended and optional items."
+msgstr "pMusic, hem çalma hem de ses CD'si kopyalama için yalnızca <b>Cdrtools</b> paketindeki <b>cdda2wav</b> ikilisini kullanır.\n\nNot!\nÖnerilen ve isteğe bağlı öğelerin tümü eksik olsa bile pMusic sorunsuz çalışır."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:122
+msgid "Click an item to browse its homepage"
+msgstr "Ana sayfasına göz atmak için bir öğeye tıklayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:166
+msgid "Missing dependency."
+msgstr "Eksik bağımlılık."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:167
+msgid "Visualization requires ffplay to work."
+msgstr "Görselleştirme çalışmak için ffplay gerektirir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:174
+msgid "Requested visualization filter is not supported."
+msgstr "İstenen görselleştirme süzgeci desteklenmiyor."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:175
+msgid "ffmpeg installed on your system may be too old or compiled without this support."
+msgstr "Sisteminizde kurulu ffmpeg çok eski olabilir ya da bu destek olmadan derlenmiş olabilir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:177
+msgid "Requested filter:"
+msgstr "İstenen süzgeç:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:341
+msgid "Connecting to"
+msgstr "Bağlanılıyor:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:539
+msgid "Uninstall"
+msgstr "Kaldır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:546
+msgid "Runs at startup"
+msgstr "Başlangıçta çalışır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:550
+msgid "Run now"
+msgstr "Şimdi çalıştır"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:566
+msgid "Installed plugins"
+msgstr "Kurulu eklentiler"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:572
+msgid "Check new Plugins"
+msgstr "Yeni eklentilere bak"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:647
+msgid "You can not jump in a radio stream."
+msgstr "Radyo yayınında atlama yapamazsınız."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:651
+msgid "Jump in song to time"
+msgstr "Şarkıda zamana atla"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:849
+msgid "Filename is empty!\nBe aware that use of some special chars (like \\\"|) in filename clears value."
+msgstr "Dosya adı boş!\nDosya adında bazı özel karakterlerin (\\\"| gibi) kullanılmasının değeri temizlediğini unutmayın."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:940
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1127
+msgid "native format"
+msgstr "yerel biçim"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:940
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:943
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1127
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1130
+msgid "Supported by most players"
+msgstr "Çoğu oynatıcı tarafından desteklenir"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:940
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:947
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1127
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1134
+msgid "Shoutcast playlist"
+msgstr "Shoutcast çalma listesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:940
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:951
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1127
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1138
+msgid "Plain track list"
+msgstr "Düz parça listesi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:995
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1166
+msgid "m3u format supports to skip path description. It will instead use the same path as the m3u file itself. This is handy when music files are moving to a new location."
+msgstr "m3u biçimi yol açıklamasını atlamayı destekler. Bunun yerine m3u dosyasının kendisiyle aynı yol kullanılır. Bu, müzik dosyaları yeni bir konuma taşınırken kullanışlıdır."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:996
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1167
+msgid "Include path"
+msgstr "Yolu dahil et"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1002
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1173
+msgid "Filetype"
+msgstr "Dosya türü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1110
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1275
+msgid "Target file is not defined"
+msgstr "Hedef dosya belirtilmemiş"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1381
+msgid "D I S C O G R A P H Y"
+msgstr "D İ S K O G R A F İ"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1385
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1632
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:108
+msgid "No internet connection"
+msgstr "İnternet bağlantısı yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1427
+msgid "P L A Y L I S T"
+msgstr "Ç A L M A   L İ S T E S İ"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1439
+msgid "T R A C K S"
+msgstr "P A R Ç A L A R"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1445
+msgid "No match in database"
+msgstr "Veritabanında eşleşme yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1445
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1471
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1483
+msgid "Doubleclick to setup"
+msgstr "Ayarlamak için çift tıklayın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1465
+msgid "R A D I O"
+msgstr "R A D Y O"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1477
+msgid "P O D C A S T"
+msgstr "P O D C A S T"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1489
+msgid "L Y R I C S"
+msgstr "Ş A R K I   S Ö Z L E R İ"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1503
+msgid "Missing index limits search"
+msgstr "Dizin eksikliği aramayı sınırlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1503
+msgid "Much SLOWER"
+msgstr "Çok daha YAVAŞ"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1503
+msgid "No multitag search"
+msgstr "Çoklu etiket araması yok"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1503
+msgid "Max results is 500 pr search"
+msgstr "Arama başına en fazla 500 sonuç"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1503
+msgid "See Setup in Music-sources menu"
+msgstr "Müzik kaynakları menüsündeki Ayarlar'a bakın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1534
+msgid "More than"
+msgstr "Şundan fazla:"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1534
+msgid "hits"
+msgstr "sonuç"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1534
+msgid "Please narrow search"
+msgstr "Lütfen aramayı daraltın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1616
+msgid "is not installed"
+msgstr "kurulu değil"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1648
+msgid "Recent played"
+msgstr "Son çalınanlar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1655
+msgid "History"
+msgstr "Geçmiş"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/func:1662
+msgid "The short answer: You got it! Search for an artist, dig into the discography and doubleclick to play a track. Most likely it will play.\n\t\nIn addition to be an audioplayer and music manager, pMusic is also a tool to build up your own local music collection. This includes music, podcasts, radio programs, lyrics, album art and album playlists.\n\nBrowsing discography gives opportunity to play tracks either from a local file or from Youtube. pMusic also supports searching for music directly from Youtube. When playing such a track, you are offered the option to download it.\n\nIn the Music-Source menu, you will find different ways to access music. One of the sources is the Radio Grabber that records a radio station and splits the music tracks into different files with correct naming. More info there...\n\nJamendo.com is a website for free music, and is available via pMusic. It contains a huge amount of music; freely available for you.\n\nWhen it comes to lyrics, album art and album playlists, these are downloaded while playing a track. pMusic can store them to a given directory. This is set in the preferences.\n\nA local storage is recommended for snapiness. Lyrics and album art will work ok without a local storage, but not Album playlists. pMusic will search through your music collection and put together songs belonging to each album. These album playlists (and their tracks) will be available when searching, and in the track info window.\n\n<b>Disclaimer</b>: Depending on your home country, these features could have legal issues. The pMusic authors have no responsibility for illegal usage of any kind."
+msgstr "Kısa cevap: Başardınız! Bir sanatçı arayın, diskografiye göz atın ve bir parçayı çalmak için çift tıklayın. Büyük olasılıkla çalacaktır.\n\t\nSes oynatıcı ve müzik yöneticisi olmanın yanı sıra pMusic, kendi yerel müzik koleksiyonunuzu oluşturmak için de bir araçtır. Buna müzik, podcast, radyo programları, şarkı sözleri, albüm kapakları ve albüm çalma listeleri dahildir.\n\nDiskografiye göz atmak, parçaları yerel bir dosyadan ya da Youtube'dan çalma olanağı verir. pMusic ayrıca doğrudan Youtube'da müzik aramayı da destekler. Böyle bir parçayı çalarken indirme seçeneği sunulur.\n\nMüzik Kaynağı menüsünde müziğe erişmenin farklı yollarını bulursunuz. Kaynaklardan biri, bir radyo istasyonunu kaydeden ve müzik parçalarını doğru adlandırılmış ayrı dosyalara bölen Radyo Yakalayıcı'dır. Daha fazla bilgi orada...\n\nJamendo.com ücretsiz müzik için bir web sitesidir ve pMusic üzerinden kullanılabilir. Size ücretsiz sunulan çok büyük miktarda müzik içerir.\n\nŞarkı sözleri, albüm kapakları ve albüm çalma listeleri bir parça çalınırken indirilir. pMusic bunları belirtilen bir dizinde saklayabilir. Bu, tercihlerden ayarlanır.\n\nHızlı çalışması için yerel depolama önerilir. Şarkı sözleri ve albüm kapakları yerel depolama olmadan da yeterince iyi çalışır, ancak albüm çalma listeleri çalışmaz. pMusic müzik koleksiyonunuzu tarayıp her albüme ait şarkıları bir araya getirir. Bu albüm çalma listeleri (ve parçaları) aramada ve parça bilgisi penceresinde kullanılabilir olur.\n\n<b>Sorumluluk reddi</b>: Bulunduğunuz ülkeye bağlı olarak bu özelliklerle ilgili yasal sorunlar olabilir. pMusic yazarları, her türlü yasa dışı kullanımdan sorumlu değildir."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:24
+msgid "Backend info"
+msgstr "Arka uç bilgisi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:29
+msgid "Backend commands"
+msgstr "Arka uç komutları"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:90
+msgid "Output of ffmpeg"
+msgstr "ffmpeg çıktısı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:117
+msgid "Output of aplay (alsa)"
+msgstr "aplay (alsa) çıktısı"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_backend_cmd:144
+msgid "Debug log"
+msgstr "Hata ayıklama günlüğü"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:16
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:106
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:109
+msgid "Export most played"
+msgstr "En çok çalınanları dışa aktar"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:28
+msgid "Building exec file (Normalize)"
+msgstr "Çalıştırma dosyası oluşturuluyor (Normalleştir)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:61
+msgid "Building exec file (Copying)"
+msgstr "Çalıştırma dosyası oluşturuluyor (Kopyalama)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:71
+msgid "Copy"
+msgstr "Kopyala"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:116
+msgid "Sort tracks by most played before export"
+msgstr "Dışa aktarmadan önce parçaları en çok çalınana göre sırala"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:125
+msgid "Export path"
+msgstr "Dışa aktarma yolu"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:136
+msgid "How many Gb should be exported"
+msgstr "Kaç Gb dışa aktarılsın"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_export_most_played:144
+msgid "Normalize (Unify volume of all audio tracks)"
+msgstr "Normalleştir (tüm ses parçalarının ses düzeyini eşitle)"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:26
+msgid "Downloading..."
+msgstr "İndiriliyor..."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:129
+msgid "Top-Hits Archive"
+msgstr "En Çok Dinlenenler Arşivi"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:138
+msgid "Build a Top Hits playlist based on your local files. You choose which date(s) the list should reflect.\n\nCombined with the RadioHits Grabber, you got what is hot."
+msgstr "Yerel dosyalarınıza dayalı bir En Çok Dinlenenler çalma listesi oluşturun. Listenin hangi tarih(ler)i yansıtacağını siz seçersiniz.\n\nRadyo Hitleri Yakalayıcı ile birleştirdiğinizde neyin popüler olduğunu görürsünüz."
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:146
+msgid "Output directory"
+msgstr "Çıkış dizini"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:190
+msgid "Add to favorites"
+msgstr "Sık kullanılanlara ekle"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/plugins/pmusic_tophits_archive:221
+msgid "Build Top Hits playlist"
+msgstr "En Çok Dinlenenler çalma listesi oluştur"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/frontends/.NowPlaying:19
+msgid "Leave fullscreen"
+msgstr "Tam ekrandan çık"
+
+#: woof-code/rootfs-packages/pmusic/usr/local/pmusic/frontends/Manager:44
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:22
+msgid "Show track-info window"
+msgstr "Parça bilgisi penceresini göster"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:7
+msgid "CD-Audio player"
+msgstr "CD Ses oynatıcı"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:16
+msgid "Audio mixer"
+msgstr "Ses mikseri"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:57
+msgid "Copy and convert tracks in list"
+msgstr "Listedeki parçaları kopyala ve dönüştür"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:57
+msgid "Rip CD"
+msgstr "CD'yi kopyala"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:58
+msgid "Burn a new disc"
+msgstr "Yeni disk yaz"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:59
+msgid "Copy CD"
+msgstr "CD kopyala"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:65
+msgid "Refresh disc info"
+msgstr "Disk bilgisini yenile"
+
+#: woof-code/rootfs-packages/pmusic_cd/usr/local/pmusic/frontends/.CD:66
+msgid "Read CD"
+msgstr "CD oku"
+

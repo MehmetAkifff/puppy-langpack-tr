@@ -1,0 +1,335 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:24
+msgid "Puppy universal dd"
+msgstr "Puppy evrensel dd"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:34
+msgid "Testing hardware.\nPlease wait, this may take awhile..."
+msgstr "Donanım sınanıyor.\nLütfen bekleyin, bu biraz zaman alabilir..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:40
+msgid "If all is well, click a button to choose source drive/partition/image-file..."
+msgstr "Her şey yolundaysa, kaynak sürücüyü/bölümü/imaj dosyasını seçmek için bir düğmeye tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:68
+msgid "Welcome to Pudd, the Puppy universal dd drive/partition/image-file backup/rescue program!\nThis program will copy any drive, partition, or image-file to another drive, partition\nor file, on the same PC or over a network. You can use Pudd to make copies of floppy\ndisks, to make clones of a drive/partition, or to rescue a failing drive/partition."
+msgstr "Puppy evrensel dd sürücü/bölüm/imaj dosyası yedekleme ve kurtarma programı Pudd'a hoş geldiniz!\nBu program herhangi bir sürücüyü, bölümü veya imaj dosyasını aynı bilgisayardaki ya da ağ üzerindeki\nbaşka bir sürücüye, bölüme veya dosyaya kopyalar. Pudd ile disketlerin kopyalarını çıkarabilir,\nbir sürücünün/bölümün klonunu oluşturabilir ya da bozulmakta olan bir sürücüyü/bölümü kurtarabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:73
+msgid "Okay, the first thing to do is decide on the source:\n 1. If the source is a file, it must be a complete filesystem, such as produced by a \n    previous usage of Pudd to copy a partition or drive  to a file -- such a \"file\" is\n    not like an ordinary text or graphic file, it is an image of a partition or complete\n    drive. An image file can be copied to a partition or drive,  an ordinary file cannot.\n 2. If the source is a drive, for example /dev/sda, the entire drive is copied. However, if\n    source is a partition, example: /dev/sda1, then it only is copied (sda1, sda2, etc. are\n    partitions in drive sda. Some drives do not have individual partitions, ex: /dev/fd0,\n    that is, there is only one filesystem that occupies the entire drive)."
+msgstr "Tamam, yapılacak ilk şey kaynağı belirlemek:\n 1. Kaynak bir dosyaysa, eksiksiz bir dosya sistemi olmalıdır; örneğin Pudd'ın daha önce bir bölümü\n    veya sürücüyü bir dosyaya kopyalamasıyla oluşan dosya gibi. Böyle bir \"dosya\" sıradan bir metin\n    ya da grafik dosyası gibi değildir, bir bölümün veya tüm sürücünün imajıdır. İmaj dosyası\n    bir bölüme ya da sürücüye kopyalanabilir, sıradan bir dosya kopyalanamaz.\n 2. Kaynak bir sürücüyse, örneğin /dev/sda, sürücünün tamamı kopyalanır. Ancak kaynak bir\n    bölümse, örneğin /dev/sda1, yalnızca o kopyalanır (sda1, sda2 vb. sda sürücüsündeki\n    bölümlerdir. Bazı sürücülerde ayrı bölümler yoktur, örneğin /dev/fd0;\n    yani sürücünün tamamını kaplayan tek bir dosya sistemi vardır)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:83
+msgid "These are the partitions that Puppy knows about (Note: mounted partitions not\nshown. A mounted partition should be unmounted before copying from/to it):"
+msgstr "Bunlar Puppy'nin bildiği bölümlerdir (Not: bağlı bölümler\ngösterilmez. Bağlı bir bölümün, kendisinden veya kendisine kopyalamadan önce bağlantısı kesilmelidir):"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:87
+msgid "...if PARTITIONS are missing or incorrect, click the \"Refresh\" button..."
+msgstr "...BÖLÜMLER eksik veya yanlışsa \"Yenile\" düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:93
+#, sh-format
+msgid "ERROR: Puppy experienced a problem trying to unmount partition ${CATERR}"
+msgstr "HATA: Puppy, ${CATERR} bölümünün bağlantısını kesmeye çalışırken bir sorunla karşılaştı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:96
+msgid "Refresh"
+msgstr "Yenile"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:96
+msgid "Choose drive"
+msgstr "Sürücü seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:96
+msgid "Choose partition"
+msgstr "Bölüm seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:96
+msgid "Choose file"
+msgstr "Dosya seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:96
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:236
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:238
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:241
+msgid "HELP"
+msgstr "YARDIM"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:96
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:236
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:238
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:241
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:381
+msgid "EXIT"
+msgstr "ÇIKIŞ"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:142
+#, sh-format
+msgid "${TITLE}: choose source partition"
+msgstr "${TITLE}: kaynak bölümü seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:143
+msgid "Choose the partition to be copied from:"
+msgstr "Kopyalanacak bölümü seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:154
+#, sh-format
+msgid "${TITLE}: choose source drive"
+msgstr "${TITLE}: kaynak sürücüyü seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:155
+msgid "Choose the drive to be copied from:"
+msgstr "Kopyalanacak sürücüyü seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:168
+msgid "WARNING1: be careful what you write that file to. If it is an image of a partition\n          then it should be written to a partition. If an image of a whole drive, then it\n          should be written to a whole drive."
+msgstr "UYARI1: o dosyayı nereye yazdığınıza dikkat edin. Bir bölümün imajıysa\n          bir bölüme yazılmalıdır. Tüm sürücünün imajıysa\n          tüm sürücüye yazılmalıdır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:173
+#, sh-format
+msgid "${TITLE}: choose source file"
+msgstr "${TITLE}: kaynak dosyayı seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:183
+#, sh-format
+msgid "Error uncompressing ${SOURCEPART}. Click button to quit..."
+msgstr "${SOURCEPART} açılırken hata oluştu. Çıkmak için düğmeye tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:187
+#, sh-format
+msgid "${WARNING1}WARNING2: $SOURCEPART file has been uncompressed as $UNCOMPRPATHNAME.\n          Pudd will delete it, but aborting before completion may prevent this."
+msgstr "${WARNING1}UYARI2: $SOURCEPART dosyası $UNCOMPRPATHNAME olarak açıldı.\n          Pudd onu silecek, ancak işlem tamamlanmadan iptal edilirse bu yapılamayabilir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:195
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:314
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:334
+#, sh-format
+msgid "${TITLE}: ERROR"
+msgstr "${TITLE}: HATA"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:195
+msgid "Sorry, this file does not have a filesystem inside it. \nPudd is not intended for copying ordinary files. A file with a filesystem inside it is an\nimage of a drive or partition, and may be copied back to a drive or partition. Try again..."
+msgstr "Üzgünüz, bu dosyanın içinde bir dosya sistemi yok. \nPudd sıradan dosyaları kopyalamak için tasarlanmamıştır. İçinde dosya sistemi bulunan bir dosya,\nbir sürücü veya bölüm imajıdır ve bir sürücüye veya bölüme geri kopyalanabilir. Yeniden deneyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:209
+#, sh-format
+msgid "Ok, you have chosen a source of ${SOURCEPART}"
+msgstr "Tamam, kaynak olarak ${SOURCEPART} seçtiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:211
+msgid "Now to choose the destination. This Pudd program will first try to use the \"dd\"\nprogram in normal mode, but if the source has an error it will abort.\nPudd will then try an alternate mode of dd to ignore read errors, which means\nthat the destination will have errors in it also."
+msgstr "Şimdi hedefi seçin. Pudd programı önce \"dd\" programını\nnormal kipte kullanmayı dener, ancak kaynakta hata varsa işlemi iptal eder.\nArdından Pudd, dd'nin okuma hatalarını yok sayan alternatif kipini dener; bu da\nhedefte de hatalar olacağı anlamına gelir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:216
+msgid "If the destination is a file, it will be compressed with the \"gzip\" program. This\nmeans that the file will be about half the size of the source drive/partition.\nWell, even though the destination file is compressed, you will still need to \nuncompress it if you ever want to mount it by loopback device, and Pudd also will\nuncompress it if it has to be copied to another drive/partition."
+msgstr "Hedef bir dosyaysa \"gzip\" programıyla sıkıştırılır. Bu,\ndosyanın kaynak sürücünün/bölümün yaklaşık yarısı boyutunda olacağı anlamına gelir.\nHedef dosya sıkıştırılmış olsa da, onu döngü aygıtıyla bağlamak isterseniz yine de\nsıkıştırmayı açmanız gerekir; başka bir sürücüye/bölüme kopyalanması gerekirse\nPudd da sıkıştırmayı açar."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:222
+msgid "If the destination is a drive/partition, it must be at least as large as the source\ndrive/partition -- Pudd will display some info about this in the next window."
+msgstr "Hedef bir sürücü/bölümse, kaynak sürücü/bölüm kadar büyük olmalıdır;\nPudd bu konuda sonraki pencerede bazı bilgiler gösterecek."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:225
+msgid "If the destination is a partition, Pudd will offer to grow the filesystem to fill\nthe partition. However, this only applies if the source partition is an ext2,\next3, ext4, or fat12/16/32 (this includes what we call msdos and vfat) filesystem.\n(NOTE: destination f.s. does not matter as will be overwritten)\n(WARNING: fat resize code is immature. Do not use on anything critical!)"
+msgstr "Hedef bir bölümse Pudd, dosya sistemini bölümü dolduracak şekilde büyütmeyi önerir.\nAncak bu yalnızca kaynak bölüm ext2, ext3, ext4 veya fat12/16/32\n(msdos ve vfat dediğimiz sistemler dahil) dosya sistemiyse geçerlidir.\n(NOT: hedefin dosya sistemi önemli değildir, üzerine yazılacaktır)\n(UYARI: fat yeniden boyutlandırma kodu olgunlaşmamıştır. Önemli hiçbir şeyde kullanmayın!)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:231
+msgid "Click on \"Run_fdisk\" button to create/edit/delete partitions..."
+msgstr "Bölümleri oluşturmak/düzenlemek/silmek için \"Fdisk_Çalıştır\" düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:233
+msgid "If no need to run fdisk, click a button to choose destination..."
+msgstr "fdisk çalıştırmaya gerek yoksa hedefi seçmek için bir düğmeye tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:236
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:238
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:241
+msgid "Run_fdisk"
+msgstr "Fdisk_Çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:236
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:238
+msgid "Choose_drive"
+msgstr "Sürücü_Seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:236
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:241
+msgid "Choose_partition"
+msgstr "Bölüm_Seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:236
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:238
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:241
+msgid "Choose_file"
+msgstr "Dosya_Seç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:246
+#, sh-format
+msgid "${TITLE}: choose destination"
+msgstr "${TITLE}: hedefi seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:273
+#, sh-format
+msgid "${TITLE}: run fdisk"
+msgstr "${TITLE}: fdisk çalıştır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:274
+msgid "Choose the drive to be examined by fdisk:"
+msgstr "fdisk ile incelenecek sürücüyü seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:291
+#, sh-format
+msgid "${TITLE}: choose destination partition"
+msgstr "${TITLE}: hedef bölümü seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:292
+msgid "Choose the partition to be copied to:"
+msgstr "Kopyalanacak hedef bölümü seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:303
+#, sh-format
+msgid "${TITLE}: grow filesystem"
+msgstr "${TITLE}: dosya sistemini büyüt"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:303
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:397
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:303
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:397
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:303
+msgid "Do you want to grow the filesystem to fill the partition?\\n(after it is copied to the partition)\\n(ext2, ext3, ext4 and fat12/16/32 (msdos/vfat) filesystems only)"
+msgstr "Dosya sistemi bölümü dolduracak şekilde büyütülsün mü?\\n(bölüme kopyalandıktan sonra)\\n(yalnızca ext2, ext3, ext4 ve fat12/16/32 (msdos/vfat) dosya sistemleri)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:314
+#, sh-format
+msgid "Sorry, the destination partition is too small. The source \n$SOURCEPART is $SOURCESIZE Kbytes but the destination \n$DESTPART is $DESTSIZE Kbytes. Try again..."
+msgstr "Üzgünüz, hedef bölüm çok küçük. Kaynak \n$SOURCEPART $SOURCESIZE KB, ancak hedef \n$DESTPART $DESTSIZE KB. Yeniden deneyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:322
+#, sh-format
+msgid "${TITLE}: choose destination drive"
+msgstr "${TITLE}: hedef sürücüyü seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:322
+msgid "Choose the drive to be copied to:"
+msgstr "Kopyalanacak hedef sürücüyü seçin:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:334
+#, sh-format
+msgid "Sorry, the destination drive is too small. The source \n$SOURCEPART is $SOURCESIZE Kbytes but the destination \n$DESTPART is $DESTSIZE Kbytes. Try again..."
+msgstr "Üzgünüz, hedef sürücü çok küçük. Kaynak \n$SOURCEPART $SOURCESIZE KB, ancak hedef \n$DESTPART $DESTSIZE KB. Yeniden deneyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:342
+msgid "Pudd: new or choose existing (replace) dest. file"
+msgstr "Pudd: yeni hedef dosya oluşturun ya da var olanı seçin (üzerine yazılır)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:352
+#, sh-format
+msgid "Here is what Puppy knows about ${DESTPART} ${DESTCHOICE}:"
+msgstr "Puppy'nin ${DESTPART} ${DESTCHOICE} hakkında bildikleri:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:368
+msgid "Last chance to backout!"
+msgstr "Geri dönmek için son şans!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:369
+#, sh-format
+msgid "You have chosen to copy ${SOURCEPART} to destination ${DESTXTN}"
+msgstr "${SOURCEPART} kaynağını ${DESTXTN} hedefine kopyalamayı seçtiniz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:371
+#, sh-format
+msgid "Here is what Puppy knows about ${SOURCEPART}:"
+msgstr "Puppy'nin ${SOURCEPART} hakkında bildikleri:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:374
+msgid "...for a destination partition, make sure that it is at least as big as the source.\n...for a destination file, make sure that the mounted partition where it will reside\n   has enough free space. A summary of the space in the local mounted partitions:"
+msgstr "...hedef bölüm için, en az kaynak kadar büyük olduğundan emin olun.\n...hedef dosya için, dosyanın bulunacağı bağlı bölümde\n   yeterli boş alan olduğundan emin olun. Yerel bağlı bölümlerdeki alanın özeti:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:379
+msgid "If everything looks ok, click the \"Continue\" button..."
+msgstr "Her şey yolunda görünüyorsa \"Devam\" düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:381
+#, sh-format
+msgid "${TITLE}: final check"
+msgstr "${TITLE}: son denetim"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:381
+msgid "Continue"
+msgstr "Devam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:397
+#, sh-format
+msgid "${TITLE}: optimise compression"
+msgstr "${TITLE}: sıkıştırmayı iyileştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:397
+#, sh-format
+msgid "$SOURCEPART will be copied to $DESTPART.gz, compressed with gzip.\nCompression may be greatly improved if the unused part of $SOURCEPART\nis zeroised. This involves temporarily mounting it on /mnt/tmp,\nwriting zeroes to the unused areas, then unmounting it.\nWould you like to do this size optimisation?"
+msgstr "$SOURCEPART, gzip ile sıkıştırılarak $DESTPART.gz olarak kopyalanacak.\n$SOURCEPART bölümünün kullanılmayan kısmı sıfırlanırsa\nsıkıştırma büyük ölçüde iyileşebilir. Bunun için bölüm geçici olarak /mnt/tmp\naltına bağlanır, kullanılmayan alanlara sıfır yazılır, ardından\nbağlantısı kesilir. Bu boyut iyileştirmesini yapmak ister misiniz?"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:413
+msgid "Now zeroising unused areas of $2 ..."
+msgstr "$2 içindeki kullanılmayan alanlar sıfırlanıyor ..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:432
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:442
+msgid "Now copying $2 to $1, please wait very patiently..."
+msgstr "$2, $1 hedefine kopyalanıyor, lütfen sabırla bekleyin..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:437
+msgid "Read error, starting again, ignoring errors..."
+msgstr "Okuma hatası, hatalar yok sayılarak yeniden başlanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:447
+msgid "Read error, starting again and will ignore errors..."
+msgstr "Okuma hatası, yeniden başlanıyor ve hatalar yok sayılacak..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:456
+msgid "Resizing $4 filesystem to fill $3 Kbyte partition..."
+msgstr "$4 dosya sistemi, $3 KB'lık bölümü dolduracak şekilde yeniden boyutlandırılıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:459
+msgid "First check and fix f.s...."
+msgstr "Önce dosya sistemi denetleniyor ve onarılıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:463
+msgid "Now resizing f.s...."
+msgstr "Şimdi dosya sistemi yeniden boyutlandırılıyor..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:468
+msgid "WARNING: Immature code, do not use for anything critical!"
+msgstr "UYARI: Olgunlaşmamış kod, önemli hiçbir şeyde kullanmayın!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:470
+msgid "         Changes have been backed up in /tmp/fsresizebackup.dat"
+msgstr "         Değişiklikler /tmp/fsresizebackup.dat dosyasına yedeklendi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:472
+msgid "         (see fsresize doc page how to restore f.s.)"
+msgstr "         (dosya sistemini geri yükleme için fsresize belgesine bakın)"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:477
+msgid "...done"
+msgstr "...bitti"
+
+#: woof-code/rootfs-skeleton/usr/sbin/Pudd:480
+msgid "Backup finished. Press ENTER key to exit: "
+msgstr "Yedekleme bitti. Çıkmak için ENTER tuşuna basın: "
+

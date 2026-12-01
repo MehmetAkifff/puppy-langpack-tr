@@ -1,0 +1,317 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:14
+msgid "<b>No searchstring.</b> Please define the textstring you want to search for."
+msgstr "<b>Arama dizgesi yok.</b> Lütfen aramak istediğiniz metni belirtin."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:21
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:22
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:123
+msgid "All files"
+msgstr "Tüm dosyalar"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:25
+msgid "Searching"
+msgstr "Aranıyor:"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:25
+msgid "in"
+msgstr "Konum:"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:25
+msgid "Note! The first search will be much slower than the next"
+msgstr "Not: İlk arama sonrakilerden çok daha yavaş olacaktır"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:34
+msgid "Date can not be earlier than 1/1 1970."
+msgstr "Tarih 1/1/1970 tarihinden önce olamaz."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:252
+msgid "No files found!"
+msgstr "Dosya bulunamadı!"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:290
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:385
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:292
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:149
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:390
+msgid "Search"
+msgstr "Ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:292
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:341
+msgid "MIME"
+msgstr "MIME"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:294
+msgid "Searchpath"
+msgstr "Arama yolu"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:303
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:199
+msgid "Exclude"
+msgstr "Hariç tut"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:312
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:26
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:314
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:209
+msgid "Search also subdirectories"
+msgstr "Alt dizinlerde de ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:319
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:210
+msgid "Search only current filesystem"
+msgstr "Yalnızca geçerli dosya sisteminde ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:324
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:211
+msgid "Match only exact filename"
+msgstr "Yalnızca tam dosya adıyla eşleş"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:329
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:212
+msgid "Case sensitive"
+msgstr "Büyük/küçük harfe duyarlı"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:334
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:213
+msgid "Follow symlinks"
+msgstr "Sembolik bağlantıları izle"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/func:367
+msgid "Info"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:27
+msgid "use as backend. Do not show searchresult"
+msgstr "arka uç olarak kullan. Arama sonucunu gösterme"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:28
+msgid "Do not show 'No Files found' box"
+msgstr "'Dosya bulunamadı' kutusunu gösterme"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:29
+msgid "Do not show 'Searching...' box"
+msgstr "'Aranıyor...' kutusunu gösterme"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:30
+msgid "search quiet. No gui"
+msgstr "sessiz ara. Arayüz yok"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:31
+msgid "Search in a specific directory"
+msgstr "Belirli bir dizinde ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:32
+msgid "Run embedded - gtkdialog code is pointed to stdout"
+msgstr "Gömülü çalıştır, gtkdialog kodu stdout'a yönlendirilir"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:33
+msgid "Run embedded - skip standalone options"
+msgstr "Gömülü çalıştır, bağımsız seçenekleri atla"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:34
+msgid "Search for only groups of files:"
+msgstr "Yalnızca belirli dosya gruplarını ara:"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:35
+msgid "Apps"
+msgstr "Uygulamalar"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:36
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:324
+msgid "Documents"
+msgstr "Belgeler"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:37
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:325
+msgid "Pictures"
+msgstr "Resimler"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:38
+msgid "Music"
+msgstr "Müzik"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:39
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:327
+msgid "Videos"
+msgstr "Videolar"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:40
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:328
+msgid "Compressed files"
+msgstr "Sıkıştırılmış dosyalar"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:41
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:329
+msgid "Code files"
+msgstr "Kod dosyaları"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:42
+msgid "install config files and exit"
+msgstr "yapılandırma dosyalarını kur ve çık"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:43
+msgid "show this help message"
+msgstr "bu yardım iletisini göster"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:44
+msgid "show preferences gui at startup"
+msgstr "başlangıçta tercihler arayüzünü göster"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:45
+msgid "Define default search text"
+msgstr "Varsayılan arama metnini belirle"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:46
+msgid "show pFilesearch version"
+msgstr "pFilesearch sürümünü göster"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:162
+msgid "Search text in file is MUCH slower than Search filename.\n\nRegular expressions works only when searching for filenames (not for text in file).\n\nIf having problems with local chars, use ? instead of char."
+msgstr "Dosya içinde metin aramak, dosya adı aramaktan ÇOK daha yavaştır.\n\nDüzenli ifadeler yalnızca dosya adı ararken çalışır (dosya içindeki metinde çalışmaz).\n\nYerel karakterlerde sorun yaşıyorsanız, karakter yerine ? kullanın."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:168
+msgid "Search Apps"
+msgstr "Uygulama Ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:173
+msgid "Search filename"
+msgstr "Dosya adı ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:178
+msgid "Search text in file (slow)"
+msgstr "Dosya içinde metin ara (yavaş)"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:182
+msgid "If wanted, there can be several searchpaths.\n\nSeparate paths with <b>[OR]</b>: '/mnt/ [OR] /root/'.\n'./' is used to specify current path."
+msgstr "İsterseniz birden fazla arama yolu belirtebilirsiniz.\n\nYolları <b>[OR]</b> ile ayırın: '/mnt/ [OR] /root/'.\n'./' geçerli yolu belirtmek için kullanılır."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:186
+msgid "Search in"
+msgstr "Şurada ara"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:198
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/box_ok:22
+msgid "Define a directory, and it will NOT be in the searchpath. Setting works recursively."
+msgstr "Bir dizin belirtin, arama yoluna DAHİL EDİLMEYECEKTİR. Ayar alt dizinlere de uygulanır."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:215
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:290
+msgid "Match"
+msgstr "Eşleşme"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:216
+msgid "format: MM/DD/YYYY. \n<b>atime</b> - last day file was accessed.\n<b>ctime</b> - last day inode was changed \n(The attributes or status of the file was changed - date, permissions...).\n<b>mtime</b> - last day file was modified\n(The actual content of the file was modified)."
+msgstr "biçim: AA/GG/YYYY. \n<b>atime</b> - dosyaya erişilen son gün.\n<b>ctime</b> - inode'un değiştiği son gün \n(Dosyanın öznitelikleri veya durumu değişti: tarih, izinler...).\n<b>mtime</b> - dosyanın değiştirildiği son gün\n(Dosyanın asıl içeriği değiştirildi)."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:223
+msgid "Date"
+msgstr "Tarih"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:245
+msgid "from"
+msgstr "başlangıç"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:252
+msgid "to"
+msgstr "bitiş"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:265
+msgid "Size"
+msgstr "Boyut"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:268
+msgid "<b>1k</b> = 1 kilobyte (small k).\n<b>1M</b> = 1 megabyte (big M).\n<b>1G</b> = 1 gigabyte (big G)."
+msgstr "<b>1k</b> = 1 kilobayt (küçük k).\n<b>1M</b> = 1 megabayt (büyük M).\n<b>1G</b> = 1 gigabayt (büyük G)."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:271
+msgid "Greater than"
+msgstr "Şundan büyük"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:277
+msgid "Less than"
+msgstr "Şundan küçük"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:294
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:304
+msgid "Symlink"
+msgstr "Sembolik bağlantı"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:314
+msgid "Directory"
+msgstr "Dizin"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:326
+msgid "Soundfiles"
+msgstr "Ses dosyaları"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:332
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:368
+msgid "User"
+msgstr "Kullanıcı"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:336
+msgid "Name or ID"
+msgstr "Ad veya ID"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:347
+msgid "Mode"
+msgstr "Kip"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:352
+msgid "Read"
+msgstr "Okuma"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:358
+msgid "Write"
+msgstr "Yazma"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:365
+msgid "exec"
+msgstr "çalıştırma"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:369
+msgid "Group"
+msgstr "Grup"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/pfilesearch:370
+msgid "Other"
+msgstr "Diğer"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/box_ok:5
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/box_ok:8
+msgid "To define an exact search, you can use the terms:\n\n<b>[OR]</b> Filename/content must contain either 'this [OR] that'. This will give more results.\n\n<b>[AND]</b> Filename/content must contain both 'this [AND] that'. This will give less results.\n\n<b>*</b> Means anything. 'pup*back' finds both 'PuppyBackup' and 'Puppies are back'.\n\n<b>?</b> Means any char. 'pup??back' finds only 'PuppyBackup'. '??' represent only two chars."
+msgstr "Tam bir arama tanımlamak için şu terimleri kullanabilirsiniz:\n\n<b>[OR]</b> Dosya adı/içeriği 'şu [OR] bu' ifadelerinden birini içermelidir. Daha fazla sonuç verir.\n\n<b>[AND]</b> Dosya adı/içeriği 'şu [AND] bu' ifadelerinin ikisini de içermelidir. Daha az sonuç verir.\n\n<b>*</b> Herhangi bir şey demektir. 'pup*back', hem 'PuppyBackup' hem de 'Puppies are back' ifadesini bulur.\n\n<b>?</b> Herhangi bir karakter demektir. 'pup??back' yalnızca 'PuppyBackup' ifadesini bulur. '??' yalnızca iki karakteri temsil eder."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/box_ok:18
+msgid "If wanted, there can be several searchpaths.\nSeparate paths with <b>[OR]</b>: '/mnt/ [OR] /root/'.\nYou can use './' to specify current path."
+msgstr "İsterseniz birden fazla arama yolu belirtebilirsiniz.\nYolları <b>[OR]</b> ile ayırın: '/mnt/ [OR] /root/'.\nGeçerli yolu belirtmek için './' kullanabilirsiniz."
+
+#: woof-code/rootfs-packages/pfilesearch/usr/local/pfilesearch/box_ok:38
+msgid "Ok"
+msgstr "Tamam"
+

@@ -1,0 +1,161 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:37
+msgid "Please wait, processing package database files..."
+msgstr "Lütfen bekleyin, paket veritabanı dosyaları işleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:83
+msgid "no description available"
+msgstr "açıklama yok"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:91
+msgid "SIZE:"
+msgstr "BOYUT:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:91
+msgid "The amount of free space that you have for installation is"
+msgstr "Kurulum için sahip olduğunuz boş alan miktarı"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:96
+msgid "A general rule-of-thumb is that the free space should be at least the original-package-size plus installed-package-size plus 10MB to allow for sufficient working space during and after installation. It does not look to good, so you had better click the 'Cancel' button"
+msgstr "Genel bir kural olarak boş alan, en az özgün paket boyutu artı kurulu paket boyutu artı 10MB olmalıdır; böylece kurulum sırasında ve sonrasında yeterli çalışma alanı kalır. Durum pek iyi görünmüyor, bu yüzden 'İptal' düğmesine tıklamanız iyi olur"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:96
+msgid "note, if you are running Puppy in a mode that has a 'pupsave' file, then the Utility menu has an entry 'Resize personal storage file' that should solve the problem."
+msgstr "not, Puppy'yi 'pupsave' dosyası olan bir kipte çalıştırıyorsanız, Yardımcı Programlar menüsündeki 'Kişisel depolama dosyasını yeniden boyutlandır' girdisi sorunu çözecektir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:98
+msgid "...free space looks ok, so click 'Install' button:"
+msgstr "...boş alan yeterli görünüyor, o halde 'Kur' düğmesine tıklayın:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:101
+msgid "Unfortunately the provider of the package database has not supplied the size of this package when installed. If you are able to see the size of the compressed package, multiple that by 3 to get the approximate installed size. The free available space, which is"
+msgstr "Ne yazık ki paket veritabanı sağlayıcısı, bu paketin kurulu hâlindeki boyutunu belirtmemiş. Sıkıştırılmış paketin boyutunu görebiliyorsanız, kurulu boyutu yaklaşık olarak bulmak için bunu 3 ile çarpın. Kullanılabilir boş alan şu anda"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:101
+msgid "should be at least 4 times greater."
+msgstr "kurulu boyutun en az 4 katı olmalıdır."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:107
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:123
+msgid "It seems that all dependencies are already installed. Sometimes though, the dependency information in the database is incomplete, however a check for presence of needed shared libraries will be done after installation."
+msgstr "Görünüşe göre tüm bağımlılıklar zaten kurulu. Yine de veritabanındaki bağımlılık bilgisi bazen eksik olabilir; ancak kurulumdan sonra gerekli paylaşımlı kitaplıkların varlığı denetlenecektir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:138
+msgid "Package Manager: preinstall"
+msgstr "Paket Yöneticisi: kurulum öncesi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:141
+msgid "PKG to install:"
+msgstr "Kurulacak paket:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:142
+msgid "Description: "
+msgstr "Açıklama: "
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:146
+msgid "More info.. such as what it is for and the dependencies..."
+msgstr "Ne işe yaradığı ve bağımlılıkları gibi daha fazla bilgi..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:158
+msgid "Install"
+msgstr "Kur"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:164
+msgid "Download-only"
+msgstr "Yalnızca indir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:208
+msgid "PPM: examine dependencies"
+msgstr "PPM: bağımlılıkları incele"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:208
+msgid "There seem to be no missing dependencies."
+msgstr "Eksik bağımlılık yok gibi görünüyor."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:210
+msgid "Note: if the previous window indicated that there are missing dependencies, they were not found. Sometimes, a package database lists a dependency that does not actually exist anymore and is not required."
+msgstr "Not: önceki pencere eksik bağımlılık olduğunu belirtiyorduysa, bunlar bulunamadı. Paket veritabanı bazen artık var olmayan ve gerekli olmayan bir bağımlılığı listeleyebilir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:223
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:223
+msgid "WARNING: devx not installed"
+msgstr "UYARI: devx kurulu değil"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:223
+msgid "Package:"
+msgstr "Paket:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:224
+msgid "This package has dependencies that are in the 'devx' SFS file, which is Puppy's C/C++/Vala/Genie/BaCon mega-package, a complete compiling environment."
+msgstr "Bu paketin bazı bağımlılıkları 'devx' SFS dosyasındadır. Bu dosya, Puppy'nin C/C++/Vala/Genie/BaCon mega paketidir ve eksiksiz bir derleme ortamı sunar."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:226
+msgid "The devx file is named:"
+msgstr "devx dosyasının adı:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:228
+msgid "Please cancel installation, close the Puppy Package Manager, then click the \\Zbinstall\\ZB icon on the desktop and install the devx SFS file first."
+msgstr "Lütfen kurulumu iptal edin, Puppy Paket Yöneticisi'ni kapatın, ardından masaüstündeki \\Zbkur\\ZB simgesine tıklayıp önce devx SFS dosyasını kurun."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:258
+msgid "SORRY! Too many dependencies, list truncated. Suggest click Cancel button and install some deps first."
+msgstr "ÜZGÜNÜZ! Çok fazla bağımlılık var, liste kısaltıldı. 'İptal' düğmesine tıklayıp önce bazı bağımlılıkları kurmanızı öneririz."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:273
+msgid "If that looks OK, click the 'Install' button..."
+msgstr "Bu uygun görünüyorsa 'Kur' düğmesine tıklayın..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:277
+msgid "Not too good! recommend that you make more space before installing -- see 'Resize personal storage file' in the 'Utility' menu."
+msgstr "Pek iyi değil! Kurmadan önce daha fazla alan açmanızı öneririz, 'Yardımcı Programlar' menüsündeki 'Kişisel depolama dosyasını yeniden boyutlandır' girdisine bakın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:279
+msgid "Puppy Package Manager: dependencies"
+msgstr "Puppy Paket Yöneticisi: bağımlılıklar"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:297
+msgid "View hierarchy of dependencies"
+msgstr "Bağımlılıkların hiyerarşisini görüntüle"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:304
+msgid "Sometimes Puppy's automatic dependency checking comes up with a list that may include packages that don't really need to be installed, if you spot one that does not need to be installed, then un-tick it."
+msgstr "Puppy'nin otomatik bağımlılık denetimi bazen gerçekte kurulması gerekmeyen paketleri de içeren bir liste çıkarabilir. Kurulması gerekmediğini düşündüğünüz bir paket görürseniz işaretini kaldırın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:307
+msgid "If all of the above packages are selected, the total installed size will be"
+msgstr "Yukarıdaki paketlerin tümü seçilirse toplam kurulu boyut şu olacaktır:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:307
+msgid "Free space:"
+msgstr "Boş alan:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:314
+msgid "DOWNLOAD ONLY"
+msgstr "YALNIZCA İNDİR"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:319
+msgid "INSTALL selected pkgs"
+msgstr "Seçili paketleri KUR"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:414
+msgid "Please wait, updating help page and menu..."
+msgstr "Lütfen bekleyin, yardım sayfası ve menü güncelleniyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/installpreview.sh:415
+msgid "Please wait, updating help page..."
+msgstr "Lütfen bekleyin, yardım sayfası güncelleniyor..."
+

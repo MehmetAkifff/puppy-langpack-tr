@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:44
+msgid "Frugalpup - Install/manage installs"
+msgstr "Frugalpup - Kurulumları kur/yönet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:45
+msgid "Recommended option"
+msgstr "Önerilen seçenek"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:50
+msgid "BootFlash"
+msgstr "BootFlash"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:51
+msgid "Quickly create a bootable usb flash drive"
+msgstr "Önyüklenebilir bir USB bellek hızlıca oluşturun"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:56
+msgid "Installer"
+msgstr "Kurucu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:57
+msgid "Currently doesn't support UEFI"
+msgstr "Şu anda UEFI'yi desteklemiyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:63
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:64
+msgid "Burn ISO to CD/DVD"
+msgstr "ISO'yu CD/DVD'ye yaz"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:73
+msgid "Install to some other media"
+msgstr "Başka bir ortama kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:74
+msgid "To install Puppy to a removable media, such as a USB drive, <b>please insert it right now</b>, before proceeding."
+msgstr "Puppy'yi USB sürücü gibi çıkarılabilir bir ortama kurmak için devam etmeden önce <b>lütfen onu hemen şimdi takın</b>."
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:90
+msgid "Synaptic Package Manager"
+msgstr "Synaptic Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:91
+msgid "Install (and uninstall) packages from online repositories."
+msgstr "Paketleri çevrimiçi depolardan kurun (ve kaldırın)."
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:95
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:96
+msgid "Install (and uninstall) packages from online repositories. Puppy packages are known as .PET packages."
+msgstr "Paketleri çevrimiçi depolardan kurun (ve kaldırın). Puppy paketleri .PET paketleri olarak bilinir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:100
+msgid "Choose an SFS file from the official repo"
+msgstr "Resmî depodan bir SFS dosyası seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:101
+msgid "SFS files are application combo-packs, very easy to install and uninstall."
+msgstr "SFS dosyaları uygulama paketleridir, kurması ve kaldırması çok kolaydır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:105
+msgid "Load and unload SFS packages"
+msgstr "SFS paketlerini yükle ve kaldır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:106
+msgid "Load and unload SFS packages with SFS-load"
+msgstr "SFS-load ile SFS paketlerini yükleyin ve kaldırın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:110
+msgid "Install applications in the current Puppy"
+msgstr "Uygulamaları mevcut Puppy'ye kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:111
+msgid "These are the available options to install applications..."
+msgstr "Uygulama kurmak için kullanılabilir seçenekler şunlardır..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:125
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:145
+msgid "Install"
+msgstr "Kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:127
+msgid "Install Puppy"
+msgstr "Puppy'yi Kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:127
+msgid "Install applications"
+msgstr "Uygulamaları kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:138
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:158
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/dotpup:152
+msgid "Installation introduction webpage"
+msgstr "Kurulum tanıtım web sayfası"
+

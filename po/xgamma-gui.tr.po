@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:22
+msgid "Monitor Gamma calibration"
+msgstr "Monitör Gamma ayarı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:23
+msgid "Set value for each colour, or adjust equally if only want to adjust brightness of screen."
+msgstr "Her renk için bir değer belirleyin ya da yalnızca ekran parlaklığını ayarlamak istiyorsanız hepsini eşit ayarlayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:24
+msgid "The spinboxes are adjustable in the range -100 to +100, where -100 is darkest, 0 is default, and +100 is brightest."
+msgstr "Döndürme kutuları -100 ile +100 arasında ayarlanabilir; -100 en koyu, 0 varsayılan, +100 en parlak değerdir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:27
+msgid "xgamma not found."
+msgstr "xgamma bulunamadı."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:53
+msgid "Red"
+msgstr "Kırmızı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:54
+msgid "Green"
+msgstr "Yeşil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:55
+msgid "Blue"
+msgstr "Mavi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:60
+msgid "Apply"
+msgstr "Uygula"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:60
+msgid "Exit"
+msgstr "Çıkış"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xgamma-gui:105
+msgid "Save current configuration?"
+msgstr "Geçerli yapılandırma kaydedilsin mi?"
+

@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:18
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:18
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:23
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:84
+msgid "PupZip: ERROR"
+msgstr "PupZip: HATA"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:23
+msgid "No archive GUI program found.\nPlease install XArchive."
+msgstr "Arşiv arayüz programı bulunamadı.\nLütfen XArchive'i kurun."
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:60
+msgid "Is this a Slackware or Arch package, that you want to install?"
+msgstr "Kurmak istediğiniz bu bir Slackware veya Arch paketi mi?"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:61
+msgid "If you answer Yes, the Package Manager application will run..."
+msgstr "Evet yanıtını verirseniz Paket Yöneticisi uygulaması çalışacak..."
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:62
+#, sh-printf-format
+msgid "If you answer No, the %s application will run..."
+msgstr "Hayır yanıtını verirseniz %s uygulaması çalışacak..."
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:88
+msgid "Do you want to decompress"
+msgstr "Şunu açmak (sıkıştırmasını kaldırmak) istiyor musunuz"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:89
+msgid "it will decompress in current location\n and the original file may be deleted"
+msgstr "geçerli konumda açılacak\n ve özgün dosya silinebilir"
+
+#: woof-code/rootfs-skeleton/usr/local/bin/pupzip:93
+msgid "Uncompressing, please wait..."
+msgstr "Açılıyor, lütfen bekleyin..."
+

@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/file_chooser:34
+msgid "Select"
+msgstr "Seç"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/file_chooser:36
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_yesno:67
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/file_chooser:39
+msgid "Select file"
+msgstr "Dosya seç"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/file_chooser:50
+msgid "Select directory"
+msgstr "Dizin seç"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_help:25
+msgid "Puppy Help"
+msgstr "Puppy Yardım"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_help:40
+msgid "Further reading"
+msgstr "Daha fazla okuma"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_help:51
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_ok:51
+msgid "Info"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_help:68
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_ok:30
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_ok:46
+msgid "Complete"
+msgstr "Tamamlandı"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_ok:56
+msgid "Error"
+msgstr "Hata"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_ok:61
+msgid "Warning"
+msgstr "Uyarı"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_ok:66
+msgid "NB!"
+msgstr "NB!"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_yesno:42
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_yesno:43
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/lib/gtkdialog/box_yesno:66
+msgid "OK"
+msgstr "Tamam"
+

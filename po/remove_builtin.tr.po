@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:16
+msgid "Yes"
+msgstr "Evet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:17
+msgid "No"
+msgstr "Hayır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:19
+msgid "Simple utility to 'delete' packages that are builtin\\nto the read-only .sfs file (Squashfs filesystem)"
+msgstr "'Sadece okunabilir' .sfs dosyasına (Squashfs dosya sistemi) gömülü\\npaketleri 'silmek' için basit bir yardımcı program"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:166
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:198
+msgid "Remove builtin packages"
+msgstr "Gömülü paketleri kaldır"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:166
+msgid "In all modes of running Puppy, other than a full hard-drive installation,\\n\nall of the Puppy files are in a compressed read-only file named 'puppy.sfs'\\n\nor 'wary_500.sfs' (or some similar name). So you can't actually delete these\\n\nfiles. However, if you want to remaster the live-CD to create your own custom\\n\nPuppy (see Setup menu), you can use this little program to 'pretend' to delete\\n\nthem -- and they will really be gone in the remastered CD. So, for example if\\n\nyou remove SeaMonkey, it will be gone in the remastered CD thus reducing the\\n\nsize of the .iso live-CD file.\\n\\n\nTechnical note: the lists of builtin files is at /root/.packages/builtin_files,\\n\nthe list of builtin pkgs is in /root/.packages/woof-installed-packages."
+msgstr "Tam sabit disk kurulumu dışındaki tüm Puppy çalıştırma kiplerinde, Puppy'nin tüm dosyaları\\n\n'puppy.sfs' ya da 'wary_500.sfs' (veya benzeri bir ad) adlı sıkıştırılmış, salt okunur\\n\nbir dosyadadır. Bu nedenle bu dosyaları gerçekten silemezsiniz. Ancak kendi özel\\n\nPuppy'nizi oluşturmak için canlı CD'yi yeniden oluşturmak (Kurulum menüsüne bakın)\\n\nistiyorsanız, bu küçük programla bu dosyaları silmiş gibi 'yapabilirsiniz'\\n\nve yeniden oluşturulan CD'de gerçekten yok olurlar. Örneğin SeaMonkey'i kaldırırsanız,\\n\nyeniden oluşturulan CD'de bulunmaz ve böylece .iso canlı CD dosyasının\\n\nboyutu küçülür.\\n\\n\nTeknik not: gömülü dosyaların listesi /root/.packages/builtin_files içindedir,\\n\ngömülü paketlerin listesi ise /root/.packages/woof-installed-packages içindedir."
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:176
+msgid "Select packages to remove (be careful):"
+msgstr "Kaldırılacak paketleri seçin (dikkatli olun):"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:198
+msgid "Confirm that you want to delete"
+msgstr "Silmek istediğinizi onaylayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:198
+msgid "Description of package:"
+msgstr "Paketin açıklaması:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:200
+msgid "For information only, these are dependencies of"
+msgstr "Yalnızca bilgi için, bunlar şunun bağımlılıklarıdır:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:203
+#, sh-format
+msgid "Warning, removing '${i}' _may_ break the following packages:"
+msgstr "Uyarı, '${i}' paketini kaldırmak şu paketleri _bozabilir_:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/remove_builtin:206
+msgid "Continue?"
+msgstr "Devam edilsin mi?"
+

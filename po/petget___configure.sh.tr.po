@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:59
+msgid "Skip package size check when more than 4GB of storage is available"
+msgstr "4GB'tan fazla depolama alanı varken paket boyutu denetimini atla"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:71
+msgid "Install to savefile instead of directly (only useful if low RAM - NOT recommended)"
+msgstr "Doğrudan kurmak yerine kayıt dosyasına kur (yalnızca RAM azsa yararlıdır, ÖNERİLMEZ)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:93
+msgid "Databases Update"
+msgstr "Veritabanı Güncellemesi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:96
+msgid "Package Manager"
+msgstr "Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:97
+msgid "* Some repositories are 'fixed' and do not need to be updated. An example of this is the Slackware official. An example that does change is the Slackware 'slacky' repo which has extra packages for Slackware. Anyway, to be on the safe side, clicking the Update button will update all database files."
+msgstr "* Bazı depolar 'sabit' olduğundan güncellenmeleri gerekmez. Resmî Slackware deposu buna bir örnektir. Değişen bir örnek ise Slackware için ek paketler içeren Slackware 'slacky' deposudur. Her halükârda güvenli tarafta olmak için Güncelle düğmesine tıklamak tüm veritabanı dosyalarını güncelleyecektir."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:98
+msgid "* <b>Technical note:</b> if you would like to see the package databases, they are at"
+msgstr "* <b>Teknik not:</b> paket veritabanlarını görmek isterseniz şurada bulunurlar:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:98
+msgid "These are in a standardised format, regardless of which distribution they were obtained from. This format is considerably smaller than that of the original distro."
+msgstr "Bunlar, hangi dağıtımdan alınmış olurlarsa olsunlar standartlaştırılmış bir biçimdedir. Bu biçim, özgün dağıtımın biçiminden belirgin ölçüde daha küçüktür."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:108
+msgid "Package Manager - Configure"
+msgstr "Paket Yöneticisi - Yapılandırma"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:110
+msgid "Choose repositories"
+msgstr "Depoları seçin"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:110
+msgid "Update database"
+msgstr "Veritabanını güncelle"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:110
+msgid "Options"
+msgstr "Seçenekler"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:114
+msgid "Choose what repositories you would like to have appear in the main GUI window."
+msgstr "Ana arayüz penceresinde görünmesini istediğiniz depoları seçin."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:115
+msgid "Adding a new repository currently requires manual editing of some text files. Click this button for further information:"
+msgstr "Yeni bir depo eklemek şu anda bazı metin dosyalarının elle düzenlenmesini gerektirir. Daha fazla bilgi için bu düğmeye tıklayın:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:117
+msgid "Add new repo"
+msgstr "Yeni depo ekle"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:134
+msgid "Puppy has a database file for each package repository. This downloads the latest information on what packages are in the repository"
+msgstr "Puppy'nin her paket deposu için bir veritabanı dosyası vardır. Bu işlem, depoda hangi paketlerin bulunduğuna dair en son bilgileri indirir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:137
+msgid "Update now"
+msgstr "Şimdi güncelle"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:145
+msgid "<b>Warning:</b> The database information for some repositories is quite large, several MB for Ubuntu/Debian. If you are on dialup, be prepared for this."
+msgstr "<b>Uyarı:</b> Bazı depoların veritabanı bilgileri oldukça büyüktür, Ubuntu/Debian için birkaç MB. Çevirmeli bağlantı kullanıyorsanız buna hazırlıklı olun."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:148
+msgid "More info"
+msgstr "Daha fazla bilgi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:157
+msgid "Show info with configuration changes as startup"
+msgstr "Yapılandırma değişikliklerine ilişkin bilgileri başlangıçta göster"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:163
+msgid "Do not show the terminal with PPM actions"
+msgstr "PPM eylemleri sırasında terminali gösterme"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:169
+msgid "Always redownload packages when they preexist"
+msgstr "Paketler zaten varsa her zaman yeniden indir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:174
+msgid "Do not delete downloaded packages after installation"
+msgstr "İndirilen paketleri kurulumdan sonra silme"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:179
+msgid "Skip scanning extracted files for missing depenencies (faster)"
+msgstr "Çıkarılan dosyalarda eksik bağımlılık taramasını atla (daha hızlı)"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:184
+msgid "Save PKGs in:"
+msgstr "PKG'leri şuraya kaydet:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:185
+msgid "To change, type a path to a folder or use the button to select a folder. Delete the present path to default back to /root"
+msgstr "Değiştirmek için bir klasör yolu yazın ya da klasör seçmek için düğmeyi kullanın. Varsayılana (/root) dönmek için mevcut yolu silin"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:200
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/configure.sh:205
+msgid "Ok"
+msgstr "Tamam"
+

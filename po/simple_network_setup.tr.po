@@ -1,0 +1,513 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/rc.snsnetwork:123
+#, sh-format
+msgid "Network interface '$INTERFACE' has been disabled"
+msgstr "'$INTERFACE' ağ arayüzü devre dışı bırakıldı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/rc.snsnetwork:391
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/rc.snsnetwork:452
+#, sh-format
+msgid "Network interface '${INTERFACE}' has been activated"
+msgstr "'${INTERFACE}' ağ arayüzü etkinleştirildi"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/rc.snsnetwork:472
+msgid "Attempting to reconnect to a network..."
+msgstr "Bir ağa yeniden bağlanmaya çalışılıyor..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:99
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:340
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:816
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1132
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1200
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1285
+msgid "Simple Network Setup"
+msgstr "Basit Ağ Kurulumu"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:99
+msgid "Simple Network Setup cannot start now because it is already active."
+msgstr "Basit Ağ Kurulumu şu anda başlatılamıyor, çünkü zaten etkin."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:99
+msgid "Please use the active SNS session or\\nterminate it and start SNS again."
+msgstr "Lütfen etkin SNS oturumunu kullanın veya\\nonu sonlandırıp SNS'yi yeniden başlatın."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:124
+msgid "No description available"
+msgstr "Açıklama yok"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:128
+#, sh-format
+msgid "MS Windows driver '$WINDRVR'"
+msgstr "MS Windows sürücüsü '$WINDRVR'"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:149
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:275
+msgid "Wireless"
+msgstr "Kablosuz"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:152
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:278
+msgid "Wired"
+msgstr "Kablolu"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:176
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:248
+msgid "Interface"
+msgstr "Arayüz"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:178
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:249
+msgid "Type"
+msgstr "Tür"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:180
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:250
+msgid "Driver"
+msgstr "Sürücü"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:182
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:251
+msgid "Bus"
+msgstr "Veri yolu"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:184
+msgid "Description"
+msgstr "Açıklama"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:202
+#, sh-format
+msgid "Current Internet connections are on interfaces ${MSGWIF}"
+msgstr "Şu anki İnternet bağlantıları şu arayüzlerde: ${MSGWIF}"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:208
+#, sh-format
+msgid "Current Internet connection is on interface ${MSGWIF} network ${MSGWSSID}"
+msgstr "Şu anki İnternet bağlantısı ${MSGWIF} arayüzünde, ${MSGWSSID} ağında"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:210
+#, sh-format
+msgid "Current Internet connection is on interface ${MSGWIF}"
+msgstr "Şu anki İnternet bağlantısı ${MSGWIF} arayüzünde"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:215
+msgid "Currently no SNS-controlled Internet connection"
+msgstr "Şu anda SNS tarafından denetlenen bir İnternet bağlantısı yok"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:221
+msgid "<b>Note:</b> The current connection(s) was/were started by another network tool and will be disconnected if an interface button is clicked."
+msgstr "<b>Not:</b> Şu anki bağlantı(lar) başka bir ağ aracı tarafından başlatıldı ve bir arayüz düğmesine tıklanırsa bağlantısı kesilecektir."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:223
+msgid "These network interfaces have been identified on your computer. Click a button to configure the interface for use."
+msgstr "Bu ağ arayüzleri bilgisayarınızda tanımlandı. Arayüzü kullanım için yapılandırmak üzere bir düğmeye tıklayın."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:227
+msgid "These network interfaces have been identified on your computer. Click a button to configure the interface for use, or click 'Windows' button if you want to install and use a MS Windows driver."
+msgstr "Bu ağ arayüzleri bilgisayarınızda tanımlandı. Arayüzü kullanım için yapılandırmak üzere bir düğmeye tıklayın veya bir MS Windows sürücüsü kurup kullanmak istiyorsanız 'Windows' düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:231
+msgid "No network interfaces have been identified on your computer."
+msgstr "Bilgisayarınızda hiçbir ağ arayüzü tanımlanmadı."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:239
+msgid "Please wait..."
+msgstr "Lütfen bekleyin..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:252
+msgid "Hardware"
+msgstr "Donanım"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:255
+msgid "Network"
+msgstr "Ağ"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:256
+msgid "Security"
+msgstr "Güvenlik"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:313
+msgid "Disconnect Now"
+msgstr "Bağlantıyı Şimdi Kes"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:315
+msgid "Connect Now"
+msgstr "Şimdi Bağlan"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:320
+msgid "<b>Note:</b> The current connection was started by another network tool.  To control it with SNS, disconnect now, then re-connect or choose an interface."
+msgstr "<b>Not:</b> Şu anki bağlantı başka bir ağ aracı tarafından başlatıldı. Bunu SNS ile denetlemek için bağlantıyı şimdi kesin, ardından yeniden bağlanın veya bir arayüz seçin."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:323
+msgid "<b>Note:</b> Active interface hardware address is spoofed."
+msgstr "<b>Not:</b> Etkin arayüzün donanım adresi taklit ediliyor."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:324
+msgid "Connection profiles have previously been created by SNS."
+msgstr "Bağlantı profilleri daha önce SNS tarafından oluşturulmuş."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:324
+msgid "The <b>Connect</b> button will try to establish an internet connection by any of the available profiles."
+msgstr "<b>Bağlan</b> düğmesi, mevcut profillerden herhangi biriyle bir İnternet bağlantısı kurmaya çalışacaktır."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:326
+msgid "Delete:"
+msgstr "Sil:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:335
+msgid "<b>No profiles</b>"
+msgstr "<b>Profil yok</b>"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:335
+msgid "Set up an interface first, and when connected, a profile will be built for next run."
+msgstr "Önce bir arayüz ayarlayın; bağlandığınızda, bir sonraki çalıştırma için bir profil oluşturulacaktır."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:347
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:348
+msgid "Profiles"
+msgstr "Profiller"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:347
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:352
+msgid "Interfaces"
+msgstr "Arayüzler"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:361
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:807
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:366
+msgid "Network Information"
+msgstr "Ağ Bilgisi"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:374
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1156
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1304
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:402
+msgid "SNS: Install MS Windows driver"
+msgstr "SNS: MS Windows sürücüsünü kur"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:403
+msgid "Select the '.inf' file of the required MS Windows driver. If on a CD, you will have to mount it, then navigate to where the '.inf' file is. Note, choose a Windows XP driver if available..."
+msgstr "Gereken MS Windows sürücüsünün '.inf' dosyasını seçin. CD'deyse önce bağlamanız, ardından '.inf' dosyasının bulunduğu yere gitmeniz gerekir. Not, mümkünse bir Windows XP sürücüsü seçin..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:415
+msgid "Windows driver does not seem to work, it has been uninstalled"
+msgstr "Windows sürücüsü çalışmıyor gibi görünüyor, kaldırıldı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:419
+#, sh-format
+msgid "ERROR, $INFFILE is not a .inf file"
+msgstr "HATA, $INFFILE bir .inf dosyası değil"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:430
+#, sh-format
+msgid "Please wait, bringing down '$ONEIF'..."
+msgstr "Lütfen bekleyin, '$ONEIF' kapatılıyor..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:563
+msgid "Please wait, scanning for wireless networks..."
+msgstr "Lütfen bekleyin, kablosuz ağlar taranıyor..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:636
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:33
+msgid "Open"
+msgstr "Açık"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:652
+msgid "(hidden)"
+msgstr "(gizli)"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:716
+msgid "No wireless networks found."
+msgstr "Kablosuz ağ bulunamadı."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:718
+msgid "Cannot scan for networks -- 'iw' command is missing."
+msgstr "Ağlar taranamıyor, 'iw' komutu eksik."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:723
+msgid "Choose which network you want to use; enter network name if hidden; enter passphrase if encrypted; then click <b>Connect</b> button."
+msgstr "Kullanmak istediğiniz ağı seçin; gizliyse ağ adını, şifreliyse parola ifadesini girin; ardından <b>Bağlan</b> düğmesine tıklayın."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:735
+msgid "Wireless networks"
+msgstr "Kablosuz ağlar"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:751
+msgid "Hidden network name:"
+msgstr "Gizli ağ adı:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:754
+msgid "Enter network name of selected hidden network"
+msgstr "Seçilen gizli ağın adını girin"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:768
+msgid "Passphrase:"
+msgstr "Parola ifadesi:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:772
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:780
+msgid "Enter selected network's passphrase, unless the network is already in a connection profile and its passphrase has not changed"
+msgstr "Ağ zaten bir bağlantı profilinde değilse veya parola ifadesi değişmediyse, seçilen ağın parola ifadesini girin"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:791
+msgid "Show passphrase"
+msgstr "Parola ifadesini göster"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:801
+msgid "Connect"
+msgstr "Bağlan"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:824
+msgid "Rescan"
+msgstr "Yeniden Tara"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:831
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:986
+#, sh-format
+msgid "Please wait, attempting to connect to '${CELL_ESSID}'..."
+msgstr "Lütfen bekleyin, '${CELL_ESSID}' ağına bağlanmaya çalışılıyor..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:988
+msgid "Please keep waiting, retrying encrypted connection..."
+msgstr "Lütfen beklemeye devam edin, şifreli bağlantı yeniden deneniyor..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1075
+msgid "However, there is one item of recommended housekeeping: you really should be running a firewall. The operating system is inherently secure, however a firewall will give you that extra protection while online. Recommend that you tick the 'Start firewall' checkbox (the firewall will install and will automatically run at all future boots)..."
+msgstr "Ancak önerilen bir bakım adımı var: mutlaka bir güvenlik duvarı çalıştırmalısınız. İşletim sistemi doğası gereği güvenlidir, yine de güvenlik duvarı çevrimiçiyken size ek koruma sağlar. 'Güvenlik duvarını başlat' kutusunu işaretlemenizi öneririz (güvenlik duvarı kurulacak ve sonraki tüm açılışlarda otomatik olarak çalışacaktır)..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1077
+msgid "Start firewall"
+msgstr "Güvenlik duvarını başlat"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1085
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1237
+msgid "SNS: Simple Network Setup"
+msgstr "SNS: Basit Ağ Kurulumu"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1089
+msgid "Successful connection to wireless network"
+msgstr "Kablosuz ağa başarıyla bağlanıldı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1093
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1244
+msgid "SNS will automatically connect to the Internet at bootup, wirelessly if possible."
+msgstr "SNS, açılışta İnternet'e, mümkünse kablosuz olarak otomatik bağlanacaktır."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1094
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1245
+msgid "To make SNS the default network setup tool so that clicking the 'connect' icon on the desktop or selecting 'Setup networking' from the network tray icon will immediately launch SNS..."
+msgstr "Masaüstündeki 'bağlan' simgesine tıklamanın veya ağ sistem tepsisi simgesinden 'Ağı kur' seçeneğini seçmenin SNS'yi hemen başlatması için SNS'yi varsayılan ağ kurulum aracı yapın..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1096
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1247
+msgid "Set SNS as default network setup tool"
+msgstr "SNS'yi varsayılan ağ kurulum aracı olarak ayarla"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1103
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1254
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1118
+msgid "Note: the network card and/or Linux driver might not support WPA2, in which case you will need to set the wireless router to WPA. Or, WPA might not be supported at all, in which case you will have to set the router and network card to use WEP."
+msgstr "Not: ağ kartı ve/veya Linux sürücüsü WPA2'yi desteklemiyor olabilir; bu durumda kablosuz yönlendiriciyi WPA olarak ayarlamanız gerekir. Ya da WPA hiç desteklenmiyor olabilir; bu durumda yönlendiriciyi ve ağ kartını WEP kullanacak şekilde ayarlamanız gerekir."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1122
+#, sh-format
+msgid "Failed to activate interface '${INTERFACE}'. Sometimes this is just a temporary problem. Go back to the main window, and you can try again..."
+msgstr "'${INTERFACE}' arayüzü etkinleştirilemedi. Bazen bu yalnızca geçici bir sorundur. Ana pencereye dönün, yeniden deneyebilirsiniz..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1123
+msgid "ERROR: you did not specify a Passphrase"
+msgstr "HATA: bir Parola ifadesi belirtmediniz"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1124
+#, sh-format
+msgid "Failed to connect to SSID '${CELL_ESSID}'."
+msgstr "'${CELL_ESSID}' SSID'sine bağlanılamadı."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1125
+#, sh-format
+msgid "wpa_supplicant failed to associate with the network card, perhaps due to an incorrect password for wireless network '${CELL_ESSID}' or incorrect name for hidden network."
+msgstr "wpa_supplicant ağ kartıyla ilişki kuramadı; bunun nedeni kablosuz ağ '${CELL_ESSID}' için yanlış bir parola ya da gizli ağ için yanlış bir ad olabilir."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1126
+#, sh-format
+msgid "DHCP client failed to negotiate with wireless network '${CELL_ESSID}'"
+msgstr "DHCP istemcisi '${CELL_ESSID}' kablosuz ağıyla anlaşamadı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1127
+msgid "Failed to obtain Access Point of network."
+msgstr "Ağın Erişim Noktası alınamadı."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1128
+msgid "ERROR: you did not specify a network name for the hidden network"
+msgstr "HATA: gizli ağ için bir ağ adı belirtmediniz"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1129
+#, sh-format
+msgid "Failed to connect to wireless network '${CELL_ESSID}'"
+msgstr "'${CELL_ESSID}' kablosuz ağına bağlanılamadı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1138
+msgid "So, what do you want to do? If you go back to the main window, you could test a different interface or network. Note, sometimes an error 'goes away' if you retry."
+msgstr "Peki, ne yapmak istersiniz? Ana pencereye dönerseniz farklı bir arayüzü veya ağı deneyebilirsiniz. Not, bazen bir hata yeniden denediğinizde 'kendiliğinden geçer'."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1141
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1293
+msgid "View log of attempted connection:"
+msgstr "Bağlantı denemesinin günlüğünü görüntüle:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1142
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1294
+msgid "View Log"
+msgstr "Günlüğü Görüntüle"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1151
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1299
+msgid "Retry"
+msgstr "Yeniden Dene"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1168
+#, sh-format
+msgid "Please wait, trying to connect to interface '${INTERFACE}'..."
+msgstr "Lütfen bekleyin, '${INTERFACE}' arayüzüne bağlanmaya çalışılıyor..."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1200
+#, sh-format
+msgid "There does not seem to be any network connected to ${INTERFACE}"
+msgstr "${INTERFACE} arayüzüne bağlı bir ağ yok gibi görünüyor"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1200
+msgid "Is the network cable unplugged? Modem router turned off? If you can fix it, great, otherwise try a different interface."
+msgstr "Ağ kablosu takılı değil mi? Modem/yönlendirici kapalı mı? Düzeltebiliyorsanız ne âlâ, aksi hâlde farklı bir arayüz deneyin."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1241
+msgid "Successful connection to wired network"
+msgstr "Kablolu ağa başarıyla bağlanıldı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1289
+#, sh-format
+msgid "Failed to connect to wired network ${INTERFACE}"
+msgstr "${INTERFACE} kablolu ağına bağlanılamadı"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/sns:1290
+msgid "The network does exist, however failed to negotiate with the DHCP server. Is there a wireless interface? -- maybe try that."
+msgstr "Ağ mevcut, ancak DHCP sunucusuyla anlaşılamadı. Kablosuz bir arayüz var mı? Belki onu deneyin."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_profiles:8
+msgid "Creating a profile"
+msgstr "Profil oluşturma"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:9
+msgid "Open - No security"
+msgstr "Açık - Güvenlik yok"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:10
+msgid "The wireless network is not encrypted, so anybody can access it. Some wireless routers are setup for MAC Address filtering, restricting which clients can access, so this is a form of security for an un-encrypted network."
+msgstr "Kablosuz ağ şifrelenmemiştir, bu yüzden herkes erişebilir. Bazı kablosuz yönlendiriciler MAC Adresi filtrelemesi için ayarlanmıştır ve hangi istemcilerin erişebileceğini kısıtlar; bu da şifrelenmemiş bir ağ için bir tür güvenliktir."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:13
+msgid "This is an 'older' method of encryption that is less secure than WPA. Basically, it is a case of 'the weakest link in the chain' -- if any client on the network supports only WEP then all clients must use WEP (and the wireless router must be set to WEP)."
+msgstr "Bu, WPA'dan daha az güvenli, 'eski' bir şifreleme yöntemidir. Temelde 'zincir en zayıf halkası kadar güçlüdür' durumudur: ağdaki herhangi bir istemci yalnızca WEP'i destekliyorsa tüm istemciler WEP kullanmalıdır (ve kablosuz yönlendirici WEP olarak ayarlanmalıdır)."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:15
+msgid "The 'Key' must be a hexadecimal number (composed of the digits 0-9 and a-f) and either 13 or 26 digits long."
+msgstr "'Anahtar' onaltılık bir sayı olmalıdır (0-9 ve a-f rakamlarından oluşur) ve 13 ya da 26 basamak uzunluğunda olmalıdır."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:18
+msgid "This is more secure than WEP but was only an interim upgrade until RSN was finalized. It uses the 'TKIP' encryption management scheme and PSK authentication."
+msgstr "Bu, WEP'ten daha güvenlidir ancak RSN tamamlanana kadar yalnızca geçici bir yükseltmeydi. 'TKIP' şifreleme yönetim düzenini ve PSK kimlik doğrulamasını kullanır."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:20
+msgid " (WPA2 and WPA3)"
+msgstr " (WPA2 ve WPA3)"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:21
+msgid "This is significantly more secure than WPA.  WPA2 uses the CCMS (AES) encryption management scheme and PSK authentication; WPA3 uses the CCMS (AES) encryption management scheme and SAE authentication."
+msgstr "Bu, WPA'dan belirgin biçimde daha güvenlidir. WPA2, CCMS (AES) şifreleme yönetim düzenini ve PSK kimlik doğrulamasını; WPA3 ise CCMS (AES) şifreleme yönetim düzenini ve SAE kimlik doğrulamasını kullanır."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:23
+msgid "The 'Key' (sometimes known as the 'passphrase' or 'password') can be composed of any numerical or alphanumeric characters, from 8 to 63 characters long (even spaces are allowed)"
+msgstr "'Anahtar' (bazen 'parola ifadesi' veya 'parola' olarak da bilinir) 8 ile 63 karakter uzunluğunda herhangi bir sayısal veya alfasayısal karakterden oluşabilir (boşluklara bile izin verilir)"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:25
+msgid "Security Strength Indications"
+msgstr "Güvenlik Düzeyi Göstergeleri"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:26
+msgid "The levels of wifi security supported by each network, from best to worst, are:"
+msgstr "Her ağın desteklediği Wi-Fi güvenlik düzeyleri, en iyiden en kötüye şunlardır:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:27
+msgid ":  WPA2/WPA3, AES encryption, EAP authentication"
+msgstr ":  WPA2/WPA3, AES şifreleme, EAP kimlik doğrulama"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:28
+msgid ":  WPA3, AES encryption, SAE authentication"
+msgstr ":  WPA3, AES şifreleme, SAE kimlik doğrulama"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:29
+msgid ":  WPA2/WPA3, AES encryption, PSK authentication"
+msgstr ":  WPA2/WPA3, AES şifreleme, PSK kimlik doğrulama"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:30
+msgid ":  WPA1, AES encryption, PSK authentication"
+msgstr ":  WPA1, AES şifreleme, PSK kimlik doğrulama"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:31
+msgid ":  WPA1, TKIP encryption, PSK authentication"
+msgstr ":  WPA1, TKIP şifreleme, PSK kimlik doğrulama"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:32
+msgid ":  Weak encryption (deprecated)"
+msgstr ":  Zayıf şifreleme (kullanımdan kaldırıldı)"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:33
+msgid ":  Insecure"
+msgstr ":  Güvensiz"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:35
+msgid "Networks supporting multiple security levels are shown as:"
+msgstr "Birden fazla güvenlik düzeyini destekleyen ağlar şöyle gösterilir:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:36
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:37
+msgid "or"
+msgstr "veya"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:39
+msgid "Finally, the authentication indications are:"
+msgstr "Son olarak, kimlik doğrulama göstergeleri şunlardır:"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:40
+msgid ": A highly secure method for protecting the authentication process -- not supported by SNS."
+msgstr ": Kimlik doğrulama sürecini koruyan son derece güvenli bir yöntem, SNS tarafından desteklenmez."
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:41
+msgid ": Pre-Shared Key"
+msgstr ": Önceden Paylaşılan Anahtar"
+
+#: woof-code/rootfs-packages/simple_network_setup/usr/local/simple_network_setup/help_security:42
+msgid ": Simultaneous Authentication of Equals"
+msgstr ": Eşlerin Eşzamanlı Kimlik Doğrulaması"
+

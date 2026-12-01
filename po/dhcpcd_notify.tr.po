@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/lib/dhcpcd/dhcpcd-hooks/99-notify:22
+#, sh-printf-format
+msgid "%s acquired on %s"
+msgstr "%s, %s üzerinde edinildi"
+
+#: woof-code/rootfs-skeleton/lib/dhcpcd/dhcpcd-hooks/99-notify:28
+#, sh-printf-format
+msgid "Requesting IP address for %s %s"
+msgstr "%s %s için IP adresi isteniyor"
+
+#: woof-code/rootfs-skeleton/lib/dhcpcd/dhcpcd-hooks/99-notify:33
+#, sh-printf-format
+msgid "Releasing %s"
+msgstr "%s bırakılıyor"
+
+#: woof-code/rootfs-skeleton/lib/dhcpcd/dhcpcd-hooks/99-notify:38
+#, sh-printf-format
+msgid "%s is down"
+msgstr "%s kapalı"
+
+#: woof-code/rootfs-skeleton/lib/dhcpcd/dhcpcd-hooks/99-notify:43
+#, sh-printf-format
+msgid "IP address request failed on %s"
+msgstr "%s üzerinde IP adresi isteği başarısız oldu"
+

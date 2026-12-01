@@ -1,0 +1,137 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:40
+msgid "No TTF-file to install"
+msgstr "Yüklenecek TTF dosyası yok"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:47
+msgid "Font Manager"
+msgstr "Yazı Tipi Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:49
+msgid "Size"
+msgstr "Boyut"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:49
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:49
+msgid "Install fonts"
+msgstr "Yazı tiplerini kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:52
+msgid "Global font size"
+msgstr "Genel yazı tipi boyutu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:53
+msgid "Please choose dpi (dots per inch) for the screen. The larger the value, the bigger that antialiased fonts will render on the screen. Adjust up or down if fonts are rendering too small or too big on screen."
+msgstr "Lütfen ekran için dpi (inç başına nokta) değerini seçin. Değer büyüdükçe kenar yumuşatmalı yazı tipleri ekranda daha büyük görüntülenir. Yazı tipleri ekranda çok küçük veya çok büyük görünüyorsa değeri artırın veya azaltın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:53
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:87
+msgid "Note!"
+msgstr "Not!"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:53
+msgid "Some apps do not use antialiased rendering and will not be affected by this setting."
+msgstr "Bazı uygulamalar kenar yumuşatmalı işleme kullanmaz ve bu ayardan etkilenmez."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:53
+msgid "Restart X for changes to take effect"
+msgstr "Değişikliklerin geçerli olması için X'i yeniden başlatın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:58
+msgid "Choose global fontsize"
+msgstr "Genel yazı tipi boyutunu seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:86
+msgid "Font appearance"
+msgstr "Yazı tipi görünümü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:87
+msgid "You can change the way fonts appear on your screen: make them either sharper or smoother."
+msgstr "Yazı tiplerinin ekranda görünüşünü değiştirebilirsiniz: daha keskin veya daha yumuşak yapabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:87
+msgid "For LCD it is recommend to turn everything on. For CRT screens, do the opposite."
+msgstr "LCD için her şeyin açılması önerilir. CRT ekranlar için bunun tersini yapın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:87
+msgid "Restart application for changes to take affect."
+msgstr "Değişikliklerin geçerli olması için uygulamayı yeniden başlatın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:90
+msgid "If checked, fonts will be smoothed with antialiasing."
+msgstr "İşaretlenirse, yazı tipleri kenar yumuşatma ile yumuşatılır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:91
+msgid "Antialiasing"
+msgstr "Kenar yumuşatma"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:95
+msgid "If checked, fonts will be smoothed with hinting."
+msgstr "İşaretlenirse, yazı tipleri hinting ile yumuşatılır."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:96
+msgid "Hinting"
+msgstr "Hinting"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:102
+msgid "Automatic hinting"
+msgstr "Otomatik hinting"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:107
+msgid "Hint style"
+msgstr "Hint biçimi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:119
+msgid "Install font"
+msgstr "Yazı tipini kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:120
+msgid "Define a *.TTF file by browsing, or just drag it to the field below. Then click install. Windows TTF-files are fine."
+msgstr "Göz atarak bir *.TTF dosyası belirtin veya dosyayı aşağıdaki alana sürükleyin. Ardından kur'a tıklayın. Windows TTF dosyaları uygundur."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:120
+msgid "To install several fonts at once, copy new *.TTF files to the font directory"
+msgstr "Birden fazla yazı tipini aynı anda kurmak için yeni *.TTF dosyalarını yazı tipi dizinine kopyalayın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:120
+msgid "and click install."
+msgstr "ve kur'a tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:120
+msgid "You find a lot of free fonts on the web. - ie. at"
+msgstr "Web'de çok sayıda ücretsiz yazı tipi bulabilirsiniz. Örneğin şurada:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:134
+msgid "Open font directory"
+msgstr "Yazı tipi dizinini aç"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:139
+msgid "Install font(s)"
+msgstr "Yazı tiplerini kur"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:153
+msgid "View installed fonts"
+msgstr "Kurulu yazı tiplerini göster"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:158
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/fontmanager:163
+msgid "Ok"
+msgstr "Tamam"
+

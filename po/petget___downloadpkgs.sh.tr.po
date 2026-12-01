@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:121
+msgid "Puppy Package Manager: download"
+msgstr "Puppy Paket Yöneticisi: indir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:123
+msgid "You have chosen to download these packages:"
+msgstr "Şu paketleri indirmeyi seçtiniz:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:127
+msgid "Please choose which URL you would like to download them from. Choose 'LOCAL FOLDER' if you have already have them on this computer (on hard drive, USB drive or CD):"
+msgstr "Lütfen paketleri hangi URL'den indirmek istediğinizi seçin. Paketler bu bilgisayarda zaten varsa (sabit diskte, USB bellekte ya da CD'de) 'YEREL KLASÖR' seçeneğini seçin:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:131
+msgid "LOCAL FOLDER"
+msgstr "YEREL KLASÖR"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:137
+msgid "Test URLs"
+msgstr "URL'leri Dene"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:142
+msgid "Download packages"
+msgstr "Paketleri indir"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:192
+msgid "Please wait, testing that packages exist in repository..."
+msgstr "Lütfen bekleyin, paketlerin depoda var olup olmadığı sınanıyor..."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:195
+msgid "Testing that packages exist in repository"
+msgstr "Paketlerin depoda var olup olmadığı sınanıyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:243
+msgid "Unfortunately, these packages are not available:"
+msgstr "Maalesef şu paketler kullanılamıyor:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:244
+msgid "It may be that the local package database needs to be updated. In some cases, the packages in the online package repository change, so you may be trying to download a package that no longer exists."
+msgstr "Yerel paket veritabanının güncellenmesi gerekiyor olabilir. Bazı durumlarda çevrimiçi paket deposundaki paketler değişir, bu nedenle artık var olmayan bir paketi indirmeye çalışıyor olabilirsiniz."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:245
+msgid "SOLUTION: From the main PPM window, click the 'Configure' BUTTON and click the 'Update' button to update the local package database."
+msgstr "ÇÖZÜM: Ana PPM penceresinde 'Yapılandır' DÜĞMESİNE tıklayın, ardından yerel paket veritabanını güncellemek için 'Güncelle' düğmesine tıklayın."
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:246
+msgid "The installation has been aborted!"
+msgstr "Kurulum iptal edildi!"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:248
+msgid "Packages not available"
+msgstr "Paketler kullanılamıyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:275
+msgid "downloading"
+msgstr "indiriliyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:288
+msgid "Verifying"
+msgstr "Doğrulanıyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:292
+msgid "Installing"
+msgstr "Kuruluyor"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:303
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:312
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:324
+msgid "Puppy Package Manager"
+msgstr "Puppy Paket Yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:303
+msgid "Faulty download of"
+msgstr "Hatalı indirme:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:312
+msgid "Failed to download"
+msgstr "İndirilemedi:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:324
+msgid "Finished. The packages have been downloaded to"
+msgstr "Bitti. Paketler şuraya indirildi:"
+
+#: woof-code/rootfs-skeleton/usr/local/petget/downloadpkgs.sh:324
+msgid "directory."
+msgstr "dizini"
+

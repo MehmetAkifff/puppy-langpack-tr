@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:305
+msgid "Sound Card Wizard"
+msgstr "Ses Kartı Sihirbazı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:306
+msgid "No Sound Devices Detected"
+msgstr "Ses Aygıtı Algılanmadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:307
+msgid "Choose default sound card"
+msgstr "Varsayılan ses kartını seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:308
+msgid "Choose another default sound card"
+msgstr "Başka bir varsayılan ses kartı seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:309
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:310
+msgid "OK"
+msgstr "Tamam"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:311
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:312
+msgid "Select card/device"
+msgstr "Kart/aygıt seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:313
+msgid "Report"
+msgstr "Rapor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:314
+msgid "Retrovol has been set to use this card:"
+msgstr "Retrovol bu kartı kullanacak şekilde ayarlandı:"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:315
+msgid "Configure your audio mixer as"
+msgstr "Ses karıştırıcınızı şöyle yapılandırın"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:316
+msgid "Card"
+msgstr "Kart"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:317
+msgid "device"
+msgstr "aygıt"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:318
+msgid "Test Sound"
+msgstr "Sesi Dene"
+
+#: woof-code/rootfs-skeleton/usr/sbin/mscw:319
+msgid "You must select an item from the list.."
+msgstr "Listeden bir öğe seçmelisiniz.."
+

@@ -1,0 +1,224 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:11
+msgid "Autodetect"
+msgstr "Otomatik algıla"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:276
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:323
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:695
+msgid "Default apps"
+msgstr "Varsayılan uygulamalar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:276
+msgid "Your default apps have been updated."
+msgstr "Varsayılan uygulamalarınız güncellendi."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:323
+msgid "Generic app not found on your system"
+msgstr "Genel uygulama sisteminizde bulunamadı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:478
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:678
+msgid "Default Applications Chooser"
+msgstr "Varsayılan Uygulama Seçici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:481
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:484
+msgid "Multimedia"
+msgstr "Multimedya"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:489
+msgid "Document"
+msgstr "Belge"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:494
+msgid "System"
+msgstr "Sistem"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:499
+msgid "All"
+msgstr "Tümü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:507
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:549
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:612
+msgid "Default Applications Chooser..."
+msgstr "Varsayılan Uygulama Seçici..."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:601
+msgid "Choose your preferred default program, or type command."
+msgstr "Tercih ettiğiniz varsayılan programı seçin veya komutu yazın."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:619
+msgid "Word processor"
+msgstr "Kelime işlemci"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:620
+msgid "Text editor"
+msgstr "Metin düzenleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:621
+msgid "Text viewer"
+msgstr "Metin görüntüleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:622
+msgid "PDF viewer"
+msgstr "PDF görüntüleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:623
+msgid "CHM viewer"
+msgstr "CHM görüntüleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:624
+msgid "Spreadsheet"
+msgstr "Hesap tablosu"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:625
+msgid "Calendar"
+msgstr "Takvim"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:626
+msgid "Contact"
+msgstr "Kişiler"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:627
+msgid "Media player"
+msgstr "Ortam oynatıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:628
+msgid "Music player"
+msgstr "Müzik çalar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:629
+msgid "Audio Player"
+msgstr "Ses Oynatıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:630
+msgid "Audio Editor"
+msgstr "Ses Düzenleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:631
+msgid "Audio Mixer"
+msgstr "Ses Karıştırıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:632
+msgid "CD player"
+msgstr "CD çalar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:633
+msgid "CD recorder"
+msgstr "CD yazıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:634
+msgid "Paint"
+msgstr "Boyama"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:635
+msgid "Draw"
+msgstr "Çizim"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:636
+msgid "Image editor"
+msgstr "Resim düzenleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:637
+msgid "Image viewer"
+msgstr "Resim görüntüleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:638
+msgid "Screenshot"
+msgstr "Ekran görüntüsü"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:639
+msgid "File manager"
+msgstr "Dosya yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:640
+msgid "Archiver"
+msgstr "Arşivleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:641
+msgid "Search"
+msgstr "Ara"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:642
+msgid "Terminal"
+msgstr "Terminal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:643
+msgid "Process manager"
+msgstr "Süreç yöneticisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:644
+msgid "App runner"
+msgstr "Uygulama çalıştırıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:645
+msgid "Web browser"
+msgstr "Web tarayıcı"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:646
+msgid "Mail"
+msgstr "Posta"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:647
+msgid "HTML editor"
+msgstr "HTML düzenleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:648
+msgid "HTML viewer"
+msgstr "HTML görüntüleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:649
+msgid "Connect"
+msgstr "Bağlan"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:650
+msgid "Chat"
+msgstr "Sohbet"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:651
+msgid "Bare HTML Viewer"
+msgstr "Yalın HTML Görüntüleyici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:652
+msgid "BitTorrent Client"
+msgstr "BitTorrent İstemcisi"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:672
+msgid "<b>Helpful Tips</b>\nYou can add custom commands, parameters and options by typing the desired command in the chosen field and clicking the apply button. To load apps through the terminal, simply add 'rxvt -e ' before the command you wish to execute in the terminal.\n\nExample: 'rxvt -e mp' will load the terminal based editor, called MP."
+msgstr "<b>Yararlı İpuçları</b>\nİstediğiniz komutu seçilen alana yazıp uygula düğmesine tıklayarak özel komutlar, parametreler ve seçenekler ekleyebilirsiniz. Uygulamaları terminal üzerinden yüklemek için, çalıştırmak istediğiniz komutun önüne 'rxvt -e ' eklemeniz yeterlidir.\n\nÖrnek: 'rxvt -e mp', terminal tabanlı düzenleyici olan MP'yi yükler."
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:694
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:699
+msgid "List active apps"
+msgstr "Etkin uygulamaları listele"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:705
+msgid "Cancel"
+msgstr "İptal"
+
+#: woof-code/rootfs-skeleton/usr/sbin/puppyapps:710
+msgid "Apply"
+msgstr "Uygula"
+

@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:14
+msgid "At lest 2 monitors must be connected.."
+msgstr "En az 2 monitör bağlı olmalıdır.."
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:15
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:34
+msgid "Swap Monitors"
+msgstr "Monitörleri Değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:29
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:75
+msgid "Delete config"
+msgstr "Yapılandırmayı sil"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:36
+msgid "Select left and right monitor"
+msgstr "Sol ve sağ monitörü seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:38
+msgid "Select Left Monitor"
+msgstr "Sol Monitörü Seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:42
+msgid "Select Right Monitor"
+msgstr "Sağ Monitörü Seçin"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:50
+msgid "Swap"
+msgstr "Değiştir"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:55
+msgid "Quit"
+msgstr "Çık"
+
+#: woof-code/rootfs-skeleton/usr/sbin/xswapmonitors:75
+msgid "Do you want to restart X"
+msgstr "X yeniden başlatılsın mı"
+

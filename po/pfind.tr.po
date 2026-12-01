@@ -1,0 +1,410 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/box_yesno:4
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:234
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:265
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:619
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:673
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:783
+msgid "Info"
+msgstr "Bilgi"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/box_yesno:18
+msgid "\"No\""
+msgstr "\"Hayır\""
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/box_yesno:23
+msgid "\"Yes\""
+msgstr "\"Evet\""
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:55
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:195
+msgid "Total"
+msgstr "Toplam"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:62
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:197
+msgid "Documents"
+msgstr "Belgeler"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:68
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:199
+msgid "Pictures"
+msgstr "Resimler"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:74
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:201
+msgid "Sound files"
+msgstr "Ses dosyaları"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:80
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:203
+msgid "Videos"
+msgstr "Videolar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:86
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:205
+msgid "Compressed"
+msgstr "Sıkıştırılmış"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:92
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:207
+msgid "Code files"
+msgstr "Kod dosyaları"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:121
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:68
+msgid "File finder"
+msgstr "Dosya bulucu"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:124
+msgid "File"
+msgstr "Dosya"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:125
+msgid "Export searchresult to text editor"
+msgstr "Arama sonucunu metin düzenleyiciye aktar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:126
+msgid "Configure"
+msgstr "Yapılandır"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:128
+msgid "Quit and save geometry"
+msgstr "Çık ve geometriyi kaydet"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:130
+msgid "Action"
+msgstr "Eylem"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:131
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:139
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:550
+msgid "Open with"
+msgstr "Şununla aç"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:132
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:414
+msgid "FileManager"
+msgstr "DosyaYöneticisi"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:133
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:422
+msgid "TextEditor"
+msgstr "MetinDüzenleyici"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:134
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:431
+msgid "ImageBrowser"
+msgstr "ResimGezgini"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:135
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:444
+msgid "Slideshow"
+msgstr "SlaytGösterisi"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:136
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:455
+msgid "MusicPlayer"
+msgstr "MüzikÇalar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:137
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:467
+msgid "VideoPlayer"
+msgstr "VideoOynatıcı"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:143
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:121
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:583
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:603
+msgid "Copy"
+msgstr "Kopyala"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:144
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:122
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:746
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:767
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:771
+msgid "Move"
+msgstr "Taşı"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:145
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:476
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:131
+msgid "Burn"
+msgstr "Diske Yaz"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:146
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:123
+msgid "Execute command"
+msgstr "Komut çalıştır"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:147
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:130
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:859
+msgid "Send to trash"
+msgstr "Çöpe gönder"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:149
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:126
+msgid "Show location"
+msgstr "Konumu göster"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:150
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:127
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:721
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:151
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:128
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:819
+msgid "Link"
+msgstr "Bağlantı"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:152
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:129
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:834
+msgid "Delete"
+msgstr "Sil"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:156
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:158
+msgid "Help"
+msgstr "Yardım"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:157
+msgid "About"
+msgstr "Hakkında"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:168
+msgid "Define (part of) search string"
+msgstr "Arama dizesini (veya bir kısmını) tanımlayın"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:179
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:234
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:189
+msgid "Search"
+msgstr "Ara"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:196
+msgid "Where to search"
+msgstr "Nerede aranacak"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:200
+msgid "System files"
+msgstr "Sistem dosyaları"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:207
+msgid "Personal files"
+msgstr "Kişisel dosyalar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:214
+msgid "Current directory"
+msgstr "Geçerli dizin"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:221
+msgid "All files"
+msgstr "Tüm dosyalar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:221
+msgid "slow"
+msgstr "yavaş"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:234
+msgid "Hits"
+msgstr "Sonuçlar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:242
+msgid "I N F O R M A T I O N\n<i>pFind (in Basic mode) finds files based on what you type in the box above. If searching for personal files, pFind looks in the home directory and bare drive (e.g. HD/Floppy/Optical).\n\n\nFor more options, please try the Advanced button.</i>\n\n\n\n\nR E G U L A R   E X P R E S S I O N S\n<i>To define an exact search, you can use the following terms:</i>\n\n<b>[OR]</b>\n<i>Filename/content must contain either 'this [OR] that'. This will give more results.</i>\n\n<b>[AND]</b>\n<i>Filename/content must contain both 'this [AND] that'. This will give less results.</i>\n\n<b>*</b>\n<i>Means anything. 'pup*back' finds both 'PuppyBackup' and 'Puppies are back'.</i>\n\n<b>?</b>\n<i>Means any char. 'pup??back' finds only 'PuppyBackup'. '??' represent only two chars.</i>"
+msgstr "B İ L G İ\n<i>pFind (Temel kipte) yukarıdaki kutuya yazdığınıza göre dosya bulur. Kişisel dosyaları ararsanız pFind ev dizinine ve çıplak sürücülere (örn. HD/Disket/Optik) bakar.\n\n\nDaha fazla seçenek için lütfen Gelişmiş düğmesini deneyin.</i>\n\n\n\n\nD Ü Z E N L İ   İ F A D E L E R\n<i>Kesin bir arama tanımlamak için aşağıdaki terimleri kullanabilirsiniz:</i>\n\n<b>[OR]</b>\n<i>Dosya adı/içerik 'bu [OR] şu' ifadesinden birini içermelidir. Daha fazla sonuç verir.</i>\n\n<b>[AND]</b>\n<i>Dosya adı/içerik 'bu [AND] şu' ifadesinin ikisini de içermelidir. Daha az sonuç verir.</i>\n\n<b>*</b>\n<i>Herhangi bir şey demektir. 'pup*back' hem 'PuppyBackup' hem de 'Puppies are back' ifadesini bulur.</i>\n\n<b>?</b>\n<i>Herhangi bir karakter demektir. 'pup??back' yalnızca 'PuppyBackup' ifadesini bulur. '??' yalnızca iki karakteri temsil eder.</i>"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:278
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:382
+msgid "Filename"
+msgstr "Dosya adı"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:278
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:348
+msgid "Path"
+msgstr "Yol"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:278
+msgid "Size"
+msgstr "Boyut"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:278
+msgid "Last modified"
+msgstr "Son değiştirilme"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:278
+msgid "Permissions"
+msgstr "İzinler"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:278
+msgid "User"
+msgstr "Kullanıcı"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:355
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:357
+msgid "General"
+msgstr "Genel"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:357
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:357
+msgid "Commands"
+msgstr "Komutlar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:359
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:363
+msgid "Search options / MIME settings"
+msgstr "Arama seçenekleri / MIME ayarları"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:368
+msgid "pFind uses pFilesearch as its file-search-engine. All search settings are global, and will affect other programs that uses pFilesearch."
+msgstr "pFind, dosya arama motoru olarak pFilesearch kullanır. Tüm arama ayarları geneldir ve pFilesearch kullanan diğer programları da etkiler."
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:370
+msgid "Language"
+msgstr "Dil"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:372
+msgid "Choose language and restart pFind"
+msgstr "Dili seçin ve pFind'i yeniden başlatın"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:383
+msgid "Filenames in searchresult can be shown in 3 different ways:\n<b>Short</b> - Just filename (file.txt). Similar files (/tmp/file.txt and /root/file.txt) will be (file.txt) and (file~.txt).\n<b>Long</b> - Filename with path (-tmp-file.txt). Never similar files.\n<b>Hybrid</b> - As 'short', but 'long' when similar files."
+msgstr "Arama sonucundaki dosya adları 3 farklı biçimde gösterilebilir:\n<b>Kısa</b> - Yalnızca dosya adı (file.txt). Benzer dosyalar (/tmp/file.txt ve /root/file.txt) (file.txt) ve (file~.txt) olur.\n<b>Uzun</b> - Yolu ile birlikte dosya adı (-tmp-file.txt). Benzer dosya hiç olmaz.\n<b>Karma</b> - 'Kısa' gibi, ancak benzer dosyalar varsa 'uzun'."
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:397
+msgid "Allow filenames with < or >. Trouble if not compatible with UTF-8"
+msgstr "< veya > içeren dosya adlarına izin ver. UTF-8 ile uyumlu değilse sorun çıkarır"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:402
+msgid "External programs"
+msgstr "Harici programlar"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:404
+msgid "Default File manager"
+msgstr "Varsayılan dosya yöneticisi"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/pfind:408
+msgid "Default Text editor"
+msgstr "Varsayılan metin düzenleyici"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:28
+msgid "Building symlinks...please wait"
+msgstr "Sembolik bağlantılar oluşturuluyor... lütfen bekleyin"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:124
+msgid "Open as text"
+msgstr "Metin olarak aç"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:180
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:372
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:454
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:467
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:480
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:500
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:518
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:533
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:570
+msgid "is not installed. Check config."
+msgstr "kurulu değil. Yapılandırmayı denetleyin."
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:265
+msgid "Search result contains file(s) with < or > in name. As long as all filenames uses charset UTF-8 there is no risk, and you can configure Pfind to allow these chars. If filenames uses other charset than UTF-8 Pfind will fail. Pfind will now translate < and > to ?"
+msgstr "Arama sonucu, adında < veya > bulunan dosya(lar) içeriyor. Tüm dosya adları UTF-8 karakter kümesini kullandığı sürece risk yoktur ve Pfind'i bu karakterlere izin verecek şekilde yapılandırabilirsiniz. Dosya adları UTF-8 dışında bir karakter kümesi kullanıyorsa Pfind başarısız olur. Pfind şimdi < ve > karakterlerini ? olarak çevirecek"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:342
+msgid "List to TextEditor"
+msgstr "Metin Düzenleyiciye Listele"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:344
+msgid "Show list of filenames in default text editor."
+msgstr "Dosya adları listesini varsayılan metin düzenleyicide göster."
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:346
+msgid "include"
+msgstr "dahil et"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:353
+msgid "Extension"
+msgstr "Uzantı"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:546
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:700
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:716
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:815
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:830
+msgid "This operation requires single selection. Please select ONE file."
+msgstr "Bu işlem tek seçim gerektirir. Lütfen BİR dosya seçin."
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:607
+msgid "Copy to"
+msgstr "Şuraya kopyala"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:615
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:779
+msgid "Use original filenames"
+msgstr "Özgün dosya adlarını kullan"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:620
+msgid "Pfind names files with both original filename and its path. Like this: info.txt (-usr-local-pfind-). Using only original filename, will let files get the same name (info.txt). Copying will fail if another file with the same name exist.\n\nThe following files will be copied:"
+msgstr "Pfind, dosyaları hem özgün dosya adı hem de yolu ile adlandırır. Şöyle: info.txt (-usr-local-pfind-). Yalnızca özgün dosya adı kullanılırsa dosyalar aynı adı (info.txt) alır. Aynı ada sahip başka bir dosya varsa kopyalama başarısız olur.\n\nŞu dosyalar kopyalanacak:"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:659
+msgid "Execute command on file(s) in list"
+msgstr "Listedeki dosya(lar) üzerinde komut çalıştır"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:663
+msgid "Examples"
+msgstr "Örnekler"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:666
+msgid "Links every file in list to"
+msgstr "Listedeki her dosyaya bağlantı oluşturur, hedef:"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:669
+msgid "Find textstring in files and dump result into"
+msgstr "Dosyalarda metin dizesi bul ve sonucu şuraya aktar:"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:674
+msgid "The command will affect the following files:"
+msgstr "Komut şu dosyaları etkileyecek:"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:682
+msgid "Ok"
+msgstr "Tamam"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:726
+msgid "Does not exist"
+msgstr "Mevcut değil"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:771
+msgid "to"
+msgstr "şuraya"
+
+#: woof-code/rootfs-packages/pfind/usr/local/pfind/func:784
+msgid "Pfind names files with both original filename and its path. Like this: info.txt (-usr-local-pfind-). Using only original filename, will let files get the same name (info.txt). Moving will fail if another file with the same name exist.\n\nThe following files will be moved:"
+msgstr "Pfind, dosyaları hem özgün dosya adı hem de yolu ile adlandırır. Şöyle: info.txt (-usr-local-pfind-). Yalnızca özgün dosya adı kullanılırsa dosyalar aynı adı (info.txt) alır. Aynı ada sahip başka bir dosya varsa taşıma başarısız olur.\n\nŞu dosyalar taşınacak:"
+

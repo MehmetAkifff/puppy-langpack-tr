@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/sbin/icon_switcher:39
+msgid "Changing theme"
+msgstr "Tema değiştiriliyor"
+
+#: woof-code/rootfs-skeleton/usr/sbin/icon_switcher:173
+msgid "Puppy Icon Switcher"
+msgstr "Puppy Simge Değiştirici"
+
+#: woof-code/rootfs-skeleton/usr/sbin/icon_switcher:175
+msgid "The Puppy icon switcher sets icons for both the <b>desktop</b> and the <b>menu</b>"
+msgstr "Puppy simge değiştirici hem <b>masaüstü</b> hem de <b>menü</b> için simgeleri ayarlar"
+
+#: woof-code/rootfs-skeleton/usr/sbin/icon_switcher:188
+msgid "More themes"
+msgstr "Daha fazla tema"
+
+#: woof-code/rootfs-skeleton/usr/sbin/icon_switcher:193
+msgid "Global theming"
+msgstr "Genel tema"
+
+#: woof-code/rootfs-skeleton/usr/sbin/icon_switcher:199
+msgid "Quit"
+msgstr "Çık"
+

@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: tr\n"
+"Language-Team: Turkish\n"
+"PO-Revision-Date: 2026-12-01 00:00+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mehmet Akif Ergani\n"
+
+#: woof-code/rootfs-skeleton/usr/bin/wmexit:22
+msgid "Restarting window manager...."
+msgstr "Pencere yöneticisi yeniden başlatılıyor...."
+
+#: woof-code/rootfs-skeleton/usr/bin/wmexit:23
+msgid "Exiting to console...."
+msgstr "Konsola çıkılıyor...."
+
+#: woof-code/rootfs-skeleton/usr/bin/wmexit:24
+msgid "Rebooting...."
+msgstr "Yeniden başlatılıyor...."
+
+#: woof-code/rootfs-skeleton/usr/bin/wmexit:25
+msgid "Powering down...."
+msgstr "Bilgisayar kapatılıyor...."
+
