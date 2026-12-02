@@ -27,7 +27,7 @@ Needs `msgfmt` (gettext), `tar`, `gzip`, `md5sum`.
 ## Contributing
 Corrections are welcome as issues or pull requests. Edit `po/<domain>.tr.po`, then run `python3 tools/check.py po/<domain>.tr.po`; it checks that printf formats, shell variables, markup and newlines are unchanged. Terminology is in `tools/GLOSSARY.md`.
 
-Related woof-CE pull request: https://github.com/puppylinux-woof-CE/woof-CE/pull/4476
+Related woof-CE pull request (boot-time keyboard and initrd messages): https://github.com/puppylinux-woof-CE/woof-CE/pull/4478
 
 ---
 
