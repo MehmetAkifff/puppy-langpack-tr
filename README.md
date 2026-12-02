@@ -29,6 +29,8 @@ Corrections are welcome as issues or pull requests. Edit `po/<domain>.tr.po`, th
 
 Related woof-CE pull request (boot-time keyboard and initrd messages): https://github.com/puppylinux-woof-CE/woof-CE/pull/4478
 
+Forum thread: https://forum.puppylinux.com/viewtopic.php?t=17805
+
 ---
 
 # Puppy Linux Türkçe dil paketi
